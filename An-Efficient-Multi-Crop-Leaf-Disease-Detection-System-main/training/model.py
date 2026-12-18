@@ -1,0 +1,542 @@
+"""
+Model Architecture Definition
+Defines the supported mobile backbones for leaf disease detection.
+"""
+
+import os
+
+os.environ.setdefault("TF_USE_LEGACY_KERAS", "1")
+
+import tensorflow as tf
+
+try:
+    from dataset.taxonomy import EXPECTED_CLASS_COUNT as DEFAULT_NUM_CLASSES
+except ImportError:  # Script execution outside the repo root.
+    from taxonomy import EXPECTED_CLASS_COUNT as DEFAULT_NUM_CLASSES
+
+
+def create_efficientnet_b0_model(
+    input_shape,
+    num_classes,
+    dropout_rate,
+    weights="imagenet",
+    head_units=(256, 128),
+    l2_regularization=0.0,
+):
+    """Build a standard Keras EfficientNetB0 classifier."""
+    print(
+        "[model] Using tf.keras.applications.EfficientNetB0 "
+        "with ImageNet weights."
+    )
+    # Legacy tf.keras EfficientNet preprocessing multiplies by float32
+    # constants. Its internal Input layer still inherits the global policy,
+    # so an explicit dtype argument alone does not prevent mixed_float16 from
+    # creating a float16 input. Build the complete backbone under float32.
+    previous_policy = tf.keras.mixed_precision.global_policy()
+    tf.keras.mixed_precision.set_global_policy("float32")
+    try:
+        base_model = tf.keras.applications.EfficientNetB0(
+            include_top=False,
+            weights=weights,
+            input_shape=input_shape,
+        )
+    finally:
+        tf.keras.mixed_precision.set_global_policy(previous_policy)
+    base_model.trainable = False
+
+    inputs = tf.keras.Input(shape=input_shape, dtype="float32")
+    x = base_model(inputs, training=False)
+    x = tf.keras.layers.GlobalAveragePooling2D()(x)
+    regularizer = tf.keras.regularizers.l2(l2_regularization) if l2_regularization else None
+    x = tf.keras.layers.Dense(head_units[0], activation="relu", kernel_regularizer=regularizer)(x)
+    x = tf.keras.layers.Dropout(dropout_rate)(x)
+    x = tf.keras.layers.Dense(head_units[1], activation="relu", kernel_regularizer=regularizer)(x)
+    x = tf.keras.layers.Dropout(dropout_rate * 0.6)(x)
+    outputs = tf.keras.layers.Dense(
+        num_classes, activation="softmax", dtype="float32"
+    )(x)
+
+    model = tf.keras.Model(inputs, outputs, name="efficientnet_b0_disease_detector")
+    return model, base_model
+
+
+
+def create_mobilenetv2_model(
+    input_shape=(224, 224, 3), num_classes=DEFAULT_NUM_CLASSES, dropout_rate=0.5, weights="imagenet",
+    head_units=(256, 128), l2_regularization=0.0,
+):
+    """
+    Create MobileNetV2-based model for leaf disease classification
+
+    Args:
+        input_shape: Input image shape (height, width, channels)
+        num_classes: Number of disease classes (default from dataset taxonomy)
+        dropout_rate: Dropout rate for regularization
+        weights: Pre-trained weights ('imagenet' for ImageNet pretrained, None for random init)
+
+    Returns:
+        Tuple of (model, base_model):
+            - model: Full classifier with frozen MobileNetV2 backbone + Dense head
+            - base_model: MobileNetV2 Keras model (used for unfreezing during fine-tuning)
+    """
+    # Load base model
+    base_model = tf.keras.applications.MobileNetV2(
+        input_shape=input_shape, include_top=False, weights=weights
+    )
+
+    # Freeze base model layers initially
+    base_model.trainable = False
+
+    # Build classification head
+    # MobileNetV2 outputs (batch, 7, 7, 1280), so we use GlobalAveragePooling2D
+    inputs = tf.keras.Input(shape=input_shape)
+    x = base_model(inputs, training=False)
+    x = tf.keras.layers.GlobalAveragePooling2D()(
+        x
+    )  # Converts (batch, H, W, C) -> (batch, C)
+    regularizer = tf.keras.regularizers.l2(l2_regularization) if l2_regularization else None
+    x = tf.keras.layers.Dense(head_units[0], activation="relu", kernel_regularizer=regularizer, name="fc1")(x)
+    x = tf.keras.layers.Dropout(dropout_rate)(x)
+    x = tf.keras.layers.Dense(head_units[1], activation="relu", kernel_regularizer=regularizer, name="fc2")(x)
+    x = tf.keras.layers.Dropout(dropout_rate * 0.6)(x)
+    outputs = tf.keras.layers.Dense(
+        num_classes, activation="softmax", name="predictions", dtype="float32"
+    )(x)
+
+    model = tf.keras.Model(inputs, outputs, name="mobilenetv2_disease_detector")
+
+    return model, base_model  # base_model is a standard Keras Model
+
+
+
+def _attach_classifier_head(
+    base_model,
+    input_shape,
+    num_classes,
+    dropout_rate=0.35,
+    classifier_units=256,
+    model_name="classifier",
+    backbone_training=False,
+):
+    """Attach the shared lightweight classifier head to a feature backbone.
+
+    ``backbone_training`` controls how the backbone's ``training`` flag is set:
+
+    * ``False`` (default) — the backbone always runs in inference mode. This is
+      correct for pretrained backbones whose BatchNorm moving statistics are
+      already meaningful and whose layers are frozen during fine-tuning.
+    * ``None`` — the caller's ``training`` flag propagates into the backbone.
+      Required for backbones trained from scratch: their BatchNorm layers
+      initialize with mean 0 / variance 1, so an inference-mode-only backbone is
+      an effectively unnormalized network and cannot converge. Propagating
+      keeps the exported inference model on the learned moving statistics too.
+    """
+    inputs = tf.keras.Input(shape=input_shape, name="image")
+    if backbone_training is None:
+        x = base_model(inputs)
+    else:
+        x = base_model(inputs, training=backbone_training)
+    if len(x.shape) == 4:
+        x = tf.keras.layers.GlobalAveragePooling2D(
+            name="global_average_pooling"
+        )(x)
+    x = tf.keras.layers.BatchNormalization(name="classifier_bn")(x)
+    if classifier_units and int(classifier_units) > 0:
+        x = tf.keras.layers.Dense(
+            int(classifier_units), activation="relu", name="classifier_dense"
+        )(x)
+    x = tf.keras.layers.Dropout(dropout_rate, name="classifier_dropout")(x)
+    outputs = tf.keras.layers.Dense(
+        int(num_classes),
+        activation="softmax",
+        dtype="float32",
+        name="predictions",
+    )(x)
+    return tf.keras.Model(inputs, outputs, name=model_name)
+
+
+def create_mobilenetv3_small_model(
+    input_shape=(224, 224, 3),
+    num_classes=DEFAULT_NUM_CLASSES,
+    dropout_rate=0.35,
+    weights="imagenet",
+    classifier_units=256,
+    include_preprocessing=True,
+):
+    """Create a MobileNetV3-Small classifier with optional ImageNet weights."""
+    base_model = tf.keras.applications.MobileNetV3Small(
+        input_shape=input_shape,
+        include_top=False,
+        weights=weights,
+        include_preprocessing=include_preprocessing,
+    )
+    base_model.trainable = False
+    model = _attach_classifier_head(
+        base_model,
+        input_shape,
+        num_classes,
+        dropout_rate=dropout_rate,
+        classifier_units=classifier_units,
+        model_name="mobilenetv3_small_disease_detector",
+    )
+    return model, base_model
+
+
+def create_application_model(
+    architecture,
+    input_shape=(224, 224, 3),
+    num_classes=DEFAULT_NUM_CLASSES,
+    dropout_rate=0.35,
+    weights="imagenet",
+    classifier_units=256,
+    include_preprocessing=True,
+):
+    """Build one of the supported Keras Application classification backbones."""
+    key = architecture.lower().replace("-", "_")
+    backbones = {
+        "mobilenet_v1": tf.keras.applications.MobileNet,
+        "mobilenet": tf.keras.applications.MobileNet,
+        "mobilenetv1": tf.keras.applications.MobileNet,
+        "nasnet_mobile": tf.keras.applications.NASNetMobile,
+        "nasnetmobile": tf.keras.applications.NASNetMobile,
+        "mobilenetv3_large": tf.keras.applications.MobileNetV3Large,
+        "mobilenetv3large": tf.keras.applications.MobileNetV3Large,
+        "mobilenet_v3_large": tf.keras.applications.MobileNetV3Large,
+        "efficientnet_v2_b0": tf.keras.applications.EfficientNetV2B0,
+        "efficientnetv2_b0": tf.keras.applications.EfficientNetV2B0,
+    }
+    if key not in backbones:
+        raise ValueError(f"Unsupported Keras Application architecture: {architecture}")
+    kwargs = {
+        "input_shape": input_shape,
+        "include_top": False,
+        "weights": weights,
+    }
+    if key in {"mobilenet_v3_large"}:
+        kwargs["include_preprocessing"] = bool(include_preprocessing)
+    base_model = backbones[key](**kwargs)
+    base_model.trainable = False
+    model = _attach_classifier_head(
+        base_model,
+        input_shape,
+        num_classes,
+        dropout_rate=dropout_rate,
+        classifier_units=classifier_units,
+        model_name=f"{key}_disease_detector",
+    )
+    return model, base_model
+
+
+@tf.keras.utils.register_keras_serializable(package="LeafDisease")
+class ChannelShuffle(tf.keras.layers.Layer):
+    """Channel shuffle operation used by ShuffleNetV2."""
+
+    def __init__(self, groups=2, **kwargs):
+        super().__init__(**kwargs)
+        self.groups = int(groups)
+
+    def call(self, inputs):
+        shape = tf.shape(inputs)
+        channels = inputs.shape[-1]
+        if channels is None or channels % self.groups != 0:
+            raise ValueError("Channel count must be divisible by groups.")
+        x = tf.reshape(
+            inputs,
+            [shape[0], shape[1], shape[2], self.groups, channels // self.groups],
+        )
+        x = tf.transpose(x, [0, 1, 2, 4, 3])
+        return tf.reshape(x, [shape[0], shape[1], shape[2], channels])
+
+    def get_config(self):
+        config = super().get_config()
+        config.update({"groups": self.groups})
+        return config
+
+
+@tf.keras.utils.register_keras_serializable(package="LeafDisease")
+class ChannelSplit(tf.keras.layers.Layer):
+    """Serializable two-way channel split used by stride-1 units."""
+
+    def call(self, inputs):
+        return tf.split(inputs, 2, axis=-1)
+
+
+def _conv_bn_relu(x, filters, kernel_size, strides=1, name="conv"):
+    x = tf.keras.layers.Conv2D(
+        filters,
+        kernel_size,
+        strides=strides,
+        padding="same",
+        use_bias=False,
+        name=f"{name}_conv",
+    )(x)
+    x = tf.keras.layers.BatchNormalization(name=f"{name}_bn")(x)
+    return tf.keras.layers.ReLU(name=f"{name}_relu")(x)
+
+
+def _shufflenet_v2_unit(x, output_channels, stride, name):
+    """Build one ShuffleNetV2 basic unit."""
+    branch_channels = output_channels // 2
+    if stride == 1:
+        input_channels = x.shape[-1]
+        if input_channels is None or input_channels % 2 != 0:
+            raise ValueError("Stride-1 ShuffleNetV2 units require even channels.")
+        branch_left, branch_right = ChannelSplit(name=f"{name}_split")(x)
+        projection = branch_left
+    else:
+        projection = tf.keras.layers.DepthwiseConv2D(
+            3, strides=2, padding="same", use_bias=False, name=f"{name}_proj_dw"
+        )(x)
+        projection = tf.keras.layers.BatchNormalization(name=f"{name}_proj_dw_bn")(
+            projection
+        )
+        projection = _conv_bn_relu(
+            projection, branch_channels, 1, name=f"{name}_proj_pw"
+        )
+        branch_right = x
+
+    branch_right = _conv_bn_relu(
+        branch_right, branch_channels, 1, name=f"{name}_main_pw1"
+    )
+    branch_right = tf.keras.layers.DepthwiseConv2D(
+        3,
+        strides=stride,
+        padding="same",
+        use_bias=False,
+        name=f"{name}_main_dw",
+    )(branch_right)
+    branch_right = tf.keras.layers.BatchNormalization(name=f"{name}_main_dw_bn")(
+        branch_right
+    )
+    branch_right = _conv_bn_relu(
+        branch_right, branch_channels, 1, name=f"{name}_main_pw2"
+    )
+    x = tf.keras.layers.Concatenate(axis=-1, name=f"{name}_concat")(
+        [projection, branch_right]
+    )
+    return ChannelShuffle(name=f"{name}_shuffle")(x)
+
+
+def create_shufflenetv2_05_model(
+    input_shape=(224, 224, 3),
+    num_classes=DEFAULT_NUM_CLASSES,
+    dropout_rate=0.35,
+    weights=None,
+    classifier_units=256,
+):
+    """Create a native ShuffleNetV2 0.5x classifier.
+
+    This implementation intentionally trains from scratch because the project
+    does not add a third-party or PyTorch weight-conversion dependency.
+
+    Because the backbone has no pretrained statistics, its BatchNormalization
+    layers must run with live batch statistics during training and update their
+    moving averages. ``backbone_training=None`` makes the head propagate the
+    caller's ``training`` flag into the backbone, so training updates the BN
+    statistics while inference uses the learned moving averages. Train the
+    backbone with :func:`unfreeze_backbone_for_scratch_training` so those BN
+    layers stay trainable as well.
+    """
+    if weights not in (None, "none"):
+        raise ValueError(
+            "ShuffleNetV2 0.5x supports weights=None only in the native Keras implementation."
+        )
+
+    inputs = tf.keras.Input(shape=input_shape, name="image")
+    x = _conv_bn_relu(inputs, 24, 3, strides=2, name="stem")
+    x = tf.keras.layers.MaxPooling2D(3, strides=2, padding="same", name="stem_pool")(x)
+
+    for stage_index, (repeats, channels) in enumerate(
+        zip((4, 8, 4), (48, 96, 192)), start=2
+    ):
+        x = _shufflenet_v2_unit(
+            x, channels, stride=2, name=f"stage{stage_index}_unit0"
+        )
+        for unit_index in range(1, repeats):
+            x = _shufflenet_v2_unit(
+                x, channels, stride=1, name=f"stage{stage_index}_unit{unit_index}"
+            )
+    x = _conv_bn_relu(x, 1024, 1, name="final_conv")
+    base_model = tf.keras.Model(
+        inputs, x, name="shufflenetv2_05_backbone"
+    )
+    base_model.trainable = False
+    model = _attach_classifier_head(
+        base_model,
+        input_shape,
+        num_classes,
+        dropout_rate=dropout_rate,
+        classifier_units=classifier_units,
+        model_name="shufflenetv2_05_disease_detector",
+        backbone_training=None,
+    )
+    return model, base_model
+
+
+def unfreeze_base_model(base_model, unfreeze_from_layer=100):
+    """
+    Unfreeze layers of base model for fine-tuning
+
+    Args:
+        base_model: Base model to unfreeze. Can be:
+            - MobileNetV2: Standard Keras Model (layers will be selectively unfrozen)
+        unfreeze_from_layer: Layer index to start unfreezing from (only for Keras Models)
+    """
+
+    # Standard Keras Model: freeze initial layers, unfreeze later layers
+    try:
+        depth = len(base_model.layers)
+    except AttributeError:  # Defensive: not a Keras model, nothing to slice.
+        depth = None
+    if depth is not None:
+        index = int(unfreeze_from_layer)
+        if index < 0:
+            raise ValueError(
+                "unfreeze_from_layer must be a non-negative layer index, got "
+                f"{index} for a {depth}-layer backbone."
+            )
+        if index >= depth:
+            raise ValueError(
+                f"unfreeze_from_layer={index} is at or beyond the backbone "
+                f"depth ({depth} layers), so phase 2 would silently fine-tune "
+                "no backbone layers. Lower training.unfreeze_from_layer to an "
+                "index below the depth (e.g. 60% of it)."
+            )
+    base_model.trainable = True
+
+    for layer in base_model.layers[:unfreeze_from_layer]:
+        layer.trainable = False
+
+    for layer in base_model.layers[unfreeze_from_layer:]:
+        layer.trainable = not isinstance(layer, tf.keras.layers.BatchNormalization)
+
+    print(f"Unfroze {len(base_model.layers[unfreeze_from_layer:])} layers")
+    print(
+        f"Total trainable layers: {sum([layer.trainable for layer in base_model.layers])}"
+    )
+
+
+def unfreeze_backbone_for_scratch_training(base_model):
+    """Unfreeze a from-scratch backbone including its BatchNormalization layers.
+
+    :func:`unfreeze_base_model` deliberately keeps BatchNormalization frozen,
+    which is the right behaviour when fine-tuning an ImageNet backbone whose
+    moving statistics are already meaningful. A backbone trained from scratch
+    has no such statistics: its BN layers start at mean 0 / variance 1, so
+    freezing them leaves the network effectively unnormalized. This helper
+    unfreezes every layer, BatchNormalization included, so the moving averages
+    are learned alongside the weights.
+    """
+    base_model.trainable = True
+    for layer in base_model.layers:
+        layer.trainable = True
+
+    print(f"Unfroze all {len(base_model.layers)} backbone layers (scratch training)")
+    print(
+        f"Total trainable layers: {sum([layer.trainable for layer in base_model.layers])}"
+    )
+
+
+def print_model_summary(model):
+    """Print model architecture summary"""
+    model.summary()
+
+    trainable_params = sum([w.numpy().size if hasattr(w, 'numpy') else int(tf.size(w)) 
+                           for w in model.trainable_weights])
+    non_trainable_params = sum([w.numpy().size if hasattr(w, 'numpy') else int(tf.size(w)) 
+                               for w in model.non_trainable_weights])
+    total_params = trainable_params + non_trainable_params
+
+    print(f"\nTotal parameters: {total_params:,}")
+    print(f"Trainable parameters: {trainable_params:,}")
+    print(f"Non-trainable parameters: {non_trainable_params:,}")
+
+
+def get_model(architecture="mobilenetv2", **kwargs):
+    """
+    Factory function to get model by architecture name
+
+    Args:
+        architecture: Model architecture name. Options:
+            - 'mobilenetv2': MobileNetV2 backbone (full layer-level control)
+            - 'efficientnet_b0': Standard Keras EfficientNetB0 backbone
+            - 'mobilenetv3_small' / 'mobilenetv3_large': Keras MobileNetV3 backbones
+            - 'mobilenet_v1', 'nasnet_mobile', 'efficientnet_v2_b0': Keras Applications
+            - 'shufflenetv2_05': Native ShuffleNetV2 0.5x backbone
+        **kwargs: Additional arguments passed to model creation functions:
+            - input_shape: tuple (default (224, 224, 3))
+            - num_classes: int (default from dataset taxonomy)
+            - dropout_rate: float (default 0.5)
+            - classifier_units: optional hidden units for lightweight heads
+            - include_preprocessing: MobileNetV3 preprocessing flag
+
+    Returns:
+        Tuple of (model, base_model) where both are unfrozen for initial training
+
+    Raises:
+        ValueError: If architecture is not recognized
+    """
+    arch_lower = architecture.lower()
+    kwargs = dict(kwargs)
+    for key in (
+        "hub_url",
+        "hub_cache_dir",
+        "hub_download_retries",
+        "hub_download_delay_sec",
+    ):
+        kwargs.pop(key, None)
+    app_architectures = {
+        "mobilenet",
+        "mobilenet_v1",
+        "mobilenetv1",
+        "mobilenet_v3_large",
+        "mobilenetv3_large",
+        "mobilenetv3large",
+        "efficientnet_v2_b0",
+        "efficientnetv2_b0",
+        "nasnet_mobile",
+        "nasnetmobile",
+    }
+    if arch_lower in app_architectures:
+        return create_application_model(architecture=arch_lower, **kwargs)
+    if arch_lower == "mobilenetv2":
+        kwargs = dict(kwargs)
+        kwargs.pop("include_preprocessing", None)
+        classifier_units = kwargs.pop("classifier_units", None)
+        if classifier_units is not None and "head_units" not in kwargs:
+            units = int(classifier_units)
+            kwargs["head_units"] = (units, units)
+        return create_mobilenetv2_model(**kwargs)
+    elif arch_lower in {"mobilenetv3_small", "mobilenetv3small", "mobilenet_v3_small"}:
+        return create_mobilenetv3_small_model(**kwargs)
+    elif arch_lower in {
+        "shufflenetv2_05",
+        "shufflenet_v2_05",
+        "shufflenetv2_0.5x",
+        "shufflenet_v2_0.5x",
+    }:
+        kwargs = dict(kwargs)
+        kwargs.pop("include_preprocessing", None)
+        return create_shufflenetv2_05_model(**kwargs)
+    elif arch_lower == "efficientnet_b0":
+        kwargs = dict(kwargs)
+        classifier_units = kwargs.pop("classifier_units", None)
+        kwargs.pop("include_preprocessing", None)
+        if classifier_units is not None and "head_units" not in kwargs:
+            units = int(classifier_units)
+            kwargs["head_units"] = (units, units)
+        return create_efficientnet_b0_model(**kwargs)
+    else:
+        raise ValueError(
+            f"Unknown architecture: {architecture}. "
+            f"Supported: MobileNetV1/V2/V3-Small/V3-Large, NASNetMobile, "
+            f"EfficientNetB0/EfficientNetV2-B0, ShuffleNetV2-0.5x"
+        )
+
+
+if __name__ == "__main__":
+    # Test model creation
+    print("Creating MobileNetV2 model...")
+    model, base = create_mobilenetv2_model(num_classes=DEFAULT_NUM_CLASSES)
+    print_model_summary(model)
+

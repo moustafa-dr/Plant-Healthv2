@@ -1,0 +1,25 @@
+# Local / test artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_cache
+*.db
+*.sqlite3
+*.db-shm
+*.db-wal
+data/
+
+# Never bake secrets or developer config into the image
+.env
+.env.*
+
+# Not needed at runtime
+tests/
+docs/
+postman/
+requirements-dev.txt
+README.md
+Dockerfile
+docker-compose.yml
+deploy/

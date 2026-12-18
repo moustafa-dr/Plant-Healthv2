@@ -1,0 +1,136 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# TensorFlow
+*.h5
+*.pb
+saved_model/
+logs/
+tensorboard/
+
+# Model Files (large files - use Git LFS or exclude)
+*.tflite
+*.ckpt
+*.pth
+*.weights
+models/mobilenetv2/*.h5
+models/exported_tflite/*.tflite
+
+# Per-architecture training artifacts (weight shards, checkpoints, metric
+# copies and 72x72 confusion plots). Regenerate with the Kaggle notebooks;
+# curated numbers live in results/ and docs/.
+models/*_outputs/
+
+# Dataset (DO NOT commit large datasets)
+dataset/raw/**/*.jpg
+dataset/raw/**/*.jpeg
+dataset/raw/**/*.png
+dataset/processed/**/*.jpg
+dataset/processed/**/*.jpeg
+dataset/processed/**/*.png
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Results & Logs
+results/*.png
+results/*.jpg
+results/*.pdf
+mlruns/
+wandb/
+*.log
+
+# Configuration (may contain sensitive info)
+.env
+*.secret
+config.local.yaml
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+flutter_app/build/
+flutter_app/ios/
+flutter_app/android/
+flutter_app/.metadata
+
+# Documentation Build
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+tmp/
+temp/
+
+# Local scratch / pip leftovers
+.probe_tmp/
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+
+# Exclude large research documents (use cloud storage)
+# docs/proposal.pdf
+# docs/thesis_draft.pdf
+
+# Keep structure files
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+!models/mobilenetv2/.gitkeep
+!models/exported_tflite/.gitkeep
+docs/~$development_progress_presentation.pptx
+docs/~$lti_crop_leaf_disease_development_progress_report.docx
+docs/~$multi_crop_leaf_disease_development_progress_presentation.pptx
+system_design_diagram.mjs

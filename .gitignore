@@ -1,0 +1,56 @@
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+app/android/local.properties
+app/android/key.properties
+*.jks
+*.keystore
+
+# --- Python / backend ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+*.db-shm
+*.db-wal
+backend/data/
+backend/.pytest_cache/
+
+# --- Flutter / Dart ---
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/build/
+app/coverage/
+app/android/.gradle/
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/ephemeral/
+app/macos/Pods/
+app/linux/flutter/ephemeral/
+app/windows/flutter/ephemeral/
+
+# --- Build artifacts / binaries not part of the source tree ---
+*.apk
+*.aab
+vkeb4h.apk

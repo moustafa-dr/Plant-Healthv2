@@ -1,0 +1,557 @@
+{
+  "info": {
+    "_postman_id": "8f3c2a91-7d4e-4b6a-9c21-5e0f1a2b3c4d",
+    "name": "Plant Health Backend",
+    "description": "Multi-Crop Plant Disease Detection backend (FastAPI mock provider).\n\nStart the server first: uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 (from the backend/ folder).\nSelect the 'Plant Health - Local' environment and set baseUrl: http://127.0.0.1:8000 (Desktop) or http://10.0.2.2:8000 (Android emulator).\n\nIMPORTANT: the default AI_PROVIDER=mock returns deterministic template answers (provider field = \"mock\"). This is NOT a real AI integration; see docs/HANDOFF_FLUTTER.md.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "GET Health Live",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('status ok', function () { pm.expect(pm.response.json().status).to.eql('ok'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/health/live",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "health",
+                "live"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Health (overall)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/health",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "health"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Health Ready",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/health/ready",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "health",
+                "ready"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "AI Assistant",
+      "item": [
+        {
+          "name": "POST Chat EN with Top-3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('success envelope', function () { pm.expect(pm.response.json().success).to.eql(true); });",
+                  "pm.test('has reply and suggested_questions', function () { const d = pm.response.json().data; pm.expect(d.reply).to.be.a('string'); pm.expect(d.suggested_questions).to.be.an('array'); });",
+                  "pm.test('mock provider is explicit', function () { pm.expect(pm.response.json().data.provider).to.eql('mock'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Explain this diagnosis in simple language. Should I remove the spotted leaves?\",\n  \"language\": \"en\",\n  \"context\": {\n    \"crop\": \"Tomato\",\n    \"disease\": \"Early Blight\",\n    \"disease_id\": \"tomato_early_blight\",\n    \"confidence\": 0.84,\n    \"top_predictions\": [\n      { \"disease\": \"Early Blight\", \"confidence\": 0.84 },\n      { \"disease\": \"Septoria Leaf Spot\", \"confidence\": 0.11 },\n      { \"disease\": \"Target Spot\", \"confidence\": 0.03 }\n    ]\n  },\n  \"conversation_history\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/assistant/chat",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "assistant",
+                "chat"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Chat AR with Top-3 (Arabic)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('arabic reply', function () { const d = pm.response.json().data; pm.expect(d.language).to.eql('ar'); pm.expect(d.reply).to.match(/[\\u0600-\\u06FF]/); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"اشرح لي هذا التشخيص بلغة بسيطة. هل أزيل الأوراق المبقعة؟\",\n  \"language\": \"ar\",\n  \"context\": {\n    \"crop\": \"Tomato\",\n    \"disease\": \"Early Blight\",\n    \"confidence\": 0.84,\n    \"top_predictions\": [\n      { \"disease\": \"Early Blight\", \"confidence\": 0.84 },\n      { \"disease\": \"Septoria Leaf Spot\", \"confidence\": 0.11 }\n    ]\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/assistant/chat",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "assistant",
+                "chat"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Chat EN old shape (backward compatibility, no Top-3)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"How can I treat early blight in tomatoes?\",\n  \"language\": \"en\",\n  \"context\": { \"crop\": \"Tomato\", \"disease\": \"Early Blight\", \"confidence\": 0.94 },\n  \"conversation_history\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/assistant/chat",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "assistant",
+                "chat"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Chat EN general with conversation history",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What about prevention?\",\n  \"language\": \"en\",\n  \"context\": { \"crop\": \"Potato\", \"disease\": \"Late Blight\", \"confidence\": 0.88 },\n  \"conversation_history\": [\n    { \"role\": \"user\", \"content\": \"My potato leaves have dark spots.\" },\n    { \"role\": \"assistant\", \"content\": \"That may be late blight.\" }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/assistant/chat",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "assistant",
+                "chat"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Validation errors (expected failures)",
+      "item": [
+        {
+          "name": "POST Chat missing message (expect 422)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 422', function () { pm.response.to.have.status(422); });",
+                  "pm.test('validation envelope', function () { const e = pm.response.json().error; pm.expect(e.code).to.eql('VALIDATION_ERROR'); pm.expect(e.details).to.be.an('array'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"en\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/assistant/chat",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "assistant",
+                "chat"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Chat invalid Top-3 confidence (expect 422)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"hi\",\n  \"context\": {\n    \"top_predictions\": [\n      { \"disease\": \"Early Blight\", \"confidence\": 1.2 }\n    ]\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/assistant/chat",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "assistant",
+                "chat"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Scan Sync (metadata only)",
+      "item": [
+        {
+          "name": "POST Scans Sync (create/upsert batch)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+                  "const body = pm.response.json();",
+                  "pm.test('success envelope', function () { pm.expect(body.success).to.eql(true); });",
+                  "pm.test('device echoed', function () { pm.expect(body.data.device_id).to.eql('3f2c9a1e-7b4d-4c8e-9a10-5d6e7f8a9b0c'); });",
+                  "pm.test('two scans acknowledged', function () { pm.expect(body.data.scans.length).to.eql(2); });",
+                  "pm.test('statuses are created or updated (idempotent)', function () {",
+                  "  body.data.scans.forEach(function (s) { pm.expect(['created', 'updated']).to.include(s.status); pm.expect(s.server_id).to.be.a('number'); });",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"device_id\": \"3f2c9a1e-7b4d-4c8e-9a10-5d6e7f8a9b0c\",\n  \"scans\": [\n    {\n      \"client_scan_id\": \"scan-demo-1\",\n      \"crop_name\": \"Tomato\",\n      \"disease_name\": \"Tomato___Early_Blight\",\n      \"disease_id\": \"tomato_early_blight\",\n      \"confidence\": 0.91,\n      \"scanned_at\": \"2026-12-16T10:00:00.000Z\"\n    },\n    {\n      \"client_scan_id\": \"scan-demo-2\",\n      \"crop_name\": \"Potato\",\n      \"disease_name\": \"Potato___Late_Blight\",\n      \"disease_id\": \"potato_late_blight\",\n      \"confidence\": 0.84,\n      \"scanned_at\": \"2026-12-15T09:30:00.000Z\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/scans/sync",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "scans",
+                "sync"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Scans (list for device, newest first)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+                  "const body = pm.response.json();",
+                  "pm.test('success envelope', function () { pm.expect(body.success).to.eql(true); });",
+                  "pm.test('device-scoped list', function () { pm.expect(body.data.device_id).to.eql('3f2c9a1e-7b4d-4c8e-9a10-5d6e7f8a9b0c'); pm.expect(body.data.total).to.be.at.least(2); });",
+                  "pm.test('metadata only (no image bytes/path)', function () {",
+                  "  body.data.scans.forEach(function (s) {",
+                  "    pm.expect(s).to.have.property('server_id');",
+                  "    pm.expect(s).to.have.property('client_scan_id');",
+                  "    pm.expect(s).to.not.have.property('image_bytes');",
+                  "    pm.expect(s).to.not.have.property('image_path');",
+                  "  });",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/scans?device_id=3f2c9a1e-7b4d-4c8e-9a10-5d6e7f8a9b0c&limit=50&offset=0",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "scans"
+              ],
+              "query": [
+                {
+                  "key": "device_id",
+                  "value": "3f2c9a1e-7b4d-4c8e-9a10-5d6e7f8a9b0c"
+                },
+                {
+                  "key": "limit",
+                  "value": "50"
+                },
+                {
+                  "key": "offset",
+                  "value": "0"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Scans Sync (invalid - image_bytes rejected)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 422', function () { pm.response.to.have.status(422); });",
+                  "const body = pm.response.json();",
+                  "pm.test('error envelope', function () { pm.expect(body.success).to.eql(false); pm.expect(body.error.code).to.eql('VALIDATION_ERROR'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"device_id\": \"3f2c9a1e-7b4d-4c8e-9a10-5d6e7f8a9b0c\",\n  \"scans\": [\n    {\n      \"client_scan_id\": \"scan-bad-1\",\n      \"crop_name\": \"Tomato\",\n      \"disease_name\": \"Tomato___Early_Blight\",\n      \"confidence\": 0.9,\n      \"scanned_at\": \"2026-12-16T10:00:00.000Z\",\n      \"image_bytes\": \"AAAA\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/scans/sync",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "scans",
+                "sync"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Scans (invalid device_id)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 422', function () { pm.response.to.have.status(422); });",
+                  "const body = pm.response.json();",
+                  "pm.test('error envelope', function () { pm.expect(body.success).to.eql(false); pm.expect(body.error.code).to.eql('VALIDATION_ERROR'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/scans?device_id=short",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "scans"
+              ],
+              "query": [
+                {
+                  "key": "device_id",
+                  "value": "short"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

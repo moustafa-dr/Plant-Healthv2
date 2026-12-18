@@ -1,0 +1,32 @@
+# Example Caddyfile for automatic HTTPS in front of the backend container.
+#
+# Replace api.example.com with your real domain (DNS A/AAAA must point at the
+# server and ports 80/443 must be open), then run:
+#   caddy run --config Caddyfile
+#
+# Caddy obtains and renews the TLS certificate automatically and sets
+# X-Forwarded-For / X-Forwarded-Proto. The backend has TRUST_PROXY_HEADERS=true
+# in docker-compose.yml so its rate limiter keys on the real client IP.
+
+api.example.com {
+    encode gzip
+
+    @too_large {
+        request_body {
+            max_size 1MB
+        }
+    }
+    respond @too_large 413
+
+    reverse_proxy 127.0.0.1:8000 {
+        header_up X-Real-IP {remote_host}
+        transport http {
+            read_timeout 60s
+            write_timeout 60s
+        }
+    }
+
+    log {
+        output file /var/log/caddy/plant_health_access.log
+    }
+}

@@ -1,0 +1,47 @@
+# Single-instance production stack: backend + persistent SQLite volume.
+#
+# Run from ./backend:
+#   cp .env.example .env        # then edit values (AI provider, CORS, ...)
+#   docker compose up -d --build
+#   docker compose logs -f backend
+#
+# The API is bound to 127.0.0.1 only; put the HTTPS reverse proxy from
+# ./deploy/ (nginx or Caddy) in front of it. See README.md "Docker / production".
+#
+# Compose reads variable values from ./backend/.env automatically. Keep
+# DATABASE_URL on the /data volume (the default below) so synced scan
+# metadata survives container recreation.
+
+services:
+  backend:
+    build: .
+    image: plant-health-backend:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORT:-8000}:8000"
+    environment:
+      APP_NAME: ${APP_NAME:-Plant Health Backend}
+      APP_VERSION: ${APP_VERSION:-1.0.0}
+      ENVIRONMENT: ${ENVIRONMENT:-production}
+      DEBUG: ${DEBUG:-false}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      CORS_ORIGINS: ${CORS_ORIGINS:-*}
+      # Default is the named volume path; override only with another /data path.
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/plant_health.db}
+      AI_PROVIDER: ${AI_PROVIDER:-mock}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_BASE_URL: ${AI_BASE_URL:-https://api.openai.com/v1}
+      AI_MODEL: ${AI_MODEL:-gpt-4o-mini}
+      AI_TIMEOUT_SECONDS: ${AI_TIMEOUT_SECONDS:-30}
+      AI_MAX_TOKENS: ${AI_MAX_TOKENS:-800}
+      AI_TEMPERATURE: ${AI_TEMPERATURE:-0.3}
+      RATE_LIMIT_REQUESTS: ${RATE_LIMIT_REQUESTS:-30}
+      RATE_LIMIT_WINDOW_SECONDS: ${RATE_LIMIT_WINDOW_SECONDS:-60}
+      MAX_REQUEST_BYTES: ${MAX_REQUEST_BYTES:-262144}
+      # Behind the TLS reverse proxy: use its X-Forwarded-For for per-IP limits.
+      TRUST_PROXY_HEADERS: ${TRUST_PROXY_HEADERS:-true}
+    volumes:
+      - plant_health_data:/data
+
+volumes:
+  plant_health_data:

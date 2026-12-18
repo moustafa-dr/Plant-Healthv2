@@ -1,0 +1,3773 @@
+[
+  {
+    "id": "tomato_early_blight",
+    "cultural_control_en": [
+      "Remove and destroy infected lower leaves as soon as dark target-like spots appear.",
+      "Rotate tomatoes with unrelated crops for at least 2-3 years.",
+      "Stake plants and space them widely for good airflow.",
+      "Mulch and water at soil level to keep foliage dry."
+    ],
+    "cultural_control_bn": [
+      "গাঢ় দাগ দেখা মাত্রই নিচের আক্রান্ত পাতা তুলে ধ্বংস করুন।",
+      "কমপক্ষে ২-৩ বছর টমেটোর বদলে অন্য ফসল চাষ করে ফসল পর্যায় মানুন।",
+      "চারা খুঁটিতে বাঁধুন এবং ভালো বাতাস চলাচলের জন্য পর্যাপ্ত দূরত্বে রোপণ করুন।",
+      "মালচিং করুন এবং পাতা ভেজা রাখতে না পারার জন্য গোড়ায় পানি দিন।"
+    ],
+    "cultural_control_ur": [
+      "گہرے دھبے نظر آنے پر فوراً نیچے کے متاثرہ پتے توڑ کر تباہ کر دیں۔",
+      "کم از کم ۲-۳ سال ٹماٹر کی جگہ دوسری فصلیں اگا کر فصل کی گردش کریں۔",
+      "پودوں کو سہارا دیں اور ہوا کی اچھی گردش کے لیے مناسب فاصلے پر لگائیں۔",
+      "ملچنگ کریں اور پتے گیلا رکھنے سے بچنے کے لیے مٹی کی سطح پر پانی دیں۔"
+    ],
+    "chemical_control_en": [
+      "Spray protectant fungicides such as chlorothalonil or mancozeb at the first symptoms.",
+      "Copper-based fungicides also help when applied early.",
+      "Always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "প্রথম লক্ষণ দেখা মাত্র ক্লোরোথালোনিল বা ম্যানকোজেব জাতীয় ছত্রাকনাশক স্প্রে করুন।",
+      "প্রাথমিক পর্যায়ে প্রয়োগ করলে তামা-ভিত্তিক ছত্রাকনাশকও উপকারী।",
+      "সবসময় পণ্যের লেবেল এবং স্থানীয় কৃষি সম্প্রসারণ কর্মকর্তাদের পরামর্শ অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "پہلی علامات پر کلوروٹھالونل یا مینکوزب جیسے فنگی سائیڈ کا چھڑکاؤ کریں۔",
+      "شروع میں لگائیں تو تانبے پر مبنی فنگی سائیڈ بھی مفید ہیں۔",
+      "ہمیشہ مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis or Trichoderma-based biofungicides.",
+      "Spray neem oil as a supplementary protective treatment."
+    ],
+    "biological_control_bn": [
+      "ব্যাসিলাস সাবটিলিস বা ট্রাইকোডার্মা-ভিত্তিক জৈব ছত্রাকনাশক প্রয়োগ করুন।",
+      "অতিরিক্ত সুরক্ষা হিসেবে নিম তেল স্প্রে করুন।"
+    ],
+    "biological_control_ur": [
+      "باسیلس سبٹیلیس یا ٹرائیکوڈرما پر مبنی بائیو فنگی سائیڈ لگائیں۔",
+      "اضافی تحفظ کے لیے نیم کا تیل چھڑکیں۔"
+    ],
+    "prevention_tips_en": [
+      "Plant certified disease-free seed and resistant varieties.",
+      "Clear all tomato debris at season's end to cut carryover spores.",
+      "Avoid overhead irrigation; water early in the day at the base."
+    ],
+    "prevention_tips_bn": [
+      "রোগমুক্ত প্রত্যয়িত বীজ ও প্রতিরোধী জাত বপন করুন।",
+      "মৌসুম শেষে টমেটোর সব আবর্জনা সরিয়ে ফেলুন যাতে স্পোর না থাকে।",
+      "পাতায় পানি দেবেন না; দিনের শুরুতে গোড়ায় পানি দিন।"
+    ],
+    "prevention_tips_ur": [
+      "تصدیق شدہ صاف بیج اور بیماری برداشت کرنے والی اقسام لگائیں۔",
+      "موسم ختم ہونے پر ٹماٹر کا تمام ملبہ ہٹا دیں تاکہ بیضے باقی نہ رہیں۔",
+      "پتوں پر پانی نہ دیں؛ دن کے شروع میں بنیاد پر پانی دیں۔"
+    ]
+  },
+  {
+    "id": "potato_late_blight",
+    "cultural_control_en": [
+      "Plant certified disease-free seed tubers only.",
+      "Destroy infected plants and volunteer potatoes immediately.",
+      "Hill soil well and space rows for fast drying; avoid overhead watering."
+    ],
+    "cultural_control_bn": [
+      "শুধুমাত্র রোগমুক্ত প্রত্যয়িত বীজ আলু রোপণ করুন।",
+      "আক্রান্ত গাছ ও অবাঞ্ছিত আলু গাছ সঙ্গে সঙ্গে ধ্বংস করুন।",
+      "গাছের গোড়ায় মাটি ভালোভাবে তুলে দিন এবং সারির মধ্যে দূরত্ব রাখুন; পাতায় পানি দেবেন না।"
+    ],
+    "cultural_control_ur": [
+      "صرف تصدیق شدہ بیماری سے پاک بیج کے کنڈے لگائیں۔",
+      "متاثرہ پودوں اور بچھڑے ہوئے آلو کے پودوں کو فوراً تباہ کر دیں۔",
+      "پودوں کی بنیاد پر مٹی چڑھائیں اور قطاروں میں فاصلہ رکھیں؛ پتوں پر پانی نہ دیں۔"
+    ],
+    "chemical_control_en": [
+      "Use protectant fungicides such as mancozeb or chlorothalonil before wet weather.",
+      "Systemic products, for example cymoxanil or metalaxyl-based, may be needed in high pressure.",
+      "Follow the product label and consult local agricultural extension officers."
+    ],
+    "chemical_control_bn": [
+      "আর্দ্র আবহাওয়ার আগে ম্যানকোজেব বা ক্লোরোথালোনিল জাতীয় প্রতিরোধমূলক ছত্রাকনাশক ব্যবহার করুন।",
+      "সংক্রমণ বাড়লে সিস্টেমিক ছত্রাকনাশক, যেমন সাইমোক্সানিল, প্রয়োজন হতে পারে।",
+      "পণ্যের লেবেল অনুসরণ করুন এবং স্থানীয় কৃষি সম্প্রসারণ কর্মকর্তাদের পরামর্শ নিন।"
+    ],
+    "chemical_control_ur": [
+      "گیلے موسم سے پہلے مینکوزب یا کلوروٹھالونل جیسے حفاظتی فنگی سائیڈ استعمال کریں۔",
+      "شدید حملے میں سسٹیمیٹک فنگی سائیڈ، مثلاً سائی موکسانل، درکار ہو سکتے ہیں۔",
+      "مصنوعات کے لیبل پر عمل کریں اور مقامی زرعی ایکسٹینشن افسران سے رجوع کریں۔"
+    ],
+    "biological_control_en": [
+      "Copper-based products give partial protection in organic programs.",
+      "Some Bacillus-based biofungicides can supplement, not replace, protective sprays."
+    ],
+    "biological_control_bn": [
+      "জৈব চাষে তামা-ভিত্তিক পণ্য আংশিক সুরক্ষা দেয়।",
+      "ব্যাসিলাস-ভিত্তিক জৈব ছত্রাকনাশক প্রতিরোধমূলক স্প্রের পরিপূরক হতে পারে, বিকল্প নয়।"
+    ],
+    "biological_control_ur": [
+      "نامیاتی کاشت میں تانبے پر مبنی مصنوعات جزوی تحفظ دیتی ہیں۔",
+      "باسیلس پر مبنی بائیو فنگی سائیڈ حفاظتی اسپرے کے مکمل ہو سکتے ہیں، متبادل نہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Start each season with certified seed and clean, well-drained fields.",
+      "Remove cull piles and volunteer plants before planting.",
+      "Harvest in dry weather and store only cool, dry, healthy tubers."
+    ],
+    "prevention_tips_bn": [
+      "প্রতি মৌসুমে প্রত্যয়িত বীজ ও পরিষ্কার, সুনিষ্কাশন জমি দিয়ে শুরু করুন।",
+      "রোপণের আগে ফেলে রাখা আলুর স্তূপ ও আবর্জনার গাছ সরান।",
+      "শুষ্ক আবহাওয়ায় ফসল তুলুন এবং শীতল, শুষ্ক ও সুস্থ আলুই সংরক্ষণ করুন।"
+    ],
+    "prevention_tips_ur": [
+      "ہر موسم کا آغاز تصدیق شدہ بیج اور صاف، اچھی نکاسی والے کھیت سے کریں۔",
+      "بونے سے پہلے ضائع آلو کے ڈھیر اور خود رو پودے ہٹا دیں۔",
+      "خشک موسم میں فصل اکٹھی کریں اور صرف ٹھنڈے، خشک، صحت مند کنڈے ذخیرہ کریں۔"
+    ]
+  },
+  {
+    "id": "corn_northern_leaf_blight",
+    "cultural_control_en": [
+      "Plant resistant hybrids where available.",
+      "Rotate corn with unrelated crops and bury or plow down infected residue."
+    ],
+    "cultural_control_bn": [
+      "সম্ভব হলে রোগ প্রতিরোধী হাইব্রিড জাত বপন করুন।",
+      "ভুট্টার সাথে অসম্পর্কিত ফসলের পর্যায় চালান এবং আক্রান্ত আবর্জনা মাটিচাপা দিন।"
+    ],
+    "cultural_control_ur": [
+      "ممکن ہو تو بیماری برداشت کرنے والے ہائبرڈ اقسام لگائیں۔",
+      "مکئی کے ساتھ غیر متعلق فصلوں کی گردش کریں اور متاثرہ ملبے کو مٹی میں دبا دیں۔"
+    ],
+    "chemical_control_en": [
+      "Scout lower leaves; fungicides such as azoxystrobin or propiconazole protect the ear leaf.",
+      "Time sprays between tasseling and early silking when lesions are spreading.",
+      "Follow the product label and local extension recommendations."
+    ],
+    "chemical_control_bn": [
+      "নিচের পাতা পর্যবেক্ষণ করুন; অ্যাজোক্সিস্ট্রোবিন বা প্রোপিকোনাজল জাতীয় ছত্রাকনাশক গুরুত্বপূর্ণ পাতা রক্ষা করে।",
+      "দাগ ছড়াতে থাকলে শীর্ষমঞ্জরি থেকে সিল্ক বের হওয়ার সময়ের মধ্যে স্প্রে করুন।",
+      "পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণের পরামর্শ অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "نیچے کے پتوں کا معائنہ کریں؛ ایزوآکسی سٹروبین یا پروپیکونازول جیسے فنگی سائیڈ اہم پتوں کی حفاظت کرتے ہیں۔",
+      "دھبے پھیل رہے ہوں تو بال ٹیسیل اور ریشے نکلنے کے درمیان اسپرے کریں۔",
+      "مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Bacillus subtilis biofungicides can reduce leaf infection when applied early.",
+      "Trichoderma soil amendments help decompose infected residue."
+    ],
+    "biological_control_bn": [
+      "প্রাথমিক পর্যায়ে প্রয়োগ করলে ব্যাসিলাস সাবটিলিস জৈব ছত্রাকনাশক পাতার সংক্রমণ কমায়।",
+      "মাটিতে ট্রাইকোডার্মা মেশালে আক্রান্ত আবর্জনা দ্রুত পচে যায়।"
+    ],
+    "biological_control_ur": [
+      "شروع میں لگائیں تو باسیلس سبٹیلیس بائیو فنگی سائیڈ پتوں کے انفیکشن کم کرتے ہیں۔",
+      "مٹی میں ٹرائیکوڈرما ملا دینے سے متاثرہ ملبہ جلد گل جاتا ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Plow under or compost corn residue after harvest.",
+      "Keep 2-3 years between corn crops in the same field.",
+      "Choose resistant hybrids every season."
+    ],
+    "prevention_tips_bn": [
+      "ফসল তোলার পর ভুট্টার আবর্জনা মাটিতে মিশিয়ে দিন বা কম্পোস্ট করুন।",
+      "একই জমিতে ভুট্টা চাষের মধ্যে ২-৩ বছর বিরতি রাখুন।",
+      "প্রতি মৌসুমে রোগ প্রতিরোধী হাইব্রিড বেছে নিন।"
+    ],
+    "prevention_tips_ur": [
+      "کٹائی کے بعد مکئی کا ملبہ مٹی میں ملا دیں یا کمپوسٹ بنائیں۔",
+      "ایک ہی کھیت میں مکئی کی فصلوں کے درمیان ۲-۳ سال کا وقفہ رکھیں۔",
+      "ہر موسم بیماری برداشت کرنے والے ہائبرڈ کا انتخاب کریں۔"
+    ]
+  },
+  {
+    "id": "apple_scab",
+    "cultural_control_en": [
+      "Rake and destroy or compost fallen leaves in autumn.",
+      "Prune the canopy to improve airflow and faster drying.",
+      "Plant scab-resistant varieties when establishing new orchards."
+    ],
+    "cultural_control_bn": [
+      "শরৎকালে ঝরে পড়া পাতা ঝাড়ু দিয়ে তুলে ধ্বংস করুন বা কম্পোস্ট করুন।",
+      "বাতাস চলাচল ও দ্রুত শুকানোর জন্য গাছের ছাউনি ছাঁটাই করুন।",
+      "নতুন বাগান স্থাপনের সময় রোগ প্রতিরোধী জাত বেছে নিন।"
+    ],
+    "cultural_control_ur": [
+      "خزاں میں گرتے ہوئے پتے جھاڑ کر اکٹھے کریں اور تباہ کریں یا کمپوسٹ بنائیں۔",
+      "ہوا کی گردش اور جلد خشک ہونے کے لیے درخت کا تاج کاٹ کر کھلا کریں۔",
+      "نئے باغ لگاتے وقت بیماری برداشت کرنے والی اقسام کا انتخاب کریں۔"
+    ],
+    "chemical_control_en": [
+      "Apply protectant fungicides such as captan, sulfur, or myclobutanil from green tip through bloom.",
+      "Copper or lime-sulfur sprays at bud break can reduce early infection.",
+      "Follow the label and your local extension spray schedule."
+    ],
+    "chemical_control_bn": [
+      "কুঁড়ি ফোটার শুরু থেকে ফুল ফোটা পর্যন্ত ক্যাপ্টান, সালফার বা মাইক্লোবুটানিল জাতীয় ছত্রাকনাশক প্রয়োগ করুন।",
+      "কুঁড়ি ফোটার সময় তামা বা চুন-সালফার স্প্রে প্রাথমিক সংক্রমণ কমায়।",
+      "লেবেল অনুসরণ করুন এবং স্থানীয় কৃষি বিভাগের স্প্রে-তালিকা মেনে চলুন।"
+    ],
+    "chemical_control_ur": [
+      "کلی کھلنے سے پھول آنے تک کیپٹن، گندھک یا مائکلو بیوٹانل جیسے فنگی سائیڈ لگائیں۔",
+      "کلی کھلنے کے وقت تانبا یا چونے والی گندھک کا اسپرے ابتدائی انفیکشن کم کرتا ہے۔",
+      "لیبل پر عمل کریں اور مقامی زرعی ایکسٹینشن کے اسپرے شیڈول کی پیروی کریں۔"
+    ],
+    "biological_control_en": [
+      "Sulfur and copper compounds are accepted options in organic orchards.",
+      "Bacillus subtilis and Trichoderma products may supplement leaf-litter treatment."
+    ],
+    "biological_control_bn": [
+      "জৈব বাগানে সালফার ও তামার যৌগ গ্রহণযোগ্য বিকল্প।",
+      "ব্যাসিলাস সাবটিলিস ও ট্রাইকোডার্মা পণ্য ঝরা পাতার ব্যবস্থাপনায় সহায়ক হতে পারে।"
+    ],
+    "biological_control_ur": [
+      "نامیاتی باغات میں گندھک اور تانبے کے مرکبات قابل قبول آپشن ہیں۔",
+      "باسیلس سبٹیلیس اور ٹرائیکوڈرما کی مصنوعات گرے پتوں کے انتظام میں معاون ہو سکتی ہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Shred or remove leaf litter each fall to cut the spring spore load.",
+      "Keep trees open and vigorous with yearly pruning and balanced fertilizer.",
+      "Choose resistant cultivars for new plantings."
+    ],
+    "prevention_tips_bn": [
+      "প্রতি শরৎে ঝরা পাতা গুঁড়া করে মিশিয়ে দিন বা সরিয়ে ফেলুন যাতে বসন্তে স্পোর কমে।",
+      "বছরে ছাঁটাই ও সুষম সার দিয়ে গাছ খোলামেলা ও সবল রাখুন।",
+      "নতুন রোপণের জন্য রোগ প্রতিরোধী জাত বেছে নিন।"
+    ],
+    "prevention_tips_ur": [
+      "ہر خزاں گرے پتے کاٹ کر ملا دیں یا ہٹا دیں تاکہ بہار میں بیضے کم ہوں۔",
+      "سالانہ چھالائی اور متوازن کھاد سے درخت کھلے اور توانا رکھیں۔",
+      "نئی پودائی کے لیے محفوظ اقسام منتخب کریں۔"
+    ]
+  },
+  {
+    "id": "grape_black_rot",
+    "cultural_control_en": [
+      "Prune out mummified berries and infected canes during dormancy.",
+      "Remove or bury all diseased fruit and leaf litter from the vineyard.",
+      "Train vines and manage weeds so clusters dry quickly."
+    ],
+    "cultural_control_bn": [
+      "গাছ ঘুমন্ত অবস্থায় শুকিয়ে কালো হয়ে যাওয়া বেরি ও রোগাক্রান্ত ডাল ছাঁটাই করুন।",
+      "আঙুর ক্ষেত থেকে সব রোগাক্রান্ত ফল ও ঝরা পাতা সরিয়ে ফেলুন বা মাটিচাপা দিন।",
+      "ভাইন গুছিয়ে বাঁধুন এবং আগাছা নিয়ন্ত্রণ করুন যাতে মুকুল দ্রুত শুকায়।"
+    ],
+    "cultural_control_ur": [
+      "سردیوں میں سیاہ، مرجھائی ہوئی بیریاں اور متاثرہ شاخیں کاٹ کر ہٹا دیں۔",
+      "انگور کے باغ سے تمام بیمار پھل اور گرے پتے ہٹا دیں یا مٹی میں دبا دیں۔",
+      "بیلوں کو جوڑ باندھیں اور جڑی بوٹیاں قابو میں رکھیں تاکہ خوشے جلد خشک ہوں۔"
+    ],
+    "chemical_control_en": [
+      "Spray fungicides such as myclobutanil, mancozeb, or captan from pre-bloom to 4 weeks after bloom.",
+      "Early-season coverage is critical because spores splash from old mummies in rain.",
+      "Follow the product label and local extension guidance."
+    ],
+    "chemical_control_bn": [
+      "ফুল আসার আগে থেকে ফুল ফোটার ৪ সপ্তাহ পর্যন্ত মাইক্লোবুটানিল, ম্যানকোজেব বা ক্যাপ্টান জাতীয় ছত্রাকনাশক স্প্রে করুন।",
+      "পুরনো শুকনো বেরি থেকে বৃষ্টির ছিটে স্পোর ছড়ায়, তাই মৌসুমের শুরুর স্প্রে অত্যন্ত জরুরি।",
+      "পণ্যের লেবেল ও স্থানীয় কৃষি পরামর্শ অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "پھول آنے سے پہلے سے پھول کے چار ہفتے بعد تک مائکلو بیوٹانل، مینکوزب یا کیپٹن جیسے فنگی سائیڈ اسپرے کریں۔",
+      "پرانی خشک بیریوں سے بارش کے چھینٹوں سے بیضے پھیلتے ہیں، اس لیے موسم کے شروع کا اسپرے ضروری ہے۔",
+      "مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی رہنمائی پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Bacillus subtilis biofungicides can support an integrated program.",
+      "Copper sprays such as Bordeaux mixture give partial organic protection."
+    ],
+    "biological_control_bn": [
+      "সমন্বিত ব্যবস্থাপনায় ব্যাসিলাস সাবটিলিস জৈব ছত্রাকনাশক সহায়ক হতে পারে।",
+      "তামার স্প্রে, যেমন বোর্দো মিশ্রণ, জৈব পদ্ধতিতে আংশিক সুরক্ষা দেয়।"
+    ],
+    "biological_control_ur": [
+      "باسیلس سبٹیلیس بائیو فنگی سائیڈ مشترکہ انتظام میں مددگار ہو سکتے ہیں۔",
+      "تانبے کا اسپرے، جیسے بورڈو مکسچر، نامیاتی طریقے میں جزوی تحفظ دیتا ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Clean up every mummy and infected cane before bud break each spring.",
+      "Maintain an open canopy with summer shoot positioning.",
+      "Consider resistant varieties when replanting."
+    ],
+    "prevention_tips_bn": [
+      "প্রতি বসন্তে কুঁড়ি ফোটার আগে সব শুকনো কালো বেরি ও রোগাক্রান্ত ডাল পরিষ্কার করুন।",
+      "গ্রীষ্মে অঙ্কুর গুছিয়ে সাজিয়ে ছাউনি খোলামেলা রাখুন।",
+      "পুনরায় রোপণ করলে রোগ প্রতিরোধী জাত বিবেচনা করুন।"
+    ],
+    "prevention_tips_ur": [
+      "ہر بہار کلی کھلنے سے پہلے تمام خشک سیاہ بیریاں اور متاثرہ شاخیں صاف کریں۔",
+      "گرمیوں میں ٹہنیوں کی مناسب ترتیب سے پودا کھلا رکھیں۔",
+      "دوبارہ لگانے کے وقت محفوظ اقسام پر غور کریں۔"
+    ]
+  },
+  {
+    "id": "corn_cercospora_leaf_spot",
+    "cultural_control_en": [
+      "Plant gray leaf spot-resistant hybrids.",
+      "Rotate to soybeans or other non-grass crops where residue is heavily infected.",
+      "Till under corn residue where erosion is not a concern."
+    ],
+    "cultural_control_bn": [
+      "ধূসর পাতা-দাগ প্রতিরোধী হাইব্রিড জাত বপন করুন।",
+      "আবর্জনায় সংক্রমণ বেশি থাকলে সয়াবিন বা অন্য অঘাসজাতীয় ফসলে পর্যায় ঘুরান।",
+      "যেখানে মাটি সরে যাওয়ার ঝুঁকি নেই, সেখানে ভুট্টার আবর্জনা মাটিতে মিশিয়ে দিন।"
+    ],
+    "cultural_control_ur": [
+      "گرے لیف اسپاٹ برداشت کرنے والے ہائبرڈ اقسام لگائیں۔",
+      "جہاں ملبے میں انفیکشن زیادہ ہو وہاں سویا بین یا دیگر غیر گراس فصلوں کی گردش اپنائیں۔",
+      "جہاں مٹی کے بہاؤ کا خطرہ نہ ہو، وہاں مکئی کا ملبہ مٹی میں ملا دیں۔"
+    ],
+    "chemical_control_en": [
+      "Scout from tasseling onward; use fungicides such as azoxystrobin or propiconazole if lesions reach the ear leaf.",
+      "One well-timed spray between silking and early grain fill often suffices.",
+      "Follow the label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "শীর্ষমঞ্জরি আসার পর পর্যবেক্ষণ করুন; দাগ উপরের গুরুত্বপূর্ণ পাতায় পৌঁছালে অ্যাজোক্সিস্ট্রোবিন বা প্রোপিকোনাজল স্প্রে করুন।",
+      "সিল্ক বের হওয়া থেকে দানা গঠনের শুরুর মধ্যে একবার সময়মতো স্প্রেই প্রায়ই যথেষ্ট।",
+      "লেবেল অনুসরণ করুন এবং স্থানীয় কৃষি সম্প্রসারণের পরামর্শ নিন।"
+    ],
+    "chemical_control_ur": [
+      "بال ٹیسیل کے بعد معائنہ کریں؛ اگر دھبے اوپر کے اہم پتوں تک پہنچیں تو ایزوآکسی سٹروبین یا پروپیکونازول جیسے فنگی سائیڈ لگائیں۔",
+      "ریشے نکلنے سے دانے بننے کے شروع تک ایک وقت پر کیا گیا اسپرے اکثر کافی ہوتا ہے۔",
+      "لیبل پر عمل کریں اور مقامی زرعی ایکسٹینشن کا مشورہ لیں۔"
+    ],
+    "biological_control_en": [
+      "Bacillus subtilis-based biofungicides may slow lesion development.",
+      "Trichoderma amendments speed decay of infected residue between seasons."
+    ],
+    "biological_control_bn": [
+      "ব্যাসিলাস সাবটিলিস-ভিত্তিক জৈব ছত্রাকনাশক দাগ বিস্তার ধীর করতে পারে।",
+      "মৌসুমের মাঝে ট্রাইকোডার্মা মেশালে সংক্রমিত আবর্জনা দ্রুত পচে।"
+    ],
+    "biological_control_ur": [
+      "باسیلس سبٹیلیس پر مبنی بائیو فنگی سائیڈ دھبوں کا پھیلاؤ سست کر سکتے ہیں۔",
+      "موسموں کے درمیان ٹرائیکوڈرما ملا دینے سے متاثرہ ملبہ جلد سڑتا ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Favor resistant hybrids and wider row spacing for airflow.",
+      "Manage residue and rotate crops every season.",
+      "Avoid continuous corn in fields with a gray leaf spot history."
+    ],
+    "prevention_tips_bn": [
+      "রোগ প্রতিরোধী হাইব্রিড এবং বাতাস চলাচলের জন্য সারিতে বেশি দূরত্ব রাখুন।",
+      "প্রতি মৌসুমে আবর্জনা ব্যবস্থাপনা ও ফসল পর্যায় মানুন।",
+      "ধূসর পাতা-দাগের ইতিহাস থাকা জমিতে টানা ভুট্টা চাষ এড়িয়ে চলুন।"
+    ],
+    "prevention_tips_ur": [
+      "محفوظ ہائبرڈ اقسام اور ہوا کی گردش کے لیے قطاروں میں زیادہ فاصلہ رکھیں۔",
+      "ہر موسم میں ملبے کا انتظام اور فصل کی گردش کریں۔",
+      "گرے لیف اسپاٹ کی تاریخ والے کھیتوں میں مسلسل مکئی لگانے سے گریز کریں۔"
+    ]
+  },
+  {
+    "id": "healthy",
+    "cultural_control_en": [
+      "Keep monitoring leaves weekly for early spots, discoloration, or pests.",
+      "Maintain balanced fertilization and correct irrigation for steady growth.",
+      "Keep the field free of weeds that shelter insects and pathogens."
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে পাতায় দাগ, রঙ পরিবর্তন বা পোকামাকড়ের জন্য নজর রাখুন।",
+      "সুষম সার প্রয়োগ ও সঠিক সেচে গাছের স্বাভাবিক বৃদ্ধি বজায় রাখুন।",
+      "পোকামাকড় ও রোগজীবাণুর আশ্রয়দাতা আগাছা মাঠ থেকে পরিষ্কার রাখুন।"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے پتوں پر دھبوں، رنگ کی تبدیلی یا کیڑوں کی نگرانی کریں۔",
+      "متوازن کھاد اور درست آبپاشی سے پودے کی مستحکم نشوونما برقرار رکھیں۔",
+      "میدان کو ان جڑی بوٹیوں سے پاک رکھیں جو کیڑوں اور جراثیم کی پناہ گاہ ہیں۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Continue scouting so symptoms are caught in the first days.",
+      "Rotate crops next season to prevent pathogen buildup in the soil.",
+      "Use certified seed and clean tools to avoid introducing disease."
+    ],
+    "prevention_tips_bn": [
+      "নিয়মিত মাঠ পরিদর্শন চালিয়ে যান যাতে প্রথম দিনেই উপসর্গ ধরা পড়ে।",
+      "মাটিতে রোগজীবাণু জমা ঠেকাতে পরের মৌসুমে ফসল আবর্তন করুন।",
+      "রোগ প্রবেশ ঠেকাতে প্রত্যয়িত বীজ ও পরিষ্কার যন্ত্রপাতি ব্যবহার করুন।"
+    ],
+    "prevention_tips_ur": [
+      "میدانی معائنہ جاری رکھیں تاکہ علامات پہلے ہی دن پکڑی جا سکیں۔",
+      "مٹی میں جراثیم جمع ہونے سے بچنے کے لیے اگلے سیزن میں فصل کی تبدیلی کریں۔",
+      "بیماری کے داخلے سے بچنے کے لیے مصدقہ بیج اور صاف اوزار استعمال کریں۔"
+    ]
+  },
+  {
+    "id": "apple_black_rot",
+    "cultural_control_en": [
+      "Prune out dead wood, cankers, and mummified fruit during dormancy.",
+      "Remove and destroy mummified fruit and fallen leaves around the tree.",
+      "Improve air circulation by thinning the canopy each winter."
+    ],
+    "cultural_control_bn": [
+      "সুপ্ত অবস্থায় মৃত কাঠ, ক্যানকার ও শুকনো হয়ে টিকে থাকা ফল ছাঁটাই করে সরান।",
+      "গাছের নিচে পড়ে থাকা শুকনো ফল ও পাতা সরিয়ে ধ্বংস করুন।",
+      "প্রতি শীতে ডাল পাতলা করে পাতার মুকুটে বাতাস চলাচল উন্নত করুন।"
+    ],
+    "cultural_control_ur": [
+      "سکون کے زمانے میں مردہ لکڑی، زخموں اور سوکھے پھلوں کی کٹائی کریں۔",
+      "درخت کے گرد گرے سوکھے پھل اور پتے ہٹا کر تلف کریں۔",
+      "ہر سردی میں درخت کو ہلکا کر کے ہوا کی گردش بہتر بنائیں۔"
+    ],
+    "chemical_control_en": [
+      "Apply a protectant fungicide (e.g. captan or myclobutanil) from bud break in wet weather.",
+      "Repeat fungicide sprays on the label interval while bloom and young fruit remain wet.",
+      "Follow the product label and local extension advice; observe the pre-harvest interval."
+    ],
+    "chemical_control_bn": [
+      "প্রোটেকট্যান্ট ছত্রাকনাশক (যেমন ক্যাপটান বা মাইক্লোবিউটানিল) কুঁড়ি ফোটার পর থেকে প্রয়োগ করুন।",
+      "ফুল ও ছোট ফলের সময় ভেজা আবহাওয়ায় লেবেলের ব্যবধানে ছত্রাকনাশক স্প্রে পুনরাবৃত্তি করুন।",
+      "পণ্যের লেবেল ও স্থানীয় সম্প্রসারণ পরামর্শ মেনে চলুন এবং ফসল তোলার আগের সময় বজায় রাখুন।"
+    ],
+    "chemical_control_ur": [
+      "محفوظ فنگسائڈ (مثلاً کیپٹان یا مائیکلوبیوٹانِل) کلیاں کھلنے سے مرطوب موسم میں لگائیں۔",
+      "پھول اور چھوٹے پھل کے وقت گیلی حالت میں لیبل کے وقفے سے اسپرے دہرائیں۔",
+      "پروڈکٹ لیبل اور مقامی توسیعی مشورے کی پاسداری کریں اور فصل سے پہلے کا وقفہ ملحوظ رکھیں۔"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis before rainy periods to slow lesion development.",
+      "Use a copper-based biofungicide on pruning wounds in dry weather."
+    ],
+    "biological_control_bn": [
+      "বর্ষাকালীন সময়ের আগে ব্যাসিলাস সাবটিলিস স্প্রে করুন যাতে ক্ষত ধীরে ছড়ায়।",
+      "শুষ্ক আবহাওয়ায় ছাঁটাইয়ের ক্ষতে তামাভিত্তিক জৈব ছত্রাকনাশক ব্যবহার করুন।"
+    ],
+    "biological_control_ur": [
+      "بارش سے پہلے بیکیلس سَبٹِلس اسپرے کریں تاکہ زخم آہستہ بڑھیں۔",
+      "خشک موسم میں کٹائی کے زخموں پر تانبے پر مبنی حیاتیاتی فنگسائڈ لگائیں۔"
+    ],
+    "prevention_tips_en": [
+      "Sanitize the orchard every winter by removing all mummified fruit.",
+      "Choose scab-resistant apple varieties for new plantings.",
+      "Keep trees vigorous with balanced nutrition to resist infection."
+    ],
+    "prevention_tips_bn": [
+      "প্রতি শীতে সব শুকনো ফল সরিয়ে বাগান জীবাণুমুক্ত করুন।",
+      "নতুন রোপণের জন্য স্ক্যাব-প্রতিরোধী আপেলের জাত বেছে নিন।",
+      "সংক্রমণ প্রতিরোধে সুষম পুষ্টিতে গাছ সতেজ রাখুন।"
+    ],
+    "prevention_tips_ur": [
+      "ہر سردی میں تمام سوکھے پھل ہٹا کر باغ کو صاف رکھیں۔",
+      "نئی کاشت کے لیے اسکيب کے خلاف مزاحم سیب کی اقسام منتخب کریں۔",
+      "متوازن غذائیت سے درختوں کو مضبوط رکھیں تاکہ وہ بیماری کا مقابلہ کریں۔"
+    ]
+  },
+  {
+    "id": "apple_cedar_apple_rust",
+    "cultural_control_en": [
+      "Remove nearby red cedar or juniper where the rust overwinters.",
+      "Prune infected branches and destroy galls during dormancy.",
+      "Improve light and airflow through the canopy to dry leaves faster."
+    ],
+    "cultural_control_bn": [
+      "আশেপাশের লাল সিডার বা জুনিপার সরান, যেখানে এই মরিচা শীতকালে টিকে থাকে।",
+      "সুপ্ত অবস্থায় আক্রান্ত ডাল ছাঁটাই করে গল ধ্বংস করুন।",
+      "পাতা দ্রুত শুকাতে মুকুটে আলো ও বাতাস চলাচল বাড়ান।"
+    ],
+    "cultural_control_ur": [
+      "قریبی سرخ دیودار یا جونیپر ہٹائیں جہاں یہ زنگ سردیوں میں رہتا ہے۔",
+      "سکون کے زمانے میں متاثرہ شاخیں کاٹ کر گالز تلف کریں۔",
+      "پتے جلد خشک ہوں اس کے لیے درخت میں روشنی اور ہوا کی گردش بڑھائیں۔"
+    ],
+    "chemical_control_en": [
+      "Apply a protectant fungicide (e.g. myclobutanil) at bud break and repeat on the label interval.",
+      "Continue sprays while cedar-apple rust galls release spores in spring.",
+      "Follow the label and local extension advice, respecting the pre-harvest interval."
+    ],
+    "chemical_control_bn": [
+      "কুঁড়ি ফোটার সময় প্রোটেকট্যান্ট ছত্রাকনাশক (যেমন মাইক্লোবিউটানিল) দিন ও লেবেলের ব্যবধানে পুনরাবৃত্তি করুন।",
+      "বসন্তে গল স্পোর ছাড়ার সময় স্প্রে চালিয়ে যান।",
+      "লেবেল ও স্থানীয় সম্প্রসারণ পরামর্শ মেনে চলুন এবং ফসল তোলার আগের সময় বজায় রাখুন।"
+    ],
+    "chemical_control_ur": [
+      "کلیاں کھلنے پر محفوظ فنگسائڈ (مثلاً مائیکلوبیوٹانِل) لگائیں اور لیبل کے وقفے سے دہرائیں۔",
+      "بہار میں گالز کے اسپور چھوڑنے تک اسپرے جاری رکھیں۔",
+      "لیبل اور مقامی توسیعی مشورے کی پاسداری کریں اور فصل سے پہلے کا وقفہ ملحوظ رکھیں۔"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis from early spring to reduce leaf infection.",
+      "Use copper-based biofungicide at dormant stage where permitted."
+    ],
+    "biological_control_bn": [
+      "বসন্তের শুরু থেকে ব্যাসিলাস সাবটিলিস স্প্রে করে পাতায় সংক্রমণ কমিয়ে আনুন।",
+      "যেখানে অনুমোদিত সেখানে সুপ্ত অবস্থায় তামাভিত্তিক জৈব ছত্রাকনাশক ব্যবহার করুন।"
+    ],
+    "biological_control_ur": [
+      "بہار کے آغاز سے بیکیلس سَبٹِلس اسپرے کریں تاکہ پتوں کا انفیکشن کم ہو۔",
+      "جہاں اجازت ہو وہاں سکون کے زمانے میں تانبے پر مبنی حیاتیاتی فنگسائڈ استعمال کریں۔"
+    ],
+    "prevention_tips_en": [
+      "Avoid planting apples close to red cedar windbreaks.",
+      "Select rust-resistant apple cultivars for new orchards.",
+      "Rake and destroy fallen leaves to cut the overwintering source."
+    ],
+    "prevention_tips_bn": [
+      "লাল সিডার বায়ুপ্রতিরোধকের কাছে আপেল রোপণ এড়িয়ে চলুন।",
+      "নতুন বাগানের জন্য মরিচা-প্রতিরোধী আপেলের জাত নির্বাচন করুন।",
+      "শীতকালীন উৎস কমানোর জন্য পড়ে থাকা পাতা একত্র করে ধ্বংস করুন।"
+    ],
+    "prevention_tips_ur": [
+      "سرخ دیودار کی ہوا روک کے قریب سیب لگانے سے گریز کریں۔",
+      "نئے باغات کے لیے زنگ کے خلاف مزاحم سیب کی اقسام منتخب کریں۔",
+      "گرے ہوئے پتے اکٹھے کر کے تلف کریں تاکہ سردیوں کا ذخیرہ کم ہو۔"
+    ]
+  },
+  {
+    "id": "apple_healthy",
+    "cultural_control_en": [
+      "Inspect the orchard weekly for spots, cankers, or insect damage.",
+      "Keep the drip line clear of fallen fruit and leaf litter.",
+      "Fertilize and irrigate according to soil test results."
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে একবার বাগান পরিদর্শন করে দাগ, ক্ষত বা পোকামাকড়ের ক্ষতি দেখুন।",
+      "গাছের গোড়ায় ঝরে পড়া ফল ও পাতার আবর্জনা পরিষ্কার রাখুন।",
+      "মাটির পরীক্ষার ফলাফল অনুযায়ী সার ও সেচ দিন।"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے باغ کا معائنہ کریں تاکہ دھبے، زخم یا کیڑوں کا نقصان معلوم ہو۔",
+      "درخت کے قریب گرے پھل اور پتوں کا کوڑا صاف رکھیں۔",
+      "مٹی کے ٹیسٹ کے مطابق کھاد اور آبپاشی کریں۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Continue monitoring through the wet season when fruit rots start.",
+      "Prune out dead wood each winter to prevent canker entry.",
+      "Record any symptom out of character to investigate with extension staff."
+    ],
+    "prevention_tips_bn": [
+      "ভেজা মৌসুমেও নজর রাখুন, কারণ তখনই ফল পচা শুরু হয়।",
+      "প্রতি শীতে মৃত কাঠ ছাঁটাই করে ক্যানকারের প্রবেশ ঠেকান।",
+      "অস্বাভাবিক উপসর্গ দেখলে সম্প্রসারণ কর্মীর সাথে পরামর্শ করুন।"
+    ],
+    "prevention_tips_ur": [
+      "گیلے موسم میں بھی نگرانی جاری رکھیں جب پھلوں کی سڑن شروع ہوتی ہے۔",
+      "ہر سردی میں مردہ لکڑی کاٹ کر زخم کے داخلے کو روکیں۔",
+      "کسی غیر معمولی علامت پر توسیعی عملے سے مشورہ کریں۔"
+    ]
+  },
+  {
+    "id": "cherry_powdery_mildew",
+    "cultural_control_en": [
+      "Plant where morning sun dries leaves quickly.",
+      "Prune to open the canopy and improve airflow.",
+      "Avoid excessive nitrogen, which favours soft powdery growth."
+    ],
+    "cultural_control_bn": [
+      "এমন জায়গায় রোপণ করুন যেখানে সকালের রোদ পাতা দ্রুত শুকায়।",
+      "মুকুট খুলে বাতাস চলাচল بهبود করতে ছাঁটাই করুন।",
+      "অত্যাধিক নাইট্রোজেন এড়িয়ে চলুন, যা নরম পাউডারি বৃদ্ধি বাড়ায়।"
+    ],
+    "cultural_control_ur": [
+      "ایسی جگہ لگائیں جہاں صبح کی دھوپ پتے جلد خشک کرے۔",
+      "درخت کو کھول کر ہوا کی گردش بہتر بنانے کے لیے کٹائی کریں۔",
+      "ضرورت سے زیادہ نائٹروجن سے بچیں جو نرم پاؤڈری نشوونما کو بڑھاتی ہے۔"
+    ],
+    "chemical_control_en": [
+      "Apply a sulfur or potassium bicarbonate spray at the first whitish patches.",
+      "Repeat on the label interval while weather stays warm and dry.",
+      "Follow the label and local extension advice; avoid spraying above the labelled temperature."
+    ],
+    "chemical_control_bn": [
+      "প্রথম সাদাটে দাগ দেখা গেলেই সালফার বা পটাশিয়াম বাইকার্বনেট স্প্রে করুন।",
+      "উষ্ণ ও শুষ্ক আবহাওয়ায় লেবেলের ব্যবধানে স্প্রে পুনরাবৃত্তি করুন।",
+      "লেবেল ও স্থানীয় সম্প্রসারণ পরামর্শ মানুন; লেবেলের তাপমাত্রার বেশি গরমে স্প্রে করবেন না।"
+    ],
+    "chemical_control_ur": [
+      "پہلے سفید دھبوں پر گندھک یا پوٹاشیم بائی کاربونیٹ کا اسپرے کریں۔",
+      "گرم اور خشک موسم میں لیبل کے وقفے سے اسپرے دہرائیں۔",
+      "لیبل اور مقامی توسیعی مشورے کی پاسداری کریں؛ لیبل کے درجہ حرارت سے زیادہ گرمی میں اسپرے نہ کریں۔"
+    ],
+    "biological_control_en": [
+      "Spray neem oil or Bacillus subtilis weekly as a suppressant.",
+      "Introduce predatory insects to keep aphid pressure low."
+    ],
+    "biological_control_bn": [
+      "সাপ্তাহিক নিম তেল বা ব্যাসিলাস সাবটিলিস স্প্রে করুন দমনকারী হিসেবে।",
+      "জাবপোকা কমানোর জন্য শিকারী পোকামাকড় ছাড়ুন।"
+    ],
+    "biological_control_ur": [
+      "ہر ہفتے نیم کا تیل یا بیکیلس سَبٹِلس اسپرے کریں بطور دباؤ۔",
+      "افیڈ کا دباؤ کم رکھنے کے لیے شکار کیڑے چھوڑیں۔"
+    ],
+    "prevention_tips_en": [
+      "Choose mildew-resistant cherry rootstocks and cultivars.",
+      "Remove infected shoots during dormancy.",
+      "Keep good spacing so the row dries by mid-morning."
+    ],
+    "prevention_tips_bn": [
+      "মিলডিউ-প্রতিরোধী চেরি রুটস্টক ও জাত বেছে নিন।",
+      "সুপ্ত অবস্থায় সংক্রমিত ডাল সরিয়ে ফেলুন।",
+      "ভালো দূরত্ব রাখুন যাতে সারি সকাল মধ্যেই শুকিয়ে যায়।"
+    ],
+    "prevention_tips_ur": [
+      "میلڈیو کے خلاف مزاحم چیری کی اقسام اور روٹ اسٹاک منتخب کریں۔",
+      "سکون کے زمانے میں متاثرہ ٹہنیاں ہٹائیں۔",
+      "اچھی دوری رکھیں تاکہ قطار صبح تک خشک ہو جائے۔"
+    ]
+  },
+  {
+    "id": "cherry_healthy",
+    "cultural_control_en": [
+      "Scout weekly for white patches, curling leaves, and gumming.",
+      "Prune lightly each year to keep airflow good.",
+      "Water at the base and avoid wetting the foliage."
+    ],
+    "cultural_control_bn": [
+      "সাদা দাগ, পাতা কুঁকড়ে যাওয়া ও আঠা নিঃসরণের জন্য সাপ্তাহিক নজর রাখুন।",
+      "বাতাস চলাচল ভালো রাখতে প্রতি বছর হালকা ছাঁটাই করুন।",
+      "গোড়ায় পানি দিন, পাতায় পানি পড়া এড়িয়ে চলুন।"
+    ],
+    "cultural_control_ur": [
+      "سفید دھبے، پتوں کی مروڑ اور گوند کے لیے ہر ہفتے معائنہ کریں۔",
+      "ہوا کی گردش بہتر رکھنے کے لیے ہر سال ہلکی کٹائی کریں۔",
+      "جڑ پر پانی دیں اور پتوں کو گیلے ہونے سے بچائیں۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Monitor through warm dry spells when mildew appears.",
+      "Avoid overhead irrigation to keep the canopy dry.",
+      "Remove pruned wood from the orchard, not beside the trees."
+    ],
+    "prevention_tips_bn": [
+      "উষ্ণ ও শুষ্ক সময়ে নজর রাখুন, যখন মিলডিউ দেখা দেয়।",
+      "মুকুট শুকনো রাখতে ছাদ থেকে সেচ এড়িয়ে চলুন।",
+      "ছাঁটাই করা কাঠ গাছের পাশে নয়, বাগান থেকে সরিয়ে ফেলুন।"
+    ],
+    "prevention_tips_ur": [
+      "گرم خشک موسم میں نگرانی کریں جب میلڈیو ظاہر ہوتی ہے۔",
+      "چھت سے آبپاشی سے بچیں تاکہ درخت خشک رہے۔",
+      "کٹی ہوئی لکڑی درختوں کے قریب نہیں بلکہ باغ سے دور پھینکیں۔"
+    ]
+  },
+  {
+    "id": "corn_common_rust",
+    "cultural_control_en": [
+      "Plant rust-resistant corn hybrids recommended for your region.",
+      "Destroy or plow under infected crop residue after harvest.",
+      "Avoid planting late to reduce exposure to windborne spores."
+    ],
+    "cultural_control_bn": [
+      "আপনার এলাকার জন্য সুপারিশকৃত মরিচা-প্রতিরোধী ভুট্টার হাইব্রিড রোপণ করুন।",
+      "ফসল কাটার পর সংক্রমিত ফসলের অবশিষ্টাংশ ধ্বংস করুন বা মাটিতে মিশিয়ে দিন।",
+      "বাতাসে ভেসে আসা স্পোরের সংক্রমণ কমাতে দেরিতে রোপণ এড়িয়ে চলুন।"
+    ],
+    "cultural_control_ur": [
+      "اپنے علاقے کے لیے تجویز کردہ زنگ کے خلاف مزاحم مکئی کی قسمیں کاشت کریں۔",
+      "فصل کی کٹائی کے بعد متاثرہ باقیات کو تلف کریں یا مٹی میں ملا دیں۔",
+      "ہوا سے اڑنے والے اسپورز سے بچاؤ کے لیے دیر سے کاشت سے گریز کریں۔"
+    ],
+    "chemical_control_en": [
+      "Apply a foliar fungicide (e.g. azoxystrobin or propiconazole) if pustules appear before tasseling.",
+      "Follow product label directions and local extension threshold guidelines."
+    ],
+    "chemical_control_bn": [
+      "মোচা আসার আগে ফোসকা দেখা দিলে পাতায় স্প্রে করার ছত্রাকনাশক (যেমন অ্যাজোক্সিস্ট্রবিন বা প্রোপিকোনাজোল) প্রয়োগ করুন।",
+      "পণ্যের লেবেল নির্দেশাবলী এবং স্থানীয় সম্প্রসারণ পরামর্শ অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "سٹہ نکلنے سے پہلے دھبے ظاہر ہوں تو پتوں پر فنگسائڈ (مثلاً ایزوکسیسٹروبن یا پروپیکونازول) کا اسپرے کریں۔",
+      "پروڈکٹ لیبل کی ہدایات اور مقامی توسیعی رہنما اصولوں کی پاسداری کریں۔"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis biofungicide early in disease development.",
+      "Promote natural beneficial microflora through organic soil amendments."
+    ],
+    "biological_control_bn": [
+      "রোগের প্রাথমিক পর্যায়ে ব্যাসিলাস সাবটিলিস জৈব ছত্রাকনাশক প্রয়োগ করুন।",
+      "জৈব মাটি সংশোধনের মাধ্যমে প্রাকৃতিক উপকারী অণুজীব বৃদ্ধি করুন।"
+    ],
+    "biological_control_ur": [
+      "بیماری کے ابتدائی مرحلے میں بیکیلس سَبٹِلس حیاتیاتی فنگسائڈ لگائیں۔",
+      "نامیاتی مٹی کی ترمیمی ترکیبوں سے فائدہ مند مائکرو فلورا کو فروغ دیں۔"
+    ],
+    "prevention_tips_en": [
+      "Rotate corn with non-host crops such as soybeans or legumes.",
+      "Monitor fields early in the season, especially during cool, humid weather."
+    ],
+    "prevention_tips_bn": [
+      "সোয়াবিন বা ডাল জাতীয় অনাহুত ফসলের সাথে ভুট্টা আবর্তন করুন।",
+      "বিশেষ করে ঠান্ডা ও আর্দ্র আবহাওয়ায় মরসুমের শুরুতেই মাঠ পর্যবেক্ষণ করুন।"
+    ],
+    "prevention_tips_ur": [
+      "مکئی کو غیر ہوسٹ فصلوں جیسے سویا بین یا پھلی دار فصلوں کے ساتھ بدل کر کاشت کریں۔",
+      "سرد اور مرطوب موسم میں سیزن کے شروع میں ہی کھیتوں کی نگرانی کریں۔"
+    ]
+  },
+  {
+    "id": "corn_healthy",
+    "cultural_control_en": [
+      "Maintain adequate plant spacing and row alignment for good sunlight penetration.",
+      "Apply nitrogen and other nutrients based on soil testing."
+    ],
+    "cultural_control_bn": [
+      "সূর্যের আলো প্রবেশের জন্য পর্যাপ্ত চারা থেকে চারা এবং সারির দূরত্ব বজায় রাখুন।",
+      "মাটি পরীক্ষার ওপর ভিত্তি করে নাইট্রোজেন এবং অন্যান্য পুষ্টি প্রয়োগ করুন।"
+    ],
+    "cultural_control_ur": [
+      "دھوپ کی اچھی رسائی کے لیے پودوں کے درمیان مناسب فاصلہ برقرار رکھیں۔",
+      "مٹی کے ٹیسٹ کی بنیاد پر نائٹروجن اور دیگر غذائی اجزاء فراہم کریں۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Regularly scout fields for early signs of leaf blights or rusts.",
+      "Ensure proper field drainage to prevent waterlogging."
+    ],
+    "prevention_tips_bn": [
+      "পাতার ব্লাইট বা মরিচা রোগের প্রাথমিক লক্ষণের জন্য নিয়মিত মাঠ পরিদর্শন করুন।",
+      "জলজট রোধ করতে সঠিক মাঠের নিষ্কাশন ব্যবস্থা নিশ্চিত করুন।"
+    ],
+    "prevention_tips_ur": [
+      "پتوں کے بلائٹ یا زنگ کی ابتدائی علامات کے لیے باقاعدگی سے کھیت کی نگرانی کریں۔",
+      "پانی کے کھڑاؤ کو روکنے کے لیے کھیت کی مناسب نکاسی کو یقینی بنائیں۔"
+    ]
+  },
+  {
+    "id": "grape_esca",
+    "cultural_control_en": [
+      "Prune vines during dry weather to minimize wound infection.",
+      "Remove and burn infected canes, trunks, and dead wood from the vineyard.",
+      "Apply pruning wound sealants to protect fresh cuts."
+    ],
+    "cultural_control_bn": [
+      "ক্ষতে সংক্রমণ কমাতে শুষ্ক আবহাওয়ায় আঙুর লতা ছাঁটাই করুন।",
+      "জোয়াল থেকে সংক্রমিত কাণ্ড, ট্রাঙ্ক এবং মৃত কাঠ সরিয়ে পুড়িয়ে ফেলুন।",
+      "সদ্য কাটা অংশ রক্ষা করতে ক্ষতে প্রুনিং সিল্যান্ট প্রয়োগ করুন।"
+    ],
+    "cultural_control_ur": [
+      "زخم کی بیماری سے بچاؤ کے لیے خشک موسم میں تاڑوں کی کٹائی کریں۔",
+      "متاثرہ شاخوں اور مردہ لکڑی کو تاکستان سے ہٹا کر جلا دیں۔",
+      "تازہ کٹائی پر زخم بھرنے والا مادہ لگائیں۔"
+    ],
+    "chemical_control_en": [
+      "Apply wound protectant fungicides (e.g. thiophanate-methyl) immediately after pruning.",
+      "Note that no curative chemical treatment exists for established trunk infections; follow label guidelines."
+    ],
+    "chemical_control_bn": [
+      "ছাঁটাইয়ের সাথে সাথেই ক্ষতে প্রতিরক্ষামূলক ছত্রাকনাশক (যেমন থিওফেনেট-মিথাইল) প্রয়োগ করুন।",
+      "মনে রাখবেন কান্ডের সংক্রমণের জন্য কোনো নিরাময়কারী রাসায়নিক চিকিৎসা নেই; লেবেলের নির্দেশিকা অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "کٹائی کے فوراً بعد زخموں پر حفاظتی فنگسائڈ (مثلاً تھیوفینیٹ-میتھائل) لگائیں۔",
+      "یاد رکھیں کہ تنے کے انفیکشن کے لیے کوئی کیمیائی علاج موجود نہیں ہے؛ لیبل پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Apply Trichoderma-based biofungicides to pruning wounds to prevent fungal entry.",
+      "Promote vine vigor with balanced bio-fertilizers."
+    ],
+    "biological_control_bn": [
+      "ছত্রাকের প্রবেশ ঠেকাতে প্রুনিংয়ের ক্ষতে ট্রাইকোডার্মা ভিত্তিক জৈব ছত্রাকনাশক প্রয়োগ করুন।",
+      "সুষম জৈব সার দিয়ে লতার শক্তি বৃদ্ধি করুন।"
+    ],
+    "biological_control_ur": [
+      "فنگس کے داخلے کو روکنے کے لیے کٹائی کے زخموں پر ٹرائیکوڈرما فنگسائڈ لگائیں۔",
+      "متوازن حیاتیاتی کھادوں کے ساتھ تاک کی طاقت کو فروغ دیں۔"
+    ],
+    "prevention_tips_en": [
+      "Avoid large pruning cuts on older wood whenever possible.",
+      "Inspect vineyards annually for tiger-stripe leaf patterns and apoplexy symptoms."
+    ],
+    "prevention_tips_bn": [
+      "যতটা সম্ভব পুরানো কাঠে বড় ছাঁটাই কাট এড়িয়ে চলুন।",
+      "বাঘের ডোরাকাটা পাতার ধরন এবং হঠাৎ শুকিয়ে যাওয়ার উপসর্গের জন্য বার্ষিক জোয়াল পরীক্ষা করুন।"
+    ],
+    "prevention_tips_ur": [
+      "پرانی لکڑی پر بڑے کٹ لگانے سے گریز کریں۔",
+      "پتوں پر ٹائیگر کی پٹیوں جیسے پیٹرن اور دم گھٹنے کی علامات کے لیے سالانہ جائزہ لیں۔"
+    ]
+  },
+  {
+    "id": "grape_leaf_blight",
+    "cultural_control_en": [
+      "Destroy fallen leaves and mummified berries after harvest to reduce inoculum.",
+      "Trellis and prune canopy to improve air circulation and sunlight exposure.",
+      "Avoid overhead sprinkler irrigation."
+    ],
+    "cultural_control_bn": [
+      "জীবাণু কমাতে ফসল কাটার পরে পড়ে থাকা পাতা এবং শুকনো ফল ধ্বংস করুন।",
+      "বাতাস চলাচল এবং সূর্যালোকের জন্য ট্রেলিস এবং মুকুট ছাঁটাই করুন।",
+      "মাথার ওপরের ছিটা সেচ এড়িয়ে চলুন।"
+    ],
+    "cultural_control_ur": [
+      "بیماری پھیلانے والے اسپورز کو کم کرنے کے لیے فصل کے بعد گرے پتے اور سوکھے پھل تلف کریں۔",
+      "ہوا اور دھوپ کی رسائی بہتر بنانے کے لیے شاخ تراشی کریں۔",
+      "اوپر سے فوارہ آبپاشی سے گریز کریں۔"
+    ],
+    "chemical_control_en": [
+      "Apply protectant fungicides (e.g. mancozeb or copper hydroxide) at early leaf development.",
+      "Follow product label instructions for spray timing and pre-harvest intervals."
+    ],
+    "chemical_control_bn": [
+      "পাতার প্রাথমিক বিকাশের সময় প্রতিরক্ষামূলক ছত্রাকনাশক (যেমন ম্যানকোজেব বা কপার হাইড্রোক্সাইড) প্রয়োগ করুন।",
+      "স্প্রে করার সময় এবং ফসল কাটার আগের সময়ের জন্য পণ্যের লেবেল নির্দেশাবলী অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "پتوں کی شروعات میں ہی حفاظتی فنگسائڈ (مثلاً مینکوزیپ یا کاپر ہائیڈرو آکسائیڈ) لگائیں۔",
+      "اسپرے کے وقت اور فصل سے پہلے کے وقفے کے لیے پروڈکٹ لیبل کی ہدایات پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Use copper-based biofungicides or Bacillus subtilis formulations.",
+      "Apply neem oil sprays to suppress fungal spore germination."
+    ],
+    "biological_control_bn": [
+      "কপার-ভিত্তিক জৈব ছত্রাকনাশক বা ব্যাসিলাস সাবটিলিস ফর্মুলেশন ব্যবহার করুন।",
+      "ছত্রাকের স্পোর অঙ্কুরোদগম দমন করতে নিম তেল স্প্রে প্রয়োগ করুন।"
+    ],
+    "biological_control_ur": [
+      "تانبے پر مبنی حیاتیاتی فنگسائড یا بیکیلس سَبٹِلس فارمولیشنز استعمال کریں۔",
+      "فنگل اسپورز کے اگاؤ کو دبانے کے لیے نیم کے تیل کا اسپرے کریں۔"
+    ],
+    "prevention_tips_en": [
+      "Maintain strict orchard sanitation throughout the growing season.",
+      "Select resistant or tolerant grapevine cultivars for new plantings."
+    ],
+    "prevention_tips_bn": [
+      "ক্রমবর্ধমান মরসুম জুড়ে কঠোর জোয়াল পরিচ্ছন্নতা বজায় রাখুন।",
+      "নতুন রোপণের জন্য প্রতিরোধী বা সহনশীল আঙুর জাত নির্বাচন করুন।"
+    ],
+    "prevention_tips_ur": [
+      "نشوونما کے تمام سیزن میں باغ کی صفائی کو برقرار رکھیں۔",
+      "نئی کاشت کے لیے بیماری کا مقابلہ کرنے والی انگور کی اقسام منتخب کریں۔"
+    ]
+  },
+  {
+    "id": "grape_healthy",
+    "cultural_control_en": [
+      "Maintain a well-managed canopy to maximize light interception and airflow.",
+      "Prune dormant vines cleanly and remove dead canes."
+    ],
+    "cultural_control_bn": [
+      "আলো এবং বাতাস সর্বাধিক করতে ভালোভাবে পরিচালিত ক্যানোপি বজায় রাখুন।",
+      "সুপ্ত লতা পরিষ্কারভাবে ছাঁটাই করুন এবং মৃত কাণ্ড সরিয়ে ফেলুন।"
+    ],
+    "cultural_control_ur": [
+      "روشنی اور ہوا کو بہتر بنانے کے لیے کینوپی کا مناسب انتظام رکھیں۔",
+      "سست حالت میں انگور کی بیلوں کی صفائی سے کٹائی کریں اور مردہ شاخیں ہٹا دیں۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Scout vineyard leaves and fruit clusters regularly for early disease symptoms.",
+      "Ensure proper vine nutrition and drip irrigation management."
+    ],
+    "prevention_tips_bn": [
+      "রোগের প্রাথমিক লক্ষণের জন্য নিয়মিত আঙুরের পাতা এবং ফলের গুচ্ছ পরীক্ষা করুন।",
+      "সঠিক লতার পুষ্টি এবং ড্রিপ সেচ ব্যবস্থাপনা নিশ্চিত করুন।"
+    ],
+    "prevention_tips_ur": [
+      "ابتدائی علامات کے لیے باقاعدگی سے انگور کے پتوں اور گچھوں کی نگرانی کریں۔",
+      "مناسب غذائیت اور قطرہ قطرہ آبپاشی کے نظام کو یقینی بنائیں۔"
+    ]
+  },
+  {
+    "id": "potato_early_blight",
+    "cultural_control_en": [
+      "Rotate potatoes with non-solanaceous crops (e.g. corn or legumes) for at least 2 years.",
+      "Destroy crop residues and volunteer potato plants after harvest.",
+      "Avoid overhead irrigation late in the afternoon to minimize leaf wetness."
+    ],
+    "cultural_control_bn": [
+      "কমপক্ষে ২ বছরের জন্য আলুকে নন-সোলানেসিয়াস ফসল (যেমন ভুট্টা বা ডাল) দিয়ে আবর্তন করুন।",
+      "ফসল কাটার পর ফসলের অবশিষ্টাংশ এবং অপ্রয়োজনীয় আলু গাছ ধ্বংস করুন।",
+      "পাতায় আর্দ্রতা কমাতে শেষ বিকেলে মাথার ওপরের সেচ এড়িয়ে চলুন।"
+    ],
+    "cultural_control_ur": [
+      "آلو کو کم از کم 2 سال کے لیے غیر سولانیسیس فصلوں (مثلاً مکئی یا پھلیاں) کے ساتھ بدل کر کاشت کریں۔",
+      "کٹائی کے بعد فصل کی باقیات اور خود رو آلو کے پودوں کو تلف کریں۔",
+      "پتوں کی نمی کو کم کرنے کے لیے دیر سے شام کی آبپاشی سے گریز کریں۔"
+    ],
+    "chemical_control_en": [
+      "Apply protective fungicides (e.g. chlorothalonil or mancozeb) when early lesions appear on lower leaves.",
+      "Follow product label directions for application timing and fungicide rotation to prevent resistance."
+    ],
+    "chemical_control_bn": [
+      "নিচের পাতায় প্রাথমিক ক্ষত দেখা দিলে প্রতিরক্ষামূলক ছত্রাকনাশক (যেমন ক্লোরোথ্যা লোনিল বা ম্যানকোজেব) প্রয়োগ করুন।",
+      "প্রতিরোধ রোধ করতে প্রয়োগের সময় এবং ছত্রাকনাশক আবর্তনের জন্য লেবেল নির্দেশাবলী অনুসরণ করুন।"
+    ],
+    "chemical_control_ur": [
+      "نچلے پتوں پر ابتدائی زخم ظاہر ہونے پر حفاظتی فنگسائڈ (مثلاً کلورتھالونل یا مینکوزیپ) لگائیں۔",
+      "مزاحمت کو روکنے کے لیے اسپرے کے وقت اور فنگسائڈ کے تبادلے کے لیے لیبل کی ہدایات پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis biofungicide to suppress fungal development.",
+      "Use copper-based formulations approved for organic production."
+    ],
+    "biological_control_bn": [
+      "ছত্রাকের বিকাশ দমন করতে ব্যাসিলাস সাবটিলিস জৈব ছত্রাকনাশক প্রয়োগ করুন।",
+      "জৈব উৎপাদনের জন্য অনুমোদিত কপার-ভিত্তিক ফর্মুলেশন ব্যবহার করুন।"
+    ],
+    "biological_control_ur": [
+      "فنگل کی نشوونما کو دبانے کے لیے بیکیلس سَبٹِلس فنگسائڈ لگائیں۔",
+      "نامیاتی پیداوار کے لیے منظور شدہ تانبے والی پروڈکٹس استعمال کریں۔"
+    ],
+    "prevention_tips_en": [
+      "Use certified disease-free seed tubers.",
+      "Ensure adequate nitrogen and potassium fertilization to prevent premature senescence."
+    ],
+    "prevention_tips_bn": [
+      "প্রত্যয়িত রোগমুক্ত বীজ আলু ব্যবহার করুন।",
+      "অকাল বার্ধক্য রোধ করতে পর্যাপ্ত নাইট্রোজেন এবং পটাশিয়াম সার নিশ্চিত করুন।"
+    ],
+    "prevention_tips_ur": [
+      "مصدقہ اور بیماری سے پاک بیج آلو استعمال کریں۔",
+      "وقت سے پہلے پودے کی کمزوری کو روکنے کے لیے نائٹروجن اور پوٹاشیم کی مناسب مقدار یقینی بنائیں۔"
+    ]
+  },
+  {
+    "id": "orange_citrus_greening",
+    "cultural_control_en": [
+      "Remove and destroy HLB-infected trees promptly; infection is permanent and sick trees spread the bacterium.",
+      "Buy certified disease-free nursery plants and control citrus psyllids across the whole orchard.",
+      "Inspect trees every 2-4 weeks for blotchy leaf mottle and remove volunteer citrus hosts nearby."
+    ],
+    "cultural_control_bn": [
+      "এইচএলবি-আক্রান্ত গাছ দ্রুত তুলে ধ্বংস করুন; সংক্রমণ স্থায়ী এবং অসুস্থ গাছ রোগের জীবাণু ছড়ায়।",
+      "সার্টিফায়েড রোগমুক্ত নার্সারির চারা কিনুন এবং পুরো বাগানে সাইট্রাস সাইলিড পোকা নিয়ন্ত্রণ করুন।",
+      "প্রতি ২-৪ সপ্তাহে পাতার অসম হলুদ দাগ পরীক্ষা করুন এবং কাছাকাছি বন্য সাইট্রাস গাছ সরিয়ে ফেলুন।"
+    ],
+    "cultural_control_ur": [
+      "ایچ ایل بی سے متاثرہ درخت فوراً اکھاڑ کر تباہ کریں؛ یہ انفیکشن مستقل ہے اور مریض درخت بیماری پھیلاتے ہیں۔",
+      "سرٹیفائیڈ بیماری سے پاک نرسری کے پودے خریدیں اور پورے باغ میں سائٹرس سائیلاڈ کیڑوں پر قابو رکھیں۔",
+      "ہر ۲-۴ ہفتے میں پتوں پر بے ترتیب زرد دھبے جانچیں اور قریبی جنگلی سائٹرس کے درخت ہٹا دیں۔"
+    ],
+    "chemical_control_en": [
+      "No chemical cures HLB; suppress the psyllid vector with label-approved insecticides.",
+      "Rotate insecticide groups and always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "এইচএলবির কোনো রাসায়নিক প্রতিকার নেই; লেবেল-অনুমোদিত কীটনাশক দিয়ে সাইলিড পোকা দমন করুন।",
+      "কীটনাশকের গ্রুপ ঘুরিয়ে ঘুরিয়ে ব্যবহার করুন এবং সবসময় প্রোডাক্ট লেবেল ও স্থানীয় কৃষি সম্প্রসারণের পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "ایچ ایل بی کا کوئی کیمیاوی علاج نہیں؛ لیبل سے منظور شدہ کیڑے مار دوا سے سائیلاڈ پر قابو رکھیں۔",
+      "کیڑے مار ادویات کے گروپ بدل بدل کر استعمال کریں اور ہمیشہ پروڈکٹ لیبل اور مقامی زرعی مشورے پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Spray neem oil on young flushes to reduce psyllid adults and nymphs.",
+      "Conserve ladybirds, lacewings and other natural enemies; avoid broad-spectrum sprays."
+    ],
+    "biological_control_bn": [
+      "নতুন কচি পাতায় সাইলিডের পূর্ণবয়স্ক ও কীড়া কমাতে নিম তেল স্প্রে করুন।",
+      "লেডিবার্ড, লেসউইংসহ প্রাকৃতিক শত্রু পোকা সংরক্ষণ করুন; বিস্তৃত প্রভাবের কীটনাশক এড়িয়ে চলুন।"
+    ],
+    "biological_control_ur": [
+      "نئے پتوں پر سائیلاڈ کے مکمل کیڑے اور بچے کم کرنے کے لیے نیم کا تیل اسپرے کریں۔",
+      "لیڈی برڈ اور لیس ونگ جیسے فائدہ مند کیڑوں کی حفاظت کریں؛ وسیع اثر والی سپرے سے پرہیز کریں۔"
+    ],
+    "prevention_tips_en": [
+      "Plant only certified, disease-free saplings from accredited nurseries.",
+      "Keep a regular psyllid monitoring and control programme every season.",
+      "Remove infected trees immediately to protect the rest of the orchard."
+    ],
+    "prevention_tips_bn": [
+      "অনুমোদিত নার্সারি থেকে শুধুমাত্র সার্টিফায়েড রোগমুক্ত চারা রোপণ করুন।",
+      "প্রতি মৌসুমে নিয়মিত সাইলিড পর্যবেক্ষণ ও দমন কার্যক্রম চালু রাখুন।",
+      "বাগানের বাকি গাছ রক্ষায় আক্রান্ত গাছ সঙ্গে সঙ্গে অপসারণ করুন।"
+    ],
+    "prevention_tips_ur": [
+      "صرف منظور شدہ نرسریوں سے سرٹیفائیڈ اور بیماری سے پاک پودے لگائیں۔",
+      "ہر موسم میں سائیلاڈ کی باقاعدہ نگرانی اور قابو کا پروگرام جاری رکھیں۔",
+      "باغ کے باقی درختوں کی حفاظت کے لیے متاثرہ درخت فوراً ہٹا دیں۔"
+    ]
+  },
+  {
+    "id": "peach_bacterial_spot",
+    "cultural_control_en": [
+      "Choose resistant cultivars when replanting, as susceptibility varies widely between varieties.",
+      "Prune out infected twigs and cankers in dry weather and burn or discard them away from the orchard.",
+      "Avoid excess nitrogen and overhead irrigation; both encourage lush, disease-prone growth.",
+      "Space and prune trees for good airflow so foliage dries quickly after rain."
+    ],
+    "cultural_control_bn": [
+      "প্রতিরোধী জাত বেছে নিন; জাতভেদে এই রোগের প্রতি সংবেদনশীলতায় ব্যাপক তারতম্য থাকে।",
+      "শুষ্ক আবহাওয়ায় আক্রান্ত ডালপালা ও ক্ষত ছেঁটে বাগানের বাইরে পুড়িয়ে ফেলুন।",
+      "অতিরিক্ত ইউরিয়া ও উপর থেকে পানি দেওয়া এড়িয়ে চলুন; এতে কচি বৃদ্ধি ও রোগ দুটোই বাড়ে।",
+      "ভালো বাতাস চলাচলের জন্য গাছের দূরত্ব রাখুন ও ছাঁটাই করুন যাতে বৃষ্টির পর পাতা দ্রুত শুকায়।"
+    ],
+    "cultural_control_ur": [
+      "دوبارہ پودے لگاتے وقت مزاحم اقسام منتخب کریں؛ اقسام میں حساسیت میں بڑا فرق ہوتا ہے۔",
+      "خشک موسم میں متاثرہ شاخیں اور زخم کاٹ کر باغ سے دور جلا دیں۔",
+      "زائد نائٹروجن اور پتوں پر پانی دینے سے گریز کریں؛ دونوں نازک بڑھوتری اور بیماری بڑھاتے ہیں۔",
+      "اچھی ہوا کے بہاؤ کے لیے درختوں میں فاصلہ رکھیں اور کٹائی کریں تاکہ بارش کے بعد پتے جلد خشک ہوں۔"
+    ],
+    "chemical_control_en": [
+      "Apply copper-based bactericides (e.g. copper hydroxide) at leaf fall and bud break.",
+      "Where registered, oxytetracycline sprays can reduce spread; always follow the product label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "পাতা ঝরার সময় ও কুঁড়ি ফোটার সময় কপার ভিত্তিক জীবাণুনাশক (যেমন কপার হাইড্রোক্সাইড) প্রয়োগ করুন।",
+      "নিবন্ধিত থাকলে অক্সিটেট্রাসাইক্লিন স্প্রে রোগ ছড়ানো কমায়; সবসময় প্রোডাক্ট লেবেল ও স্থানীয় কৃষি পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "پتے جھڑنے اور کلی پھوٹنے کے وقت کاپر مبنی جراثیم کش (مثلاً کاپر ہائیڈرو آکسائیڈ) اسپرے کریں۔",
+      "اجازت ہو تو آکسی ٹیٹراسائکلین کا اسپرے پھیلاؤ کم کرتا ہے؛ ہمیشہ پروڈکٹ لیبل اور مقامی زرعی مشورے پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis-based products during the season to reduce bacterial leaf infection.",
+      "Maintain orchard biodiversity and soil health to support natural disease suppression."
+    ],
+    "biological_control_bn": [
+      "মৌসুমে ব্যাসিলাস সাবটিলিস জাতীয় প্রস্তুতি স্প্রে করলে পাতার ব্যাকটেরিয়াজনিত সংক্রমণ কমে।",
+      "বাগানের জীববৈচিত্র্য ও মাটির স্বাস্থ্য বজায় রাখুন; এতে রোগ দমনের প্রাকৃতিক ক্ষমতা বাড়ে।"
+    ],
+    "biological_control_ur": [
+      "موسم کے دوران بیسیلس سب ٹیلیس (Bacillus subtilis) پر مبنی سپرے سے پتوں کا بیکٹیریل انفیکشن کم ہوتا ہے۔",
+      "باغ کی حیاتیاتی تنوع اور مٹی کی صحت برقرار رکھیں؛ اس سے بیماری روکنے کی قدرتی صلاحیت بہتر ہوتی ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Remove mummified fruit and infected wood in winter to cut next season's inoculum.",
+      "Irrigate at the base and only when leaves can dry quickly.",
+      "Select proven resistant varieties for any new orchard block."
+    ],
+    "prevention_tips_bn": [
+      "শীতকালে শুকনো মমি-জাতীয় ফল ও আক্রান্ত কাঠ অপসারণ করুন; এতে পরের মৌসুমের রোগের উৎস কমবে।",
+      "গাছের গোড়ায় পানি দিন এবং এমন সময়ে দিন যখন পাতা দ্রুত শুকাতে পারে।",
+      "নতুন বাগানে পরীক্ষিত প্রতিরোধী জাত বেছে নিন।"
+    ],
+    "prevention_tips_ur": [
+      "سردیوں میں مومی خشک میوے اور متاثرہ لکڑی ہٹا دیں تاکہ اگلے موسم کا انفیکشن ذریعہ کم ہو۔",
+      "درخت کی بنیاد پر پانی دیں اور اس وقت دیں جب پتے جلد خشک ہو سکیں۔",
+      "نئے باغ کے لیے آزمائے ہوئے مزاحم اقسام منتخب کریں۔"
+    ]
+  },
+  {
+    "id": "peach_healthy",
+    "cultural_control_en": [
+      "Keep pruning, fruit thinning and irrigation schedules on track to reduce tree stress.",
+      "Inspect leaves and fruit weekly for early disease symptoms.",
+      "Maintain balanced fertilization; excess nitrogen invites bacterial spot."
+    ],
+    "cultural_control_bn": [
+      "গাছের চাপ কমাতে ছাঁটাই, ফল পাতলা করা ও সেচের সময়সূচি ঠিক রাখুন।",
+      "সপ্তাহে একবার পাতা ও ফলে রোগের প্রাথমিক লক্ষণ পরীক্ষা করুন।",
+      "সুষম সার ব্যবস্থাপনা করুন; অতিরিক্ত ইউরিয়া ব্যাকটেরিয়াজনিত দাগ রোগের ঝুঁকি বাড়ায়।"
+    ],
+    "cultural_control_ur": [
+      "درخت پر دباؤ کم رکھنے کے لیے کٹائی، پھل پتلا کرنا اور آبپاشی کا شیڈول درست رکھیں۔",
+      "ہفتہ وار پتوں اور پھلوں میں بیماری کی ابتدائی علامات کا معائنہ کریں۔",
+      "متوازن کھاد استعمال کریں؛ زائد نائٹروجن بیکٹیریل اسپاٹ کا خطرہ بڑھا دیتی ہے۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Collect and destroy fallen leaves and mummified fruit after harvest.",
+      "Sanitize pruning tools between trees.",
+      "Plan a winter dormancy spray programme with your local agricultural extension office."
+    ],
+    "prevention_tips_bn": [
+      "ফসল তোলার পর ঝরে পড়া পাতা ও শুকনো মমি-জাতীয় ফল সংগ্রহ করে ধ্বংস করুন।",
+      "প্রতিটি গাছ ছাঁটার পর কাঁচি ও যন্ত্র জীবাণুমুক্ত করুন।",
+      "শীতের প্রতিরোধমূলক স্প্রে পরিকল্পনা স্থানীয় কৃষি সম্প্রসারণ অফিসের পরামর্শে করুন।"
+    ],
+    "prevention_tips_ur": [
+      "فصل کے بعد گری ہوئی پتیاں اور مومی خشک میوے اکٹھے کر کے تباہ کریں۔",
+      "ہر درخت کی کٹائی کے بعد کاٹنے والے اوزار جراثیم سے پاک کریں۔",
+      "سردیوں کے حفاظتی اسپرے کا منصوبہ مقامی زرعی دفتر کے مشورے سے بنائیں۔"
+    ]
+  },
+  {
+    "id": "pepper_bacterial_spot",
+    "cultural_control_en": [
+      "Use certified disease-free seed and resistant varieties.",
+      "Rotate peppers with non-solanaceous crops for at least 2-3 years.",
+      "Remove infected plants and debris; avoid working in the field when foliage is wet.",
+      "Use drip irrigation and wider spacing to keep leaves dry."
+    ],
+    "cultural_control_bn": [
+      "সার্টিফায়েড রোগমুক্ত বীজ ও প্রতিরোধী জাত ব্যবহার করুন।",
+      "কমপক্ষে ২-৩ বছরের জন্য টমেটো-আলু-বেগুন জাতীয় ফসল এড়িয়ে ফসল আবর্তন করুন।",
+      "আক্রান্ত গাছ ও আবর্জনা তুলে ফেলুন; পাতা ভেজা অবস্থায় জমিতে কাজ করবেন না।",
+      "পাতা শুকনো রাখতে ড্রিপ সেচ ব্যবহার করুন এবং চারার মধ্যে বেশি দূরত্ব রাখুন।"
+    ],
+    "cultural_control_ur": [
+      "سرٹیفائیڈ بیماری سے پاک بیج اور مزاحم اقسام استعمال کریں۔",
+      "کم از کم ۲-۳ سال کے لیے ٹماٹر-آلو-بینگن والی فصلوں سے روٹیشن کریں۔",
+      "متاثرہ پودے اور ملبہ ہٹا دیں؛ پتے بھیگے ہوں تو کھیت میں کام نہ کریں۔",
+      "پتوں کو خشک رکھنے کے لیے ڈرپ آبپاشی استعمال کریں اور پودوں میں زیادہ فاصلہ رکھیں۔"
+    ],
+    "chemical_control_en": [
+      "Apply copper-based bactericides (e.g. copper hydroxide) at first symptoms and repeat per label directions.",
+      "Copper mixed with mancozeb often works better; always follow the product label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "রোগের প্রাথমিক লক্ষণ দেখা দিলে কপার ভিত্তিক জীবাণুনাশক (যেমন কপার হাইড্রোক্সাইড) প্রয়োগ করুন এবং লেবেল অনুযায়ী দোহরান।",
+      "কপারের সাথে ম্যানকোজেব মেশানো স্প্রে প্রায়ই বেশি কার্যকর; সবসময় প্রোডাক্ট লেবেল ও স্থানীয় কৃষি পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "بیماری کی ابتدائی علامات پر کاپر مبنی جراثیم کش (مثلاً کاپر ہائیڈرو آکسائیڈ) اسپرے کریں اور لیبل کے مطابق دہرائیں۔",
+      "کاپر کے ساتھ مینکوزب کا ملاپ زیادہ مؤثر ہوتا ہے؛ ہمیشہ پروڈکٹ لیبل اور مقامی زرعی مشورے پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Bacillus subtilis sprays can suppress bacterial spot on foliage.",
+      "Neem-based products and Trichoderma soil applications support plant vigor."
+    ],
+    "biological_control_bn": [
+      "ব্যাসিলাস সাবটিলিস স্প্রে পাতার ব্যাকটেরিয়াজনিত দাগ রোগ কমাতে সহায়ক।",
+      "নিম নির্যাস ও ট্রাইকোডার্মা মাটিতে প্রয়োগ করলে গাছের সবলতা বাড়ে।"
+    ],
+    "biological_control_ur": [
+      "بیسیلس سب ٹیلیس (Bacillus subtilis) کا اسپرے پتوں کے بیکٹیریل اسپاٹ کو کم کرتا ہے۔",
+      "نیم کی مصنوعات اور ٹرائیکوڈرما کا مٹی میں استعمال پودوں کی قوت بڑھاتا ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Solarize nursery beds and use clean trays and tools each season.",
+      "Dispose of crop debris far from the field after the final harvest.",
+      "Record disease hotspots and plant resistant varieties there next season."
+    ],
+    "prevention_tips_bn": [
+      "প্রতি মৌসুমে বীজতলার মাটি রোদে শুকিয়ে (সোলারাইজেশন) জীবাণুমুক্ত করুন এবং পরিষ্কার ট্রে ও যন্ত্রপাতি ব্যবহার করুন।",
+      "শেষ ফসল তোলার পর জমির আবর্জনা দূরে সরিয়ে নিষ্পত্তি করুন।",
+      "রোগ বেশি হওয়া জায়গার তথ্য রাখুন; পরের মৌসুমে সেখানে প্রতিরোধী জাত লাগান।"
+    ],
+    "prevention_tips_ur": [
+      "ہر موسم میں نرسری کی مٹی کو سورج سے جراثیم سے پاک کریں اور صاف ٹرے اور اوزار استعمال کریں۔",
+      "آخری فصل کے بعد کھیت کا ملبہ دور جا کر ضائع کریں۔",
+      "بیماری کی زیادہ ہونے والی جگہوں کا ریکارڈ رکھیں؛ اگلے موسم وہاں مزاحم اقسام لگائیں۔"
+    ]
+  },
+  {
+    "id": "pepper_healthy",
+    "cultural_control_en": [
+      "Scout plants weekly for leaf lesions, especially after wet weather.",
+      "Water at the base in the morning so foliage dries quickly.",
+      "Keep weeds down to improve airflow around the canopy."
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে একবার, বিশেষ করে ভেজা আবহাওয়ার পর, পাতায় দাগ আছে কি না দেখুন।",
+      "সকালে গোড়ায় পানি দিন যাতে পাতা দ্রুত শুকিয়ে যায়।",
+      "আগাছা পরিষ্কার রাখুন যাতে গাছের চারপাশে বাতাস চলাচল ভালো থাকে।"
+    ],
+    "cultural_control_ur": [
+      "ہفتہ وار پودوں کی نگرانی کریں، خاص طور پر گیلی موسم کے بعد پتوں کے دھبے دیکھیں۔",
+      "صبح بنیاد پر پانی دیں تاکہ پتے جلد خشک ہو جائیں۔",
+      "جڑی بوٹیاں صاف رکھیں تاکہ پودوں کے ارد گرد ہوا کا بہاؤ اچھا رہے۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Rotate with non-solanaceous crops next season and start from certified seed.",
+      "Clean stakes, trays and tools before storing them.",
+      "Choose resistant varieties when buying seed for the next planting."
+    ],
+    "prevention_tips_bn": [
+      "পরের মৌসুমে টমেটো-আলু-বেগুন জাতীয় ফসল এড়িয়ে ফসল আবর্তন করুন এবং সার্টিফায়েড বীজ দিয়ে শুরু করুন।",
+      "সংরক্ষণের আগে খুঁটি, ট্রে ও যন্ত্রপাতি পরিষ্কার করুন।",
+      "পরের রোপণের জন্য বীজ কেনার সময় প্রতিরোধী জাত বেছে নিন।"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم میں ٹماٹر-آلو-بینگن والی فصلوں سے روٹیشن کریں اور سرٹیفائیڈ بیج سے آغاز کریں۔",
+      "ذخیرہ کرنے سے پہلے کھمبے، ٹرے اور اوزار صاف کریں۔",
+      "اگلی بیجائی کے لیے بیج خریدتے وقت مزاحم اقسام منتخب کریں۔"
+    ]
+  },
+  {
+    "id": "potato_healthy",
+    "cultural_control_en": [
+      "Check fields weekly for leaf spots, wilting or unusual yellowing.",
+      "Use certified seed tubers and keep irrigation even to avoid plant stress.",
+      "Keep ridging (hilling) and weed control current to improve airflow around plants."
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে একবার জমিতে পাতায় দাগ, শুকিয়ে যাওয়া বা অস্বাভাবিক হলুদভাব পরীক্ষা করুন।",
+      "সার্টিফায়েড বীজ আলু ব্যবহার করুন এবং সেচ নিয়মিত রাখুন যাতে গাছে চাপ না পড়ে।",
+      "আলুর গোড়ায় মাটি তুলে দিন (হিলিং) এবং আগাছা নিয়ন্ত্রণ রাখুন যাতে গাছের চারপাশে বাতাস চলে।"
+    ],
+    "cultural_control_ur": [
+      "ہفتہ وار کھیت میں پتوں کے دھبے، مرجھائی یا غیر معمولی زردی کا معائنہ کریں۔",
+      "سرٹیفائیڈ بیج آلو استعمال کریں اور آبپاشی برابر رکھیں تاکہ پودوں پر دباؤ نہ پڑے۔",
+      "آلو کی بنیاد پر مٹی چڑھائیں (ہلنگ) اور جڑی بوٹیاں قابو میں رکھیں تاکہ ہوا کا بہاؤ اچھا رہے۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Rotate away from tomato, pepper and eggplant crops for 2-3 seasons.",
+      "Store tubers in a cool, dry, ventilated place; discard diseased tubers before storage.",
+      "Destroy volunteer potatoes and crop residues before the next planting."
+    ],
+    "prevention_tips_bn": [
+      "পরের ২-৩ মৌসুম টমেটো, মরিচ ও বেগুন জাতীয় ফসল এড়িয়ে ফসল আবর্তন করুন।",
+      "আলু ঠান্ডা, শুকনো ও হাওয়া চলাচলের জায়গায় সংরক্ষণ করুন; রোগাক্রান্ত আলু বাদ দিন।",
+      "পরের রোপণের আগে বন্য/অবশিষ্ট আলুগাছ ও ফসলের ধ্বংসাবশেষ ধ্বংস করুন।"
+    ],
+    "prevention_tips_ur": [
+      "اگلے ۲-۳ موسموں کے لیے ٹماٹر، مرچ اور بینگن والی فصلوں سے روٹیشن کریں۔",
+      "آلو کو ٹھنڈی، خشک اور ہوا دار جگہ پر ذخیرہ کریں؛ بیمار آلو الگ کر دیں۔",
+      "اگلی بیجائی سے پہلے خود رو آلو کے پودے اور فصلی ملبہ تباہ کریں۔"
+    ]
+  },
+  {
+    "id": "raspberry_healthy",
+    "cultural_control_en": [
+      "Prune canes regularly to keep an open canopy with good airflow",
+      "Remove wild bramble plants nearby that harbor pests and diseases",
+      "Keep rows weed-free and mulch to reduce disease splashing"
+    ],
+    "cultural_control_bn": [
+      "নিয়মিত ডালপালা ছেঁটে ভালো বাতাস চলাচলের জন্য খোলা ক্যানোপি রাখুন",
+      "যেখানে কীট ও রোগ লুকিয়ে থাকে সেই আশপাশের বুনো রাস্পবেরি-জাতীয় ঝোপ সরিয়ে ফেলুন",
+      "সারিগুলো আগাছামুক্ত রাখুন এবং রোগ ছড়ানো কমাতে মালচ ব্যবহার করুন"
+    ],
+    "cultural_control_ur": [
+      "اچھی ہواداری کے لیے باقاعدگی سے شاخیں کاٹ کر کھلی چھتری برقرار رکھیں",
+      "کیڑوں اور بیماریوں کو چھپائے رکھنے والی قریبی جنگلی رسبیری نما جھاڑیاں ہٹا دیں",
+      "قطاروں کو جڑی بوٹیوں سے پاک رکھیں اور بیماری کے پھیلاؤ کم کرنے کے لیے ملچ کریں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Scout plants weekly for spots, wilting, or insect pests",
+      "Water at the base to keep foliage dry",
+      "Test soil yearly and fertilize according to results"
+    ],
+    "prevention_tips_bn": [
+      "প্রতি সপ্তাহে গাছে দাগ, নেতিয়ে পড়া বা কীটপতঙ্গ আছে কিনা পর্যবেক্ষণ করুন",
+      "পাতা শুকনো রাখতে গাছের গোড়ায় পানি দিন",
+      "প্রতি বছর মাটি পরীক্ষা করে ফলাফল অনুযায়ী সার প্রয়োগ করুন"
+    ],
+    "prevention_tips_ur": [
+      "ہر ہفتے پودوں میں داغ، مرجھاؤ یا کیڑوں کی نگرانی کریں",
+      "پتوں کو خشک رکھنے کے لیے پودے کی بنیاد پر پانی دیں",
+      "ہر سال مٹی کا تجزیہ کروائیں اور نتائج کے مطابق کھاد دیں"
+    ]
+  },
+  {
+    "id": "rice_brown_spot",
+    "cultural_control_en": [
+      "Remove and burn infected crop debris after harvest",
+      "Grow resistant varieties and use certified seed",
+      "Balance fertilizer to prevent potassium deficiency",
+      "Keep fields well-drained and avoid water stress"
+    ],
+    "cultural_control_bn": [
+      "ফসল কাটার পর রোগাক্রান্ত আবর্জনা সরিয়ে পুড়িয়ে ফেলুন",
+      "রোগ প্রতিরোধী জাত চাষ করুন এবং প্রত্যয়িত বীজ ব্যবহার করুন",
+      "পটাশিয়ামের ঘাটতি রোধে সুষম সার প্রয়োগ করুন",
+      "মাঠের নিষ্কাশন ঠিক রাখুন এবং পানির অভাবজনিত চাপ এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "کٹائی کے بعد متاثرہ فصلی ملبہ ہٹا کر جلا دیں",
+      "بیماری برداشت کرنے والی اقسام اگائیں اور تصدیق شدہ بیج استعمال کریں",
+      "پوٹاشیم کی کمی روکنے کے لیے متوازن کھاد دیں",
+      "کھیت کی نکاسی برقرار رکھیں اور پانی کے تناؤ سے بچیں"
+    ],
+    "chemical_control_en": [
+      "At early symptoms spray a fungicide with actives such as propiconazole or mancozeb",
+      "Always follow the product label and local agricultural extension advice"
+    ],
+    "chemical_control_bn": [
+      "প্রাথমিক লক্ষণ দেখা দিলে প্রোপিকোনাজল বা ম্যানকোজেব জাতীয় সক্রিয় উপাদানযুক্ত ছত্রাকনাশক স্প্রে করুন",
+      "সর্বদা পণ্যের লেবেল এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ অনুসরণ করুন"
+    ],
+    "chemical_control_ur": [
+      "ابتدائی علامات پر پروپیکونازول یا مینکوزیب جیسے فعال اجزاء والا فنگسائڈ اسپرے کریں",
+      "ہمیشہ مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis or Trichoderma-based biofungicides",
+      "Apply neem-based sprays at early infection"
+    ],
+    "biological_control_bn": [
+      "ব্যাসিলাস সাবটিলিস বা ট্রাইকোডার্মা-ভিত্তিক জৈব ছত্রাকনাশক স্প্রে করুন",
+      "প্রাথমিক সংক্রমণে নিম-ভিত্তিক স্প্রে প্রয়োগ করুন"
+    ],
+    "biological_control_ur": [
+      "بیسیلس سبٹیلیس یا ٹرائیکوڈرما پر مبنی حیاتیاتی فنگسائڈ اسپرے کریں",
+      "ابتدائی انفیکشن پر نیم پر مبنی اسپرے کریں"
+    ],
+    "prevention_tips_en": [
+      "Treat seed before the next planting",
+      "Rotate crops to break the disease cycle",
+      "Maintain balanced NPK and silicon nutrition"
+    ],
+    "prevention_tips_bn": [
+      "পরবর্তী রোপণের আগে বীজ শোধন করুন",
+      "রোগের জীবনচক্র ভাঙতে ফসল পর্যায়াবৃত্তি করুন",
+      "সুষম এনপিকে ও সিলিকন পুষ্টি বজায় রাখুন"
+    ],
+    "prevention_tips_ur": [
+      "اگلی کاشت سے پہلے بیج کا علاج کریں",
+      "بیماری کے چکر توڑنے کے لیے فصل کی تبدیلی کریں",
+      "متوازن این پی کے اور سلیکون غذائیت برقرار رکھیں"
+    ]
+  },
+  {
+    "id": "rice_healthy",
+    "cultural_control_en": [
+      "Scout fields weekly for leaf spots, blight, or pests",
+      "Keep bunds clean and remove volunteer rice plants",
+      "Maintain steady water and balanced fertilization"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে পাতায় দাগ, ঝলসানো বা কীটপতঙ্গের জন্য মাঠ পর্যবেক্ষণ করুন",
+      "মাঠের আইল পরিষ্কার রাখুন এবং স্বেচ্ছাবীজী ধানগাছ সরিয়ে ফেলুন",
+      "নিয়মিত সেচ ও সুষম সার ব্যবস্থাপনা বজায় রাখুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے پتوں کے داغ، جھلساؤ یا کیڑوں کے لیے کھیت کا معائنہ کریں",
+      "کھیت کی بنڈ صاف رکھیں اور خود رو دھان کے پودے ہٹا دیں",
+      "مسلسل پانی اور متوازن کھاد کا انتظام برقرار رکھیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Plant resistant varieties with certified seed next season",
+      "Rotate crops and incorporate dried stubble into the soil",
+      "Dry paddy well and store it properly to prevent mold"
+    ],
+    "prevention_tips_bn": [
+      "পরবর্তী মৌসুমে প্রত্যয়িত বীজ দিয়ে রোগ প্রতিরোধী জাত রোপণ করুন",
+      "ফসল পর্যায়াবৃত্তি করুন এবং শুকনো খড় মাটিতে মিশিয়ে দিন",
+      "ছাঁচ প্রতিরোধে ধান ভালোভাবে শুকিয়ে সংরক্ষণ করুন"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم میں تصدیق شدہ بیج سے بیماری برداشت کرنے والی اقسام لگائیں",
+      "فصل کی تبدیلی کریں اور خشک پوجھل کو مٹی میں ملا دیں",
+      "سڑن سے بچنے کے لیے دھان اچھی طرح خشک کر کے محفوظ کریں"
+    ]
+  },
+  {
+    "id": "rice_hispa",
+    "cultural_control_en": [
+      "Clip and destroy leaf tips carrying hispa eggs and mining damage",
+      "Avoid excess nitrogen that favors beetle buildup",
+      "Remove grassy weeds and alternate hosts around the field"
+    ],
+    "cultural_control_bn": [
+      "হিসপা পোকার ডিম ও সুড়ঙ্গযুক্ত পাতার ডগা কেটে ধ্বংস করুন",
+      "পোকার বিস্তার বাড়ায় এমন অতিরিক্ত নাইট্রোজেন সার এড়িয়ে চলুন",
+      "মাঠের চারপাশের ঘাসজাতীয় আগাছা ও বিকল্প পোষক উদ্ভিদ সরান"
+    ],
+    "cultural_control_ur": [
+      "ہسپا کے انڈے اور سرنگوں والی پتیوں کی نوکیں کاٹ کر تباہ کریں",
+      "کیڑوں کی افزائش بڑھانے والی زائد نائٹروجن کھاد سے پرہیز کریں",
+      "کھیت کے ارد گرد گھاس جیسی جڑی بوٹیاں اور متبادل میزبان پودے ہٹائیں"
+    ],
+    "chemical_control_en": [
+      "When leaf damage crosses the economic threshold, apply a labeled insecticide such as spinosad or malathion",
+      "Always follow the product label and local agricultural extension advice"
+    ],
+    "chemical_control_bn": [
+      "পাতার ক্ষতি অর্থনৈতিক ক্ষতির সীমা ছাড়ালে স্পিনোস্যাড বা ম্যালাথিয়ন জাতীয় নির্ধারিত কীটনাশক প্রয়োগ করুন",
+      "সর্বদা পণ্যের লেবেল এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ অনুসরণ করুন"
+    ],
+    "chemical_control_ur": [
+      "جب پتوں کا نقصان معاشی حد سے بڑھ جائے تو اسپائنوسڈ یا میلاتھیان جیسی منظور شدہ کیڑے مار دوا لگائیں",
+      "ہمیشہ مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Conserve natural enemies such as spiders, ladybird beetles, and egg parasitoids",
+      "Avoid broad-spectrum insecticides that kill beneficial insects"
+    ],
+    "biological_control_bn": [
+      "মাকড়সা, মুখি পোকা ও ডিম-পরজীবী কীটের মতো প্রাকৃতিক শত্রু সংরক্ষণ করুন",
+      "উপকারী পোকা মারে এমন বিস্তৃত পরিসরের কীটনাশক এড়িয়ে চলুন"
+    ],
+    "biological_control_ur": [
+      "مکڑیوں، لیڈی بیٹلز اور انڈے پیراسائٹائیڈز جیسے قدرتی دشمنوں کی حفاظت کریں",
+      "فائدہ مند کیڑوں کو مارنے والے وسیع اثر والے کیڑے مار ادویات سے بچیں"
+    ],
+    "prevention_tips_en": [
+      "Plow and flood fields after harvest to expose pupae",
+      "Monitor seedlings closely and use light traps early in the season",
+      "Remove volunteer rice and grassy hosts before the next planting"
+    ],
+    "prevention_tips_bn": [
+      "ফসল কাটার পর মাঠ চাষ ও প্লাবন করে মূককীট ধ্বংস করুন",
+      "মৌসুমের শুরুতে চারা ঘনিষ্ঠভাবে পর্যবেক্ষণ করুন এবং আলোক ফাঁদ ব্যবহার করুন",
+      "পরবর্তী রোপণের আগে স্বেচ্ছাবীজী ধান ও ঘাসজাতীয় পোষক সরিয়ে ফেলুন"
+    ],
+    "prevention_tips_ur": [
+      "کٹائی کے بعد کھیت جوت کر پانی بھر دیں تاکہ پیوپا بے نقاب ہوں",
+      "موسم کے شروع میں پودوں کی باریک بینی سے نگرانی کریں اور روشنی کے جال لگائیں",
+      "اگلی کاشت سے پہلے خود رو دھان اور گھاس جیسے میزبان ہٹائیں"
+    ]
+  },
+  {
+    "id": "rice_leaf_blast",
+    "cultural_control_en": [
+      "Grow resistant varieties and use certified seed",
+      "Avoid excessive nitrogen and split fertilizer doses",
+      "Keep fields steadily flooded to avoid drought stress",
+      "Remove infected debris and volunteer rice plants"
+    ],
+    "cultural_control_bn": [
+      "রোগ প্রতিরোধী জাত চাষ করুন এবং প্রত্যয়িত বীজ ব্যবহার করুন",
+      "অতিরিক্ত নাইট্রোজেন এড়িয়ে সারের ডোজ ভাগ করে দিন",
+      "খরার চাপ এড়াতে মাঠে নিয়মিত পানি ধরে রাখুন",
+      "রোগাক্রান্ত আবর্জনা ও স্বেচ্ছাবীজী ধানগাছ সরিয়ে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "بیماری برداشت کرنے والی اقسام اگائیں اور تصدیق شدہ بیج استعمال کریں",
+      "زائد نائٹروجن سے پرہیز کریں اور کھاد کی خوراک تقسیم کر کے دیں",
+      "خشک سالی کے تناؤ سے بچنے کے لیے کھیت میں مسلسل پانی رکھیں",
+      "بیمار ملبہ اور خود رو دھان کے پودے ہٹا دیں"
+    ],
+    "chemical_control_en": [
+      "At first lesions spray a fungicide with actives such as tricyclazole or azoxystrobin",
+      "Always follow the product label and local agricultural extension advice"
+    ],
+    "chemical_control_bn": [
+      "প্রথম দাগ দেখা দিলে ট্রাইসাইক্লাজল বা অ্যাজোক্সিস্ট্রোবিন জাতীয় সক্রিয় উপাদানযুক্ত ছত্রাকনাশক স্প্রে করুন",
+      "সর্বদা পণ্যের লেবেল এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ অনুসরণ করুন"
+    ],
+    "chemical_control_ur": [
+      "پہلے دھبے نمودار ہوتے ہی ٹرائی سائیکلانزول یا ایزوکسی سٹروبین جیسے فعال اجزاء والا فنگسائڈ اسپرے کریں",
+      "ہمیشہ مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis or Trichoderma-based biofungicides",
+      "Use neem-based sprays to supplement disease suppression"
+    ],
+    "biological_control_bn": [
+      "ব্যাসিলাস সাবটিলিস বা ট্রাইকোডার্মা-ভিত্তিক জৈব ছত্রাকনাশক প্রয়োগ করুন",
+      "রোগ দমনে সহায়ক হিসেবে নিম-ভিত্তিক স্প্রে ব্যবহার করুন"
+    ],
+    "biological_control_ur": [
+      "بیسیلس سبٹیلیس یا ٹرائیکوڈرما پر مبنی حیاتیاتی فنگسائڈ استعمال کریں",
+      "بیماری دبانے میں معاون کے طور پر نیم پر مبنی اسپرے استعمال کریں"
+    ],
+    "prevention_tips_en": [
+      "Treat seed before sowing next season",
+      "Adjust planting dates to avoid cool, dewy nights",
+      "Balance nutrients and manage water consistently"
+    ],
+    "prevention_tips_bn": [
+      "পরবর্তী মৌসুমে বপনের আগে বীজ শোধন করুন",
+      "ঠান্ডা ও শিশিরভেজা রাত এড়াতে রোপণের সময় সামঞ্জস্য করুন",
+      "পুষ্টি সুষম রাখুন এবং পানি ব্যবস্থাপনা নিয়মিত করুন"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم میں بوائی سے پہلے بیج کا علاج کریں",
+      "ٹھنڈی اور شبنم آلود راتوں سے بچنے کے لیے کاشت کا وقت موزوں کریں",
+      "غذائیت متوازن رکھیں اور پانی کا مستقل انتظام کریں"
+    ]
+  },
+  {
+    "id": "soybean_healthy",
+    "cultural_control_en": [
+      "Scout weekly for rust, leaf spots, or defoliating pests",
+      "Rotate with non-legume crops and keep field borders clean",
+      "Irrigate at the base to keep foliage dry"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে রাস্ট, পাতায় দাগ বা পাতা খাওয়া কীটের জন্য পর্যবেক্ষণ করুন",
+      "নন-লিগিউম ফসলের সাথে পর্যায়াবৃত্তি করুন এবং মাঠের সীমানা পরিষ্কার রাখুন",
+      "পাতা শুকনো রাখতে গোড়ায় সেচ দিন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے رسٹ، پتوں کے دھبوں یا پت کھانے والے کیڑوں کی نگرانی کریں",
+      "غیر لگوم فصلوں کے ساتھ فصل کی تبدیلی کریں اور کھیت کے کنارے صاف رکھیں",
+      "پتوں کو خشک رکھنے کے لیے بنیاد پر آبپاشی کریں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Inoculate seed with Bradyrhizobium before the next planting",
+      "Rotate with cereals to break pest and disease cycles",
+      "Save clean seed and test germination before sowing"
+    ],
+    "prevention_tips_bn": [
+      "পরবর্তী রোপণের আগে ব্রেডিরাইজোবিয়াম দিয়ে বীজ শোধন করুন",
+      "কীট ও রোগের চক্র ভাঙতে খাদ্যশস্যের সাথে পর্যায়াবৃত্তি করুন",
+      "পরিষ্কার বীজ সংরক্ষণ করুন এবং বপনের আগে অঙ্কুরণ পরীক্ষা করুন"
+    ],
+    "prevention_tips_ur": [
+      "اگلی کاشت سے پہلے برائیڈی رائزوبیم سے بیج کا علاج کریں",
+      "کیڑوں اور بیماریوں کے چکر توڑنے کے لیے اناج کے ساتھ فصل کی تبدیلی کریں",
+      "صاف بیج محفوظ کریں اور بوائی سے پہلے انکرن کی جانچ کریں"
+    ]
+  },
+  {
+    "id": "squash_powdery_mildew",
+    "cultural_control_en": [
+      "Remove and destroy infected leaves; do not compost them.",
+      "Space plants widely and water at the base so foliage stays dry.",
+      "Choose resistant varieties and rotate squash to a new bed each season."
+    ],
+    "cultural_control_bn": [
+      "আক্রান্ত পাতা তুলে ধ্বংস করুন; কম্পোস্টে ফেলবেন না।",
+      "গাছের মাঝে যথেষ্ট ফাঁক রাখুন এবং গোড়ায় পানি দিন যাতে পাতা ভেজা না থাকে।",
+      "প্রতি মৌসুমে ফসলের পর্যায় বদলান এবং রোগ প্রতিরোধী জাত বেছে নিন।"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ پتوں کو ہٹا کر تباہ کریں؛ کھاد کے ڈھیر میں نہ ڈالیں۔",
+      "پودوں کے درمیان مناسب فاصلہ رکھیں اور پانی تنے کے قریب دیں تاکہ پتے خشک رہیں۔",
+      "ہر موسم میں فصل کی باری بدلیں اور بیماری سے محفوظ اقسام کا انتخاب کریں۔"
+    ],
+    "chemical_control_en": [
+      "Spray sulfur or potassium bicarbonate at the first white patches.",
+      "For severe attacks, a labeled myclobutanil or tebuconazole fungicide may be used.",
+      "Always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "সাদা দাগ দেখা মাত্র সালফার বা পটাশিয়াম বাইকার্বোনেট স্প্রে করুন।",
+      "মারাত্মক আক্রমণে মাইক্লোবুটানিল বা টেবুকোনাজল জাতীয় ছত্রাকনাশক লাগতে পারে।",
+      "সবসময় পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অফিসের পরামর্শ মেনে চলুন।"
+    ],
+    "chemical_control_ur": [
+      "سفید دھبے نمودار ہوتے ہی سلفر یا پوٹاشیم بائیکاربونیٹ کا اسپرے کریں۔",
+      "شدید حملے میں لیبل شدہ مائیکلو بیوٹانل یا ٹیبوکونازول فنجی سائیڈ لگ سکتا ہے۔",
+      "ہمیشہ مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی رہنمائی پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Spray neem oil weekly to suppress mildew colonies.",
+      "Use Bacillus subtilis-based biofungicides as a protectant.",
+      "Potassium bicarbonate with a wetting agent is a low-impact option."
+    ],
+    "biological_control_bn": [
+      "পাউডারি মিলডিউ দমনে প্রতি সপ্তাহে নিম তেল স্প্রে করুন।",
+      "বেসিলাস সাবটিলিস ভিত্তিক জৈব ছত্রাকনাশক প্রতিরোধক হিসেবে ব্যবহার করুন।",
+      "ভেজানো উপাদানসহ পটাশিয়াম বাইকার্বোনেট কম ক্ষতিকর বিকল্প হিসেবে কাজ করে।"
+    ],
+    "biological_control_ur": [
+      "پاؤڈری ملڈیو دبانے کے لیے ہفتہ وار نیم کے تیل کا اسپرے کریں۔",
+      "باسیلس سبٹیلیس پر مبنی جیو فنجی سائیڈ بطور حفاظتی چھڑکاؤ استعمال کریں۔",
+      "پوٹاشیم بائیکاربونیٹ (گیلے کرنے والے ایجنٹ کے ساتھ) کم خطرے کا محفوظ آپشن ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Rotate crops and clear all plant debris at season's end.",
+      "Next season plant resistant cultivars and use drip irrigation.",
+      "Scout weekly so new infections are caught early."
+    ],
+    "prevention_tips_bn": [
+      "ফসলের পর্যায় মেনে চাষ করুন এবং মৌসুম শেষে সব গাছের অবশিষ্টাংশ পরিষ্কার করুন।",
+      "পরের মৌসুমে রোগ প্রতিরোধী জাত ও ড্রিপ সেচ ব্যবহার করুন।",
+      "সপ্তাহে পর্যবেক্ষণ করুন যাতে নতুন সংক্রমণ শুরুতেই ধরা পড়ে।"
+    ],
+    "prevention_tips_ur": [
+      "فصل کی باری کی پیروی کریں اور موسم ختم ہونے پر فصل کا سارا ملبہ صاف کریں۔",
+      "اگلے موسم میں بیماری برداشت کرنے والی اقسام اور ڈرپ آبپاشی استعمال کریں۔",
+      "ہفتہ وار نگرانی کریں تاکہ نئے انفیکشن بروقت پکڑے جائیں۔"
+    ]
+  },
+  {
+    "id": "strawberry_leaf_scorch",
+    "cultural_control_en": [
+      "Remove and destroy the most affected leaves; renovate beds after harvest.",
+      "Avoid overhead irrigation; water in the morning so leaves dry quickly.",
+      "Plant certified disease-free runners with wide spacing for airflow."
+    ],
+    "cultural_control_bn": [
+      "সবচেয়ে বেশি আক্রান্ত পাতা তুলে ধ্বংস করুন; ফসল তোলার পর বেড সংস্কার করুন।",
+      "পাতায় পানি দেবেন না; সকালে পানি দিন যাতে পাতা দ্রুত শুকায়।",
+      "প্রত্যয়িত রোগমুক্ত চারা লাগান এবং বাতাস চলাচলের জন্য ফাঁক রাখুন।"
+    ],
+    "cultural_control_ur": [
+      "سب سے زیادہ متاثرہ پتے ہٹا کر تباہ کریں؛ فصل کے بعد بیڈ کی تجدید کریں۔",
+      "پتوں پر پانی نہ دیں؛ صبح پانی دیں تاکہ پتے جلد خشک ہو جائیں۔",
+      "تصدیق شدہ بیماری سے پاک قلمی پودے لگائیں اور ہوا کے لیے فاصلہ رکھیں۔"
+    ],
+    "chemical_control_en": [
+      "Use a labeled copper or chlorothalonil fungicide when scorch spreads fast.",
+      "Spray only during active growth and observe the pre-harvest interval.",
+      "Always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "রোগ দ্রুত ছড়ালে তামা-ভিত্তিক বা ক্লোরোথ্যালোনিল ছত্রাকনাশক ব্যবহার করুন।",
+      "শুধু সক্রিয় বৃদ্ধির সময় স্প্রে করুন এবং ফসল তোলার আগের অপেক্ষাকাল মানুন।",
+      "সবসময় পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অফিসের পরামর্শ মেনে চলুন।"
+    ],
+    "chemical_control_ur": [
+      "بیماری تیزی سے پھیلے تو لیبل شدہ تانبے یا کلوروتھالونل فنجی سائیڈ استعمال کریں۔",
+      "صرف فعال نشوونما کے دوران چھڑکاؤ کریں اور کٹائی سے پہلے کا وقفہ ملائیں۔",
+      "ہمیشہ مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی رہنمائی پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Trichoderma-enriched compost strengthens roots and suppresses leaf pathogens.",
+      "Bacillus subtilis biofungicide sprays can slow scorch development.",
+      "Protect beneficial microbes by avoiding excessive chemical drenches."
+    ],
+    "biological_control_bn": [
+      "ট্রাইকোডার্মা মেশানো কম্পোস্ট শিকড় মজবুত করে ও পাতার রোগজীবাণু দমন করে।",
+      "বেসিলাস সাবটিলিস জৈব ছত্রাকনাশক স্প্রে পাতার রোগ বাড়া ধীর করে।",
+      "অতিরিক্ত রাসায়নিক ড্রেঞ্চিং এড়িয়ে উপকারী অণুজীব রক্ষা করুন।"
+    ],
+    "biological_control_ur": [
+      "ٹرائیکوڈرما سے بھرپور کمپوسٹ جڑیں مضبوط کرتا ہے اور پتوں کے روگجنک دباتا ہے۔",
+      "باسیلس سبٹیلیس جیو فنجی سائیڈ اسپرے اسکورچ کی بڑھوتری سست کر دیتا ہے۔",
+      "حد سے زیادہ کیمیائی سپرے سے پرہیز کر کے مفید خوردبینی جاندار برقرار رکھیں۔"
+    ],
+    "prevention_tips_en": [
+      "Move strawberry beds to a fresh site every 2-3 years.",
+      "Mulch to stop soil splashing onto leaves and remove old foliage.",
+      "Buy certified runners and keep beds weeded and well drained."
+    ],
+    "prevention_tips_bn": [
+      "প্রতি ২-৩ বছরে স্ট্রবেরি বেড নতুন জায়গায় সরান।",
+      "মালচ দিন যাতে মাটি পাতায় না ছিটকে পড়ে; পুরনো পাতা তুলে ফেলুন।",
+      "প্রত্যয়িত রোগমুক্ত চারা কিনুন এবং আগাছা ও নিকাশের যত্ন নিন।"
+    ],
+    "prevention_tips_ur": [
+      "ہر ۲-۳ سال بعد سٹرابیری کے بیڈ نئی جگہ منتقل کریں۔",
+      "ملچ لگائیں تاکہ مٹی پتوں پر نہ چھڑکے اور پرانے پتے ہٹاتے رہیں۔",
+      "تصدیق شدہ قلمی پودے خریدیں اور جڑی بوٹیوں سے پاک رکھ کر اچھی نکاسی یقینی بنائیں۔"
+    ]
+  },
+  {
+    "id": "strawberry_healthy",
+    "cultural_control_en": [
+      "No treatment needed — the plant shows healthy growth.",
+      "Keep monitoring leaves and crowns weekly for early symptoms.",
+      "Maintain good spacing, drip irrigation, and removal of senescing leaves."
+    ],
+    "cultural_control_bn": [
+      "চিকিৎসার প্রয়োজন নেই — গাছে সুস্থ বৃদ্ধি দেখা যাচ্ছে।",
+      "পাতা ও কাণ্ডের গোড়া সপ্তাহে পরীক্ষা করুন যাতে শুরুর লক্ষণ ধরা পড়ে।",
+      "পর্যাপ্ত ফাঁক, ড্রিপ সেচ ও পুরনো পাতা অপসারণ চালিয়ে যান।"
+    ],
+    "cultural_control_ur": [
+      "علاج کی ضرورت نہیں — پودا صحت مند نشوونما دکھا رہا ہے۔",
+      "پتوں اور تاج کی ہفتہ وار نگرانی جاری رکھیں تاکہ ابتدائی علامات نظر آئیں۔",
+      "مناسب فاصلہ، ڈرپ آبپاشی اور پرانے پتوں کی صفائی جاری رکھیں۔"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Never plant runners taken from infected beds — this is key to prevention.",
+      "Mulch, rotate beds, and avoid excessive nitrogen fertilizer.",
+      "Sanitize tools and boots between beds so spores are not carried over."
+    ],
+    "prevention_tips_bn": [
+      "আক্রান্ত বেড থেকে চারা নিয়ে রোপণ করবেন না — এটিই প্রতিরোধের মূল।",
+      "মালচ, ফসলের পর্যায় মানুন এবং অতিরিক্ত নাইট্রোজেন সার এড়িয়ে চলুন।",
+      "বেড বদলের সময় হাতিয়ার ও জুতা জীবাণুমুক্ত করুন যাতে বীজাণু না বহন হয়।"
+    ],
+    "prevention_tips_ur": [
+      "متاثرہ بیڈ سے لیے گئے قلمی پودے نہ لگائیں — یہی بچاؤ کی بنیاد ہے۔",
+      "ملچنگ اور فصل کی باری کریں اور ضرورت سے زیادہ نائٹروجن کھاد سے پرہیز کریں۔",
+      "بیڈ بدلتے وقت اوزار اور جوتے جراثیم سے پاک کریں تاکہ اسپور منتقل نہ ہوں۔"
+    ]
+  },
+  {
+    "id": "tomato_bacterial_spot",
+    "cultural_control_en": [
+      "Use only certified disease-free seed and transplants.",
+      "Remove and destroy infected plants; avoid working in the field when foliage is wet.",
+      "Rotate tomatoes with non-solanaceous crops for 2-3 years."
+    ],
+    "cultural_control_bn": [
+      "শুধুমাত্র প্রত্যয়িত রোগমুক্ত বীজ ও চারা ব্যবহার করুন।",
+      "আক্রান্ত গাছ তুলে ধ্বংস করুন; পাতা ভেজা অবস্থায় মাঠে কাজ করবেন না।",
+      "২-৩ বছর টমেটোর বদলে অ-সোলানেসিয়াস ফসলের পর্যায় রাখুন।"
+    ],
+    "cultural_control_ur": [
+      "صرف تصدیق شدہ بیماری سے پاک بیج اور پنیری استعمال کریں۔",
+      "متاثرہ پودے ہٹا کر تباہ کریں؛ پتے گیلے ہونے پر کھیت میں کام نہ کریں۔",
+      "۲-۳ سال تک ٹماٹر کے بعد غیر سولانیسی فصل کی باری رکھیں۔"
+    ],
+    "chemical_control_en": [
+      "Copper-based bactericides, often mixed with mancozeb, help limit spread.",
+      "Sprays protect but do not cure; start at the first symptoms.",
+      "Always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "তামা-ভিত্তিক জীবাণুনাশক (প্রায়ই ম্যানকোজেবের সঙ্গে) রোগ ছড়ানো কমায়।",
+      "স্প্রে সুরক্ষা দেয় কিন্তু নিরাময় করে না; প্রথম লক্ষণেই শুরু করুন।",
+      "সবসময় পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অফিসের পরামর্শ মেনে চলুন।"
+    ],
+    "chemical_control_ur": [
+      "تانبے پر مبنی جراثیم کش ادویات (اکثر مینکوزب کے ساتھ) بیماری کا پھیلاؤ کم کرتی ہیں۔",
+      "اسپرے حفاظت دیتا ہے مگر علاج نہیں؛ پہلی علامت پر شروع کریں۔",
+      "ہمیشہ مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی رہنمائی پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Bacillus subtilis biofungicides can reduce bacterial populations.",
+      "Copper-resistant strains occur, so combine biological and cultural measures.",
+      "Beneficial-microbe soil applications strengthen plant defense."
+    ],
+    "biological_control_bn": [
+      "বেসিলাস সাবটিলিস জৈব ছত্রাকনাশক ব্যাকটেরিয়ার সংখ্যা কমাতে সাহায্য করে।",
+      "তামা প্রতিরোধী ব্যাকটেরিয়া দেখা দিতে পারে, তাই জৈব ও চাষ-সংক্রান্ত ব্যবস্থা একসাথে নিন।",
+      "উপকারী অণুজীবের মাটি প্রয়োগ গাছের প্রতিরোধ ক্ষমতা বাড়ায়।"
+    ],
+    "biological_control_ur": [
+      "باسیلس سبٹیلیس جیو فنجی سائیڈ بیکٹیریا کی تعداد کم کرنے میں مدد دیتا ہے۔",
+      "تانبے کے خلاف مزاحمت عام ہے، اس لیے حیاتیاتی اور زرعی تدابیر مل کر کریں۔",
+      "مفید خوردبینی جانداروں کا مٹی میں اطلاق پودے کی قوت مدافعت بڑھاتا ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Sanitize stakes, trays, and tools between seasons with a disinfectant.",
+      "Mulch and use drip irrigation to prevent soil splashing.",
+      "Plant resistant varieties and never save seed from diseased fruit."
+    ],
+    "prevention_tips_bn": [
+      "মৌসুমের মাঝে খুঁটি, ট্রে ও হাতিয়ার জীবাণুনাশক দিয়ে পরিষ্কার করুন।",
+      "মালচ ও ড্রিপ সেচ ব্যবহার করুন যাতে মাটি ছিটকে না পড়ে।",
+      "রোগ প্রতিরোধী জাত লাগান এবং অসুস্থ ফলের বীজ কখনো সংরক্ষণ করবেন না।"
+    ],
+    "prevention_tips_ur": [
+      "موسموں کے درمیان کھونٹے، ٹرے اور اوزار جراثیم کش سے صاف کریں۔",
+      "ملچنگ اور ڈرپ آبپاشی کریں تاکہ مٹی کے چھینٹے نہ لگیں۔",
+      "بیماری برداشت کرنے والی اقسام لگائیں اور بیمار پھل کا بیج کبھی نہ رکھیں۔"
+    ]
+  },
+  {
+    "id": "tomato_late_blight",
+    "cultural_control_en": [
+      "Remove and destroy infected plants immediately, including cull piles.",
+      "Stake plants and widen spacing to cut leaf wetness and improve airflow.",
+      "Eliminate volunteer potato and tomato plants that harbor the pathogen."
+    ],
+    "cultural_control_bn": [
+      "আক্রান্ত গাছ সঙ্গে সঙ্গে তুলে ধ্বংস করুন, অপচয়ের স্তূপও সরান।",
+      "খুঁটি দিয়ে গাছ বাঁধুন এবং ফাঁক বাড়ান যাতে পাতা কম ভেজা থাকে ও বাতাস চলে।",
+      "আগাছার মতো জন্মানো পুরনো আলু ও টমেটো গাছ সরান যা রোগের উৎস হতে পারে।"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ پودے فوراً ہٹا کر تباہ کریں، کٹائی کے ملبے کے ڈھیر بھی۔",
+      "پودوں کو تھام دیں اور فاصلہ بڑھائیں تاکہ پتے کم گیلے اور ہوا بہتر ہو۔",
+      "خود رو آلو اور ٹماٹر کے پودے ہٹائیں جو بیماری کا ذریعہ بنتے ہیں۔"
+    ],
+    "chemical_control_en": [
+      "Start protectant sprays (mancozeb, chlorothalonil) when weather is cool and humid.",
+      "In high-risk periods a labeled systemic fungicide may be needed — rotate actives.",
+      "Always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "ঠান্ডা ও আর্দ্র আবহাওয়ায় প্রতিরোধক স্প্রে (ম্যানকোজেব, ক্লোরোথ্যালোনিল) শুরু করুন।",
+      "ঝুঁকি বেশি হলে লেবেল অনুযায়ী সিস্টেমিক ছত্রাকনাশক লাগতে পারে — কার্যকর উপাদান বদলান।",
+      "সবসময় পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অফিসের পরামর্শ মেনে চলুন।"
+    ],
+    "chemical_control_ur": [
+      "ٹھنڈی اور مرطوب موسم میں حفاظتی اسپرے (مینکوزب، کلوروتھالونل) شروع کریں۔",
+      "زیادہ خطرے کے دوران لیبل شدہ سسٹمیٹک فنجی سائیڈ درکار ہو سکتا ہے — فعال اجزاء بدلتے رہیں۔",
+      "ہمیشہ مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی رہنمائی پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Bacillus subtilis biofungicides add protection when applied before infection.",
+      "Combine with strict sanitation — biocontrols alone cannot stop late blight.",
+      "Neem-based products offer limited supportive activity."
+    ],
+    "biological_control_bn": [
+      "সংক্রমণের আগে প্রয়োগ করলে বেসিলাস সাবটিলিস জৈব ছত্রাকনাশক সুরক্ষা দেয়।",
+      "কঠোর স্বাস্থ্যবিধির সঙ্গে মেলান — শুধু জৈব পদ্ধতিতে লেট ব্লাইট আটকানো যায় না।",
+      "নিম ভিত্তিক পণ্য সীমিত সহায়ক কার্যকারিতা দেয়।"
+    ],
+    "biological_control_ur": [
+      "انفیکشن سے پہلے لگایا جائے تو باسیلس سبٹیلیس جیو فنجی سائیڈ تحفظ دیتا ہے۔",
+      "سخت صفائی کے ساتھ ملائیں — صرف حیاتیاتی طریقے لیٹ بلائٹ روک نہیں سکتے۔",
+      "نیم پر مبنی مصنوعات محدود معاون اثر رکھتی ہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Next season plant resistant varieties and certified seed.",
+      "Destroy all tomato and potato debris; keep no cull piles near fields.",
+      "Rotate crops and monitor daily in cool, wet weather."
+    ],
+    "prevention_tips_bn": [
+      "পরের মৌসুমে রোগ প্রতিরোধী জাত ও প্রত্যয়িত বীজ ব্যবহার করুন।",
+      "টমেটো ও আলুর সব অবশিষ্টাংশ নষ্ট করুন; মাঠের পাশে ফেলে রাখবেন না।",
+      "ফসলের পর্যায় মানুন এবং ঠান্ডা ভেজা আবহাওয়ায় প্রতিদিন পর্যবেক্ষণ করুন।"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم میں بیماری برداشت کرنے والی اقسام اور تصدیق شدہ بیج استعمال کریں۔",
+      "ٹماٹر اور آلو کا تمام ملبہ تباہ کریں؛ کھیت کے پاس ڈھیر نہ رکھیں۔",
+      "فصل کی باری کریں اور ٹھنڈی گیلی موسم میں روزانہ نگرانی کریں۔"
+    ]
+  },
+  {
+    "id": "tomato_leaf_mold",
+    "cultural_control_en": [
+      "Improve greenhouse ventilation and keep humidity below 85%.",
+      "Remove older infected leaves and prune for an open, airy canopy.",
+      "Space plants widely and use drip irrigation instead of overhead watering."
+    ],
+    "cultural_control_bn": [
+      "গ্রিনহাউসে বাতাস চলাচল বাড়ান এবং আর্দ্রতা ৮৫%-এর নিচে রাখুন।",
+      "নিচের আক্রান্ত পাতা তুলুন এবং ছাঁটাই করে খোলা, বাতাসযুক্ত কানাই রাখুন।",
+      "পর্যাপ্ত ফাঁক রাখুন এবং উপর থেকে পানি দেওয়ার বদলে ড্রিপ সেচ ব্যবহার করুন।"
+    ],
+    "cultural_control_ur": [
+      "گرین ہاؤس کی ہواداری بڑھائیں اور نمی ۸۵ فیصد سے کم رکھیں۔",
+      "نیچے کے متاثرہ پتے ہٹائیں اور کھلی ہوادار چھتری کے لیے کٹائی کریں۔",
+      "پودوں میں مناسب فاصلہ رکھیں اور اوپر سے پانی دینے کے بجائے ڈرپ آبپاشی کریں۔"
+    ],
+    "chemical_control_en": [
+      "Chlorothalonil or copper fungicides are labeled options for leaf mold.",
+      "Aim sprays at the underside of leaves where spores germinate.",
+      "Always follow the product label and local agricultural extension advice."
+    ],
+    "chemical_control_bn": [
+      "লিফ মোল্ডের জন্য ক্লোরোথ্যালোনিল বা তামা-ভিত্তিক ছত্রাকনাশক নির্ধারিত বিকল্প।",
+      "স্প্রে পাতার নিচের দিকে দিন, যেখানে বীজাণু অঙ্কুরিত হয়।",
+      "সবসময় পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অফিসের পরামর্শ মেনে চলুন।"
+    ],
+    "chemical_control_ur": [
+      "لیف مولڈ کے لیے کلوروتھالونل یا تانبے پر مبنی فنجی سائیڈ اجازت شدہ آپشنز ہیں۔",
+      "اسپرے پتوں کی نیچی سطح پر کریں جہاں اسپور اگتے ہیں۔",
+      "ہمیشہ مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی رہنمائی پر عمل کریں۔"
+    ],
+    "biological_control_en": [
+      "Trichoderma products colonize debris and reduce spore survival.",
+      "Bacillus subtilis sprays provide protectant activity in greenhouses.",
+      "Beneficial soil microbes help suppress the pathogen between crops."
+    ],
+    "biological_control_bn": [
+      "ট্রাইকোডার্মা পণ্য অবশিষ্টাংশে বসতি করে বীজাণুর টিকে থাকা কমায়।",
+      "গ্রিনহাউসে বেসিলাস সাবটিলিস স্প্রে প্রতিরোধক কার্যকারিতা দেয়।",
+      "মাটির উপকারী অণুজীব ফসলের মাঝে রোগজীবাণুকে দমন করে।"
+    ],
+    "biological_control_ur": [
+      "ٹرائیکوڈرما مصنوعات ملبے میں بسیرا کر کے اسپور کی بقا کم کرتی ہیں۔",
+      "گرین ہاؤس میں باسیلس سبٹیلیس اسپرے حفاظتی کارکردگی دیتا ہے۔",
+      "مٹی کے مفید خوردبینی جاندار فصلوں کے درمیان روگجنک کو دباتے ہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Next season choose leaf-mold-resistant tomato cultivars.",
+      "Disinfect greenhouses and remove or plow in all crop debris.",
+      "Rotate crops, ventilate well, and keep humidity low."
+    ],
+    "prevention_tips_bn": [
+      "পরের মৌসুমে লিফ মোল্ড প্রতিরোধী টমেটোর জাত বেছে নিন।",
+      "গ্রিনহাউস জীবাণুমুক্ত করুন এবং সব ফসলের অবশিষ্টাংশ সরান বা মাটিতে মিশিয়ে দিন।",
+      "ফসলের পর্যায় মানুন, ভালো বাতাস চলাচল রাখুন এবং আর্দ্রতা কম রাখুন।"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم میں لیف مولڈ برداشت کرنے والی ٹماٹر کی اقسام منتخب کریں۔",
+      "گرین ہاؤس جراثیم سے پاک کریں اور فصل کا سارا ملبہ ہٹائیں یا مٹی میں ملا دیں۔",
+      "فصل کی باری کریں، ہواداری برقرار رکھیں اور نمی کم رکھیں۔"
+    ]
+  },
+  {
+    "id": "tomato_septoria_leaf_spot",
+    "cultural_control_en": [
+      "Remove and destroy infected leaves; do not compost them.",
+      "Rotate away from tomatoes for at least 2 years and control solanaceous weeds.",
+      "Space and stake plants for airflow; clean tools and stakes with disinfectant."
+    ],
+    "cultural_control_bn": [
+      "আক্রান্ত পাতা সরিয়ে ধ্বংস করুন; কম্পোস্টে দেবেন না।",
+      "কমপক্ষে ২ বছর টমেটো ছাড়া অন্য ফসল চাষ করুন ও সোলানেসি আগাছা পরিষ্কার রাখুন।",
+      "বাতাসের জন্য দূরত্ব ও খুঁটি দিন; যন্ত্রপাতি ও খুঁটি জীবাণুমুক্ত করুন।"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ پتے ہٹا کر تلف کریں؛ انہیں کمپوسٹ میں نہ ڈالیں۔",
+      "کم از کم 2 سال ٹماٹر کے بجائے دوسری فصل اگائیں اور سولانسی جڑی بوٹیاں صاف رکھیں۔",
+      "ہوا کے لیے فاصلہ اور سہارا دیں؛ اوزار اور سہارے جراثیم سے پاک کریں۔"
+    ],
+    "chemical_control_en": [
+      "Apply protectant fungicides such as chlorothalonil or mancozeb when symptoms first appear.",
+      "Alternate active ingredients to slow resistance; follow the product label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "লক্ষণ দেখা দেওয়ার শুরুতে ক্লোরোথালোনিল বা ম্যানকোজেব জাতীয় প্রতিরক্ষামূলক ছত্রাকনাশক ব্যবহার করুন।",
+      "প্রতিরোধ ক্ষমতা কমাতে ভিন্ন উপাদান পালাক্রমে দিন; পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "علامات ظاہر ہونے پر کلوروتھالونل یا مینکوزیب جیسی حفاظتی فنگس کش استعمال کریں۔",
+      "مزاحمت کم کرنے کے لیے مختلف اجزاء باری باری دیں؛ مصنوعات کا لیبل اور مقامی زرعی مشورہ مانگیں۔"
+    ],
+    "biological_control_en": [
+      "Spray neem oil or Bacillus subtilis-based biocontrols to reduce leaf surface infection.",
+      "Apply insecticidal soap only for secondary pests, not for the fungus itself."
+    ],
+    "biological_control_bn": [
+      "পাতার সংক্রমণ কমাতে নিম তেল বা ব্যাসিলাস সাবটিলিস ভিত্তিক জৈব নিয়ন্ত্রণ স্প্রে করুন।",
+      "ইনসেক্টিসাইডাল সাবান কেবল গৌণ পোকার জন্য ব্যবহার করুন, ছত্রাকের জন্য নয়।"
+    ],
+    "biological_control_ur": [
+      "پتوں پر انفیکشن کم کرنے کے لیے نیم تیل یا Bacillus subtilis پر مبنی حیاتیاتی کنٹرول چھڑکیں۔",
+      "کیڑے مار صابن صرف ثانوی کیڑوں کے لیے استعمال کریں، خود فنگس کے لیے نہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Mulch the soil to stop rain splash and remove crop debris after harvest.",
+      "Use certified disease-free seed and resistant varieties next season."
+    ],
+    "prevention_tips_bn": [
+      "বৃষ্টির ছিটা আটকাতে মাটিতে মালচ দিন এবং ফসল তোলার পর গাছের অবশেষ সরিয়ে ফেলুন।",
+      "আগামী মৌসুমে রোগমুক্ত প্রত্যয়িত বীজ ও প্রতিরোধী জাত ব্যবহার করুন।"
+    ],
+    "prevention_tips_ur": [
+      "بارش کی چھڑکاؤ روکنے کے لیے مٹی پر ملچ ڈالیں اور کٹائی کے بعد پودوں کی باقیات ہٹائیں۔",
+      "اگلے موسم میں تصدیق شدہ بیماری سے پاک بیج اور مزاحم اقسام استعمال کریں۔"
+    ]
+  },
+  {
+    "id": "tomato_spider_mites",
+    "cultural_control_en": [
+      "Remove heavily infested leaves and destroy badly affected plants away from the field.",
+      "Keep plants well watered and mulched; drought stress favours mite outbreaks.",
+      "Keep field margins weed-free and clean tools, stakes and clothing to limit spread."
+    ],
+    "cultural_control_bn": [
+      "বেশি আক্রান্ত পাতা সরান এবং খেত থেকে দূরে ক্ষতিগ্রস্ত গাছ ধ্বংস করুন।",
+      "গাছে নিয়মিত পানি ও মালচ দিন; খরা চাপে মাইটের বিস্তার বাড়ে।",
+      "খেতের পাশ আগাছামুক্ত রাখুন এবং যন্ত্রপাতি, খুঁটি ও পোশাক পরিষ্কার রাখুন।"
+    ],
+    "cultural_control_ur": [
+      "زیادہ متاثرہ پتے ہٹائیں اور بری طرح متاثرہ پودے کھیت سے دور تلف کریں۔",
+      "پودوں کو باقاعدہ پانی اور ملچ دیں؛ خشکی کی کمی سے مائٹ کا پھیلاؤ بڑھتا ہے۔",
+      "کھیت کے کنارے جڑی بوٹیوں سے پاک رکھیں اور اوزار، سہارے اور کپڑے صاف رکھیں۔"
+    ],
+    "chemical_control_en": [
+      "Use a suitable acaricide or insecticidal soap, covering leaf undersides thoroughly.",
+      "Rotate acaricide groups and follow the product label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "উপযুক্ত অ্যাকারিসাইড বা ইনসেক্টিসাইডাল সাবান ব্যবহার করুন, পাতার নিচের অংশ ভালোভাবে ঢাকুন।",
+      "অ্যাকারিসাইডের গ্রুপ পালাক্রমে দিন এবং পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "مناسب ایٹراسائیڈ یا کیڑے مار صابن استعمال کریں اور پتوں کے نچلے حصے اچھی طرح ڈھکیں۔",
+      "ایٹراسائیڈ کے گروپ باری باری دیں اور مصنوعات کا لیبل اور مقامی زرعی مشورہ مانگیں۔"
+    ],
+    "biological_control_en": [
+      "Release predatory mites such as Phytoseiulus persimilis on affected plants.",
+      "Spray neem oil or insecticidal soap, which suppress mites with low residue."
+    ],
+    "biological_control_bn": [
+      "আক্রান্ত গাছে ফাইটোসিয়ুলাস পারসিমিলিস জাতীয় শিকারি মাইট ছাড়ুন।",
+      "নিম তেল বা ইনসেক্টিসাইডাল সাবান স্প্রে করুন, এগুলো কম অবশেষে মাইট দমন করে।"
+    ],
+    "biological_control_ur": [
+      "متاثرہ پودوں پر Phytoseiulus persimilis جیسے شکاری مائٹ چھوڑیں۔",
+      "نیم تیل یا کیڑے مار صابن چھڑکیں، یہ کم باقیات کے ساتھ مائٹ کو دباتے ہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Monitor leaf undersides weekly, especially in hot dry weather.",
+      "Avoid excess nitrogen and keep field margins free of host weeds next season."
+    ],
+    "prevention_tips_bn": [
+      "বিশেষত গরম শুষ্ক আবহাওয়ায় সপ্তাহে একবার পাতার নিচের অংশ পরীক্ষা করুন।",
+      "অতিরিক্ত নাইট্রোজেন এড়িয়ে চলুন এবং আগামী মৌসুমে খেতের পাশ আগাছামুক্ত রাখুন।"
+    ],
+    "prevention_tips_ur": [
+      "خاص طور پر گرم خشک موسم میں ہر ہفتے پتوں کے نچلے حصے کا معائنہ کریں۔",
+      "ضرورت سے زیادہ نائٹروجن سے بچیں اور اگلے موسم میں کھیت کے کنارے جڑی بوٹیوں سے پاک رکھیں۔"
+    ]
+  },
+  {
+    "id": "tomato_target_spot",
+    "cultural_control_en": [
+      "Remove and destroy infected leaves and fruit; avoid composting diseased debris.",
+      "Rotate with non-host crops for 2 years and remove volunteer tomato plants.",
+      "Improve airflow by spacing and staking; disinfect tools and supports."
+    ],
+    "cultural_control_bn": [
+      "আক্রান্ত পাতা ও ফল সরিয়ে ধ্বংস করুন; রোগাক্রান্ত অবশেষ কম্পোস্টে দেবেন না।",
+      "২ বছর অ-আশ্রয়ী ফসলের সাথে ফসল আবর্তন করুন এবং স্বতঃস্ফূর্ত টমেটো গাছ তুলে ফেলুন।",
+      "দূরত্ব ও খুঁটি দিয়ে বাতাস চলাচল বাড়ান এবং যন্ত্রপাতি ও সাপোর্ট জীবাণুমুক্ত করুন।"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ پتے اور پھل ہٹا کر تلف کریں؛ بیمار باقیات کو کمپوسٹ میں نہ ڈالیں۔",
+      "2 سال غیر میزبان فصلوں کے ساتھ فصل بدلیں اور خودرو ٹماٹر کے پودے اکھاڑ دیں۔",
+      "فاصلہ اور سہارا دے کر ہوا کی آمدورفت بہتر کریں اور اوزار جراثیم سے پاک رکھیں۔"
+    ],
+    "chemical_control_en": [
+      "Apply fungicides such as chlorothalonil, mancozeb or azoxystrobin at first symptoms.",
+      "Alternate modes of action to limit resistance; follow the label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "প্রথম লক্ষণে ক্লোরোথালোনিল, ম্যানকোজেব বা অ্যাজক্সিস্ট্রোবিন জাতীয় ছত্রাকনাশক দিন।",
+      "প্রতিরোধ কমাতে ভিন্ন কার্যপদ্ধতি পালাক্রমে দিন; লেবেল ও স্থানীয় কৃষি সম্প্রসারণ পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "پہلی علامات پر کلوروتھالونل، مینکوزیب یا ازوکسسٹروبن جیسی فنگس کش دیں۔",
+      "مزاحمت کم کرنے کے لیے مختلف طریقہ ہائے کار باری باری دیں؛ لیبل اور مقامی زرعی مشورہ مانیں۔"
+    ],
+    "biological_control_en": [
+      "Use Bacillus subtilis-based biocontrols as part of a preventive spray program.",
+      "Neem oil can reduce spread; insecticidal soap targets only secondary insects."
+    ],
+    "biological_control_bn": [
+      "প্রতিরোধমূলক স্প্রে কর্মসূচির অংশ হিসেবে ব্যাসিলাস সাবটিলিস ভিত্তিক জৈব নিয়ন্ত্রণ ব্যবহার করুন।",
+      "নিম তেল বিস্তার কমাতে পারে; ইনসেক্টিসাইডাল সাবান কেবল গৌণ পোকার জন্য।"
+    ],
+    "biological_control_ur": [
+      "حفاظتی سپرے پروگرام کے حصے کے طور پر Bacillus subtilis پر مبنی حیاتیاتی کنٹرول استعمال کریں۔",
+      "نیم تیل پھیلاؤ کم کر سکتا ہے؛ کیڑے مار صابن صرف ثانوی کیڑوں کے لیے ہے۔"
+    ],
+    "prevention_tips_en": [
+      "Mulch and stake plants to reduce soil splash onto lower leaves.",
+      "Clear crop residue after harvest and use resistant varieties next season."
+    ],
+    "prevention_tips_bn": [
+      "নিচের পাতায় মাটির ছিটা কমাতে মালচ দিন ও গাছে খুঁটি দিন।",
+      "ফসল তোলার পর অবশেষ পরিষ্কার করুন এবং আগামী মৌসুমে প্রতিরোধী জাত ব্যবহার করুন।"
+    ],
+    "prevention_tips_ur": [
+      "نچلے پتوں پر مٹی کے چھڑکاؤ کو کم کرنے کے لیے ملچ اور سہارا دیں۔",
+      "کٹائی کے بعد باقیات صاف کریں اور اگلے موسم میں مزاحم اقسام استعمال کریں۔"
+    ]
+  },
+  {
+    "id": "tomato_yellow_leaf_curl_virus",
+    "cultural_control_en": [
+      "No cure exists for the virus: rogue out and destroy infected plants promptly.",
+      "Remove infected plants and weeds that host whiteflies, the virus vector.",
+      "Use virus-tested transplants and TYLCV-resistant varieties; disinfect tools and stakes."
+    ],
+    "cultural_control_bn": [
+      "এই ভাইরাসের কোনো প্রতিকার নেই: আক্রান্ত গাছ দ্রুত তুলে ধ্বংস করুন।",
+      "আক্রান্ত গাছ ও সাদা মাছি (ভাইরাসের বাহক) আশ্রয় দেওয়া আগাছা সরিয়ে ফেলুন।",
+      "ভাইরাসমুক্ত চারা ও TYLCV প্রতিরোধী জাত ব্যবহার করুন; যন্ত্রপাতি ও খুঁটি জীবাণুমুক্ত রাখুন।"
+    ],
+    "cultural_control_ur": [
+      "اس وائرس کا کوئی علاج نہیں: متاثرہ پودے فوراً اکھاڑ کر تلف کریں۔",
+      "متاثرہ پودے اور وہ جڑی بوٹیاں ہٹائیں جو سفید مکھی (وائرس کی ناقل) کی میزبانی کرتی ہیں۔",
+      "وائرس سے پاک پودے اور TYLCV مزاحم اقسام استعمال کریں؛ اوزار جراثیم سے پاک رکھیں۔"
+    ],
+    "chemical_control_en": [
+      "No chemical cure exists for the virus; insecticides only suppress whitefly vectors.",
+      "If using vector control, rotate actives and follow the label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "এই ভাইরাসের কোনো রাসায়নিক প্রতিকার নেই; কীটনাশক কেবল সাদা মাছি বাহক দমন করে।",
+      "বাহক দমন করলে উপাদান পালাক্রমে দিন এবং লেবেল ও স্থানীয় কৃষি সম্প্রসারণ পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "اس وائرس کا کوئی کیمیائی علاج نہیں؛ کیڑے مار دوا صرف سفید مکھی ناقل کو دباتی ہے۔",
+      "ناقل کنٹرول میں اجزاء باری باری دیں اور لیبل اور مقامی زرعی مشورہ مانیں۔"
+    ],
+    "biological_control_en": [
+      "Encourage predators and parasitoids of whitefly, and use yellow sticky traps for monitoring.",
+      "Neem oil or insecticidal soap can reduce whitefly numbers on foliage."
+    ],
+    "biological_control_bn": [
+      "সাদা মাছির শিকারি ও পরজীবীর বিস্তার ঘটান, পর্যবেক্ষণে হলুদ আঠালো ফাঁদ ব্যবহার করুন।",
+      "নিম তেল বা ইনসেক্টিসাইডাল সাবান পাতায় সাদা মাছির সংখ্যা কমাতে পারে।"
+    ],
+    "biological_control_ur": [
+      "سفید مکھی کے شکاری اور پرجیویوں کی حوصلہ افزائی کریں، نگرانی کے لیے زرد چپکنے والے جال لگائیں۔",
+      "نیم تیل یا کیڑے مار صابن پتوں پر سفید مکھی کی تعداد کم کر سکتے ہیں۔"
+    ],
+    "prevention_tips_en": [
+      "Use insect-proof nursery netting and transplant only virus-free seedlings.",
+      "Control whiteflies early and avoid planting next to infected older crops."
+    ],
+    "prevention_tips_bn": [
+      "পোকারোধক নেট দিয়ে নার্সারি ঢাকুন এবং কেবল ভাইরাসমুক্ত চারা রোপণ করুন।",
+      "শুরুতেই সাদা মাছি দমন করুন এবং আক্রান্ত পুরোনো ফসলের পাশে রোপণ এড়িয়ে চলুন।"
+    ],
+    "prevention_tips_ur": [
+      "کیڑوں سے محفوظ جالی سے نرسری ڈھکیں اور صرف وائرس سے پاک پودے لگائیں۔",
+      "شروع ہی میں سفید مکھی کو قابو کریں اور متاثرہ پرانی فصلوں کے پاس پودے نہ لگائیں۔"
+    ]
+  },
+  {
+    "id": "tomato_tomato_mosaic_virus",
+    "cultural_control_en": [
+      "No cure exists for the virus: remove and destroy infected plants immediately.",
+      "Wash hands and disinfect tools; the virus spreads easily by touch and sap.",
+      "Avoid tobacco near plants; use resistant varieties, virus-free seed and weed control."
+    ],
+    "cultural_control_bn": [
+      "এই ভাইরাসের কোনো প্রতিকার নেই: আক্রান্ত গাছ দ্রুত সরিয়ে ধ্বংস করুন।",
+      "হাত ধুয়ে যন্ত্রপাতি জীবাণুমুক্ত করুন; স্পর্শ ও রসের মাধ্যমে ভাইরাস সহজে ছড়ায়।",
+      "গাছের কাছে তামাক এড়িয়ে চলুন; প্রতিরোধী জাত, ভাইরাসমুক্ত বীজ ও আগাছা নিয়ন্ত্রণ করুন।"
+    ],
+    "cultural_control_ur": [
+      "اس وائرس کا کوئی علاج نہیں: متاثرہ پودے فوراً ہٹا کر تلف کریں۔",
+      "ہاتھ دھوئیں اور اوزار جراثیم سے پاک کریں؛ وائرس چھونے اور رس سے آسانی سے پھیلتا ہے۔",
+      "پودوں کے قریب تمباکو سے بچیں؛ مزاحم اقسام، وائرس سے پاک بیج اور جڑی بوٹی کنٹرول کریں۔"
+    ],
+    "chemical_control_en": [
+      "No chemical cure exists for the virus; sprays cannot eliminate it from plants.",
+      "Insecticides only target vectors such as aphids; follow the label and local extension advice."
+    ],
+    "chemical_control_bn": [
+      "এই ভাইরাসের কোনো রাসায়নিক প্রতিকার নেই; স্প্রে গাছ থেকে ভাইরাস দূর করতে পারে না।",
+      "কীটনাশক কেবল জাব পোকা জাতীয় বাহক দমন করে; লেবেল ও স্থানীয় কৃষি সম্প্রসারণ পরামর্শ মানুন।"
+    ],
+    "chemical_control_ur": [
+      "اس وائرس کا کوئی کیمیائی علاج نہیں؛ سپرے پودوں سے وائرس ختم نہیں کر سکتے۔",
+      "کیڑے مار دوا صرف جوں جیسے ناقلوں کو نشانہ بناتی ہے؛ لیبل اور مقامی زرعی مشورہ مانیں۔"
+    ],
+    "biological_control_en": [
+      "Neem oil or insecticidal soap can reduce aphid vectors but will not cure the virus.",
+      "Encourage beneficial insects and remove weeds that shelter vector aphids."
+    ],
+    "biological_control_bn": [
+      "নিম তেল বা ইনসেক্টিসাইডাল সাবান জাব পোকা বাহক কমাতে পারে, তবে ভাইরাস সারায় না।",
+      "উপকারী পোকা সংরক্ষণ করুন এবং বাহক জাব পোকার আশ্রয় আগাছা সরান।"
+    ],
+    "biological_control_ur": [
+      "نیم تیل یا کیڑے مار صابن جوں ناقل کم کر سکتے ہیں مگر وائرس کا علاج نہیں۔",
+      "مفید کیڑوں کی حوصلہ افزائی کریں اور ناقل جوں کو پناہ دینے والی جڑی بوٹیاں ہٹائیں۔"
+    ],
+    "prevention_tips_en": [
+      "Buy certified virus-free seed and resistant cultivars for the next season.",
+      "Clean and disinfect stakes, trays and tools; do not smoke while handling plants."
+    ],
+    "prevention_tips_bn": [
+      "আগামী মৌসুমে ভাইরাসমুক্ত প্রত্যয়িত বীজ ও প্রতিরোধী জাত কিনুন।",
+      "খুঁটি, ট্রে ও যন্ত্রপাতি পরিষ্কার করে জীবাণুমুক্ত করুন; গাছ নাড়াচাড়ার সময় ধূমপান করবেন না।"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم کے لیے وائرس سے پاک تصدیق شدہ بیج اور مزاحم اقسام خریدیں۔",
+      "سہارے، ٹرے اور اوزار صاف کر کے جراثیم سے پاک کریں؛ پودے چھوتے وقت سگریٹ نہ پئیں۔"
+    ]
+  },
+  {
+    "id": "tomato_healthy",
+    "cultural_control_en": [
+      "Scout plants weekly for early signs of disease",
+      "Ensure proper spacing for good air circulation",
+      "Apply balanced fertilizer and water at the base only",
+      "Remove any diseased-looking leaves immediately"
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে একবার গাছ পরীক্ষা করে রোগের প্রাথমিক লক্ষণ খুঁজুন",
+      "ভালো বাতাস চলাচলের জন্য সঠিক দূরত্বে চারা রোপণ করুন",
+      "সুষম সার প্রয়োগ করুন এবং গোড়ায় পানি দিন",
+      "রোগাক্রান্ত দেখায় এমন পাতা সাথে সাথেই তুলে ধ্বংস করুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے پودوں کا معائنہ کریں تاکہ بیماری کی ابتدائی علامات مل سکیں",
+      "ہوا کی اچھی گردش کے لیے پودوں میں مناسب فاصلہ رکھیں",
+      "متوازن کھاد ڈالیں اور پانی صرف جڑوں کے پاس دیں",
+      "بیمار نظر آنے والے پتے فوراً ہٹا کر تباہ کر دیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Rotate tomatoes with unrelated crops each season",
+      "Use certified disease-free seed and resistant varieties",
+      "Treat seed before sowing if disease occurred previously",
+      "Keep the field free of old crop debris"
+    ],
+    "prevention_tips_bn": [
+      "প্রতি মৌসুমে টমেটোর সাথে ভিন্ন ফসলে ফসল পরিবর্তন করুন",
+      "রোগমুক্ত প্রত্যয়িত বীজ ও রোগ প্রতিরোধী জাত ব্যবহার করুন",
+      "আগে রোগ হয়ে থাকলে বপনের আগে বীজ শোধন করুন",
+      "মাঠে পুরনো ফসলের অবশিষ্টাংশ জমতে দেবেন না"
+    ],
+    "prevention_tips_ur": [
+      "ہر موسم میں ٹماٹر کے ساتھ مختلف فصل کی روٹیشن کریں",
+      "تصدیق شدہ بیماری سے پاک بیج اور بیماری برداشت کرنے والی اقسام استعمال کریں",
+      "اگر پہلے بیماری ہو چکی ہو تو بوائی سے پہلے بیج کا علاج کریں",
+      "کھیت میں پرانی فصل کے ملبے کو جمع نہ ہونے دیں"
+    ]
+  },
+  {
+    "id": "wheat_brown_rust",
+    "cultural_control_en": [
+      "Remove and destroy infected stubble and volunteer wheat",
+      "Grow brown-rust-resistant wheat varieties",
+      "Avoid excess nitrogen; apply balanced fertilizer",
+      "Rotate crops and scout fields weekly in warm, humid spells"
+    ],
+    "cultural_control_bn": [
+      "সংক্রামিত খড়কুটো ও আগাছা-সদৃশ গম তুলে ধ্বংস করুন",
+      "বাদামি মরিচা প্রতিরোধী গমের জাত চাষ করুন",
+      "অতিরিক্ত ইউরিয়া এড়িয়ে সুষম সার প্রয়োগ করুন",
+      "ফসল পরিবর্তন করুন এবং উষ্ণ-আর্দ্র আবহাওয়ায় সপ্তাহে জমি পরীক্ষা করুন"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ پوش اور خود رو گندم ہٹا کر تباہ کریں",
+      "براؤن رسٹ برداشت کرنے والی گندم کی اقسام اگائیں",
+      "زائد نائٹروجن سے پرہیز کریں؛ متوازن کھاد استعمال کریں",
+      "فصل کی روٹیشن کریں اور گرم مرطوب موسم میں ہر ہفتے کھیت کا معائنہ کریں"
+    ],
+    "chemical_control_en": [
+      "Spray triazole fungicides such as tebuconazole or propiconazole at first rust signs",
+      "Strobilurin fungicides (e.g. azoxystrobin) provide good protectant cover",
+      "Always follow the product label and local agricultural extension advice"
+    ],
+    "chemical_control_bn": [
+      "মরিচার প্রথম লক্ষণে টেবুকোনাজল বা প্রোপিকোনাজল জাতীয় ট্রায়াজল ছত্রাকনাশক স্প্রে করুন",
+      "অ্যাজোক্সিস্ট্রোবিন জাতীয় স্ট্রোবিলুরিন ছত্রাকনাশক ভালো প্রতিরোধক সুরক্ষা দেয়",
+      "সর্বদা পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ কর্মকর্তার পরামর্শ মেনে চলুন"
+    ],
+    "chemical_control_ur": [
+      "رسٹ کی پہلی علامت پر ٹیبوکونازول یا پروپیکونازول جیسی ٹرائزول فنگی سائیڈ اسپرے کریں",
+      "اسٹروبیلورین فنگی سائیڈ (جیسے ایزوکسی سٹروبین) اچھی حفاظتی صورت فراہم کرتے ہیں",
+      "ہمیشہ مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis-based biofungicide sprays",
+      "Use Trichoderma products to improve soil health",
+      "Neem oil spray can serve as a supplementary protectant"
+    ],
+    "biological_control_bn": [
+      "ব্যাসিলাস সাবটিলিস-ভিত্তিক জৈব ছত্রাকনাশক স্প্রে করুন",
+      "মাটির স্বাস্থ্য উন্নত করতে ট্রাইকোডার্মা ব্যবহার করুন",
+      "পরিপূরক সুরক্ষা হিসেবে নিমের তেল স্প্রে করা যেতে পারে"
+    ],
+    "biological_control_ur": [
+      "بیسیل سبٹیلیس پر مبنی بائیو فنگی سائیڈ اسپرے کریں",
+      "مٹی کی صحت بہتر بنانے کے لیے ٹرائی کوڈرما مصنوعات استعمال کریں",
+      "نیم کے تیل کا اسپرے اضافی تحفظ کے طور پر کام کر سکتا ہے"
+    ],
+    "prevention_tips_en": [
+      "Treat seed with an approved fungicide before sowing",
+      "Manage stubble; plough under or remove old crop residue",
+      "Sow resistant varieties at the recommended time, not too early",
+      "Plan regular rust scouting for next season"
+    ],
+    "prevention_tips_bn": [
+      "বপনের আগে অনুমোদিত ছত্রাকনাশক দিয়ে বীজ শোধন করুন",
+      "খড়কুটো ব্যবস্থাপনা করুন; পুরনো ফসলের অবশিষ্টাংশ মাটিতে মিশিয়ে দিন বা সরিয়ে ফেলুন",
+      "প্রস্তাবিত সময়ে রোগ প্রতিরোধী জাত বপন করুন, খুব তাড়াতাড়ি নয়",
+      "পরের মৌসুমে নিয়মিত মরিচা পর্যবেক্ষণের পরিকল্পনা করুন"
+    ],
+    "prevention_tips_ur": [
+      "بوائی سے پہلے منظور شدہ فنگی سائیڈ سے بیج کا علاج کریں",
+      "پوش کا انتظام کریں؛ پرانی فصل کے ملبے کو زمین میں ملا دیں یا ہٹا دیں",
+      "تجویز کردہ وقت پر بیماری برداشت کرنے والی اقسام بوئیں، بہت جلدی نہیں",
+      "اگلے موسم کے لیے باقاعدہ رسٹ نگرانی کا منصوبہ بنائیں"
+    ]
+  },
+  {
+    "id": "wheat_healthy",
+    "cultural_control_en": [
+      "Scout the crop weekly for rust or other symptoms",
+      "Keep field borders free of volunteer wheat",
+      "Apply balanced fertilizer; avoid excess nitrogen",
+      "Ensure good drainage and timely irrigation"
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে একবার মরিচা বা অন্য রোগের লক্ষণের জন্য ফসল পরীক্ষা করুন",
+      "মাঠের কিনারায় আগাছা-সদৃশ গম জমতে দেবেন না",
+      "সুষম সার প্রয়োগ করুন; অতিরিক্ত ইউরিয়া এড়িয়ে চলুন",
+      "ভালো নিষ্কাশন ও সময়মতো সেচ নিশ্চিত করুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے رسٹ یا دیگر علامات کے لیے فصل کا معائنہ کریں",
+      "کھیت کی کناروں پر خود رو گندم جمع نہ ہونے دیں",
+      "متوازن کھاد ڈالیں؛ زائد نائٹروجن سے پرہیز کریں",
+      "اچھی نکاسی اور بروقت آبپاشی یقینی بنائیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Treat seed before sowing next season",
+      "Rotate wheat with pulses or oilseed crops",
+      "Choose rust-resistant varieties for next sowing",
+      "Clear and incorporate stubble promptly after harvest"
+    ],
+    "prevention_tips_bn": [
+      "পরের মৌসুমে বপনের আগে বীজ শোধন করুন",
+      "গমের সাথে ডাল বা তেলবীজ ফসলে ফসল পরিবর্তন করুন",
+      "পরের বপনের জন্য মরিচা প্রতিরোধী জাত বেছে নিন",
+      "ফসল তোলার পরপরই খড়কুটো পরিষ্কার করে মাটিতে মিশিয়ে দিন"
+    ],
+    "prevention_tips_ur": [
+      "اگلے موسم میں بوائی سے پہلے بیج کا علاج کریں",
+      "گندم کے بجائے دالیں یا تیل بیج والی فصلوں سے روٹیشن کریں",
+      "اگلی بوائی کے لیے رسٹ برداشت کرنے والی اقسام منتخب کریں",
+      "کٹائی کے فوراً بعد پوش صاف کر کے زمین میں شامل کر دیں"
+    ]
+  },
+  {
+    "id": "wheat_yellow_rust",
+    "cultural_control_en": [
+      "Remove infected leaves and destroy diseased stubble after harvest",
+      "Plant yellow-rust-resistant varieties",
+      "Avoid very early sowing and excess nitrogen",
+      "Scout weekly in cool, damp weather for yellow stripes on leaves"
+    ],
+    "cultural_control_bn": [
+      "সংক্রামিত পাতা তুলে ফেলুন এবং ফসল তোলার পর আক্রান্ত খড়কুটো ধ্বংস করুন",
+      "হলুদ মরিচা প্রতিরোধী জাত চাষ করুন",
+      "খুব তাড়াতাড়ি বপন ও অতিরিক্ত ইউরিয়া এড়িয়ে চলুন",
+      "ঠান্ডা-আর্দ্র আবহাওয়ায় পাতায় হলুদ ডোরা দেখতে সপ্তাহে জমি পরীক্ষা করুন"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ پتے ہٹا دیں اور کٹائی کے بعد بیمار پوش تباہ کر دیں",
+      "یلو رسٹ برداشت کرنے والی اقسام اگائیں",
+      "بہت جلدی بوائی اور زائد نائٹروجن سے پرہیز کریں",
+      "ٹھنڈی مرطوب موسم میں پتوں پر پیلے دھاری دار نشانات کے لیے ہر ہفتے کھیت چیک کریں"
+    ],
+    "chemical_control_en": [
+      "At the first yellow stripes, spray a triazole such as tebuconazole or propiconazole",
+      "Alternating or mixing fungicide groups improves control",
+      "Always follow the product label and local agricultural extension advice"
+    ],
+    "chemical_control_bn": [
+      "হলুদ ডোরা দেখা মাত্রই টেবুকোনাজল বা প্রোপিকোনাজল জাতীয় ট্রায়াজল স্প্রে করুন",
+      "বিভিন্ন গোষ্ঠীর ছত্রাকনাশক পালাক্রমে ব্যবহারে ভালো ফল মেলে",
+      "সর্বদা পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ কর্মকর্তার পরামর্শ মেনে চলুন"
+    ],
+    "chemical_control_ur": [
+      "پیلے دھاری دار نشانات نظر آتے ہی ٹیبوکونازول یا پروپیکونازول جیسی ٹرائزول فنگی سائیڈ اسپرے کریں",
+      "مختلف گروپوں کی فنگی سائیڈ باری باری استعمال کرنے سے بہتر نتیجہ ملتا ہے",
+      "ہمیشہ مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کے مشورے پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis biofungicide as a supplement",
+      "Use Trichoderma-enriched compost to strengthen plants",
+      "Neem oil sprays may add some protective effect"
+    ],
+    "biological_control_bn": [
+      "সম্পূরক হিসেবে ব্যাসিলাস সাবটিলিস জৈব ছত্রাকনাশক স্প্রে করুন",
+      "ট্রাইকোডার্মা-সমৃদ্ধ জৈব সার গাছের রোগ প্রতিরোধ ক্ষমতা বাড়ায়",
+      "নিমের তেল স্প্রে কিছুটা সুরক্ষা দিতে পারে"
+    ],
+    "biological_control_ur": [
+      "اضافی تحفظ کے طور پر بیسیل سبٹیلیس بائیو فنگی سائیڈ اسپرے کریں",
+      "ٹرائی کوڈرما سے تیار کمپوسٹ پودوں کی قوت مدافعت بڑھاتا ہے",
+      "نیم کے تیل کا اسپرے کچھ تحفظ فراہم کر سکتا ہے"
+    ],
+    "prevention_tips_en": [
+      "Treat seed with a systemic fungicide before sowing",
+      "Manage stubble and volunteer wheat between seasons",
+      "Sow resistant varieties; avoid overly early sowing",
+      "Schedule regular rust monitoring for next season"
+    ],
+    "prevention_tips_bn": [
+      "বপনের আগে সিস্টেমিক ছত্রাকনাশক দিয়ে বীজ শোধন করুন",
+      "মৌসুমের মাঝে খড়কুটো ও আগাছা-সদৃশ গম ব্যবস্থাপনা করুন",
+      "রোগ প্রতিরোধী জাত বপন করুন; অতিরিক্ত আগে বপন করবেন না",
+      "পরের মৌসুমের জন্য নিয়মিত মরিচা পর্যবেক্ষণের সময়সূচি রাখুন"
+    ],
+    "prevention_tips_ur": [
+      "بوائی سے پہلے سسٹیمک فنگی سائیڈ سے بیج کا علاج کریں",
+      "موسموں کے درمیان پوش اور خود رو گندم کا انتظام کریں",
+      "بیماری برداشت کرنے والی اقسام بوئیں؛ بہت پہلے بوائی نہ کریں",
+      "اگلے موسم کے لیے باقاعدہ رسٹ نگرانی کا شیڈول بنائیں"
+    ]
+  },
+  {
+    "id": "banana_cordana",
+    "cultural_control_en": [
+      "Remove and bury or compost infected and dead leaves every week",
+      "Space plants and sucker-select to keep air moving through the block",
+      "Avoid overhead irrigation late in the day and keep the mat weed-free"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে আক্রান্ত ও মৃত পাতা সরিয়ে মাটিতে পুঁতে ফেলুন বা কম্পোস্ট করুন",
+      "গাছের মধ্যে দূরত্ব রাখুন ও সঠিক সাকার বাছাই করুন যাতে বাগানে বাতাস চলাচল করে",
+      "দিনের শেষে মাথার ওপর সেচ এড়িয়ে চলুন এবং গোছা এলাকা আগাছামুক্ত রাখুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے متاثرہ اور مردہ پتے ہٹا کر دفن کریں یا کمپوسٹ بنائیں",
+      "پودوں کے درمیان فاصلہ اور مناسب سوکر منتخب کریں تاکہ کاشت میں ہوا چلتی رہے",
+      "دن کے آخر میں اوپر سے آبپاشی سے بچیں اور جھرمٹ کو جڑی بوٹیوں سے پاک رکھیں"
+    ],
+    "chemical_control_en": [
+      "Where spotting spreads, apply a registered fungicide such as mancozeb or chlorothalonil to lower leaves",
+      "Rotate fungicide groups and follow the product label and your local extension service rates"
+    ],
+    "chemical_control_bn": [
+      "দাগ ছড়ালে নিচের পাতায় ম্যানকোজেব বা ক্লোরোথালোনিল জাতীয় নিবন্ধিত ছত্রাকনাশক প্রয়োগ করুন",
+      "ছত্রাকনাশকের গ্রুপ পালাক্রমে ব্যবহার করুন এবং পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের মাত্রা অনুসরণ করুন"
+    ],
+    "chemical_control_ur": [
+      "دھبے پھیلنے پر نچلے پتوں پر مینکوزیب یا کلوروتھالونل جیسی رجسٹرڈ فنگس کش دوا لگائیں",
+      "فنگس کش ادویات کے گروپ باری باری استعمال کریں اور مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کی مقدار پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Encourage antagonistic fungi and bacteria with compost-rich soil and mulch",
+      "Apply Bacillus subtilis based biofungicides on the lower leaf surface as a preventive spray"
+    ],
+    "biological_control_bn": [
+      "কম্পোস্টসমৃদ্ধ মাটি ও মালচ দিয়ে রোগ প্রতিরোধী ছত্রাক ও ব্যাকটেরিয়ার বৃদ্ধি উৎসাহিত করুন",
+      "প্রতিরোধমূলক স্প্রে হিসেবে নিচের পাতার পৃষ্ঠে ব্যাসিলাস সাবটিলিস ভিত্তিক জৈব ছত্রাকনাশক প্রয়োগ করুন"
+    ],
+    "biological_control_ur": [
+      "کمپوسٹ سے بھرپور مٹی اور ملچ سے مخالف فنگس اور بیکٹیریا کی افزائش کی حوصلہ افزائی کریں",
+      "حفاظتی اسپرے کے طور پر نچلی پتی کی سطح پر بیکیلس سبٹیلس پر مبنی حیاتیاتی فنگس کش لگائیں"
+    ],
+    "prevention_tips_en": [
+      "Plant tissue-culture seedlings from a clean nursery and space them for airflow",
+      "Scout weekly during the rainy season and defoliate old leaves before they mat",
+      "Keep pruning tools disinfected between plants to avoid carrying spores"
+    ],
+    "prevention_tips_bn": [
+      "পরিচ্ছন্ন নার্সারি থেকে টিস্যু কালচার চারা রোপণ করুন এবং বাতাস চলাচলের জন্য দূরত্ব রাখুন",
+      "বর্ষাকালে প্রতি সপ্তাহে মাঠ পরিদর্শন করুন এবং পুরোনো পাতা জট বাঁধার আগেই কেটে দিন",
+      "স্পোর বহন এড়াতে প্রতিটি গাছের পর ছাঁটাই যন্ত্র জীবাণুমুক্ত করুন"
+    ],
+    "prevention_tips_ur": [
+      "صاف نرسری سے ٹشو کلچر پودے لگائیں اور ہوا کے گزر کے لیے فاصلہ رکھیں",
+      "بارش کے موسم میں ہر ہفتے معائنہ کریں اور پرانے پتے جڑنے سے پہلے کاٹ دیں",
+      "بیج کی منتقلی سے بچنے کے لیے ہر پودے کے بعد کٹائی کے اوزار جراثیم سے پاک کریں"
+    ]
+  },
+  {
+    "id": "banana_pestalotiopsis",
+    "cultural_control_en": [
+      "Remove infected and dried leaves and destroy them away from the block",
+      "Improve drainage and irrigation so plants are not water-stressed",
+      "Apply balanced potassium-rich fertilizer and avoid wounding stems"
+    ],
+    "cultural_control_bn": [
+      "আক্রান্ত ও শুকনো পাতা সরিয়ে বাগান থেকে দূরে ধ্বংস করুন",
+      "পানি নিষ্কাশন ও সেচ উন্নত করুন যাতে গাছ জলের অভাবে না থাকে",
+      "পটাশসমৃদ্ধ সুষম সার প্রয়োগ করুন এবং কাণ্ডে ক্ষত এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "متاثرہ اور خشک پتے ہٹا کر کاشت سے دور تباہ کریں",
+      "نکاسی اور آبپاشی بہتر بنائیں تاکہ پودے پانی کی کمی کا شکار نہ ہوں",
+      "پوٹاش سے بھرپور متوازن کھاد دیں اور تنوں کو زخمی ہونے سے بچائیں"
+    ],
+    "chemical_control_en": [
+      "Spray a registered protectant fungicide such as mancozeb when spots appear on young leaves",
+      "Do not exceed the label dose, respect the pre-harvest interval, and confirm timings with your extension officer"
+    ],
+    "chemical_control_bn": [
+      "কচি পাতায় দাগ দেখা দিলে ম্যানকোজেব জাতীয় নিবন্ধিত প্রতিরক্ষামূলক ছত্রাকনাশক স্প্রে করুন",
+      "লেবেলের মাত্রা অতিক্রম করবেন না, ফসল কাটার পূর্ববর্তী বিরতি মানুন এবং সময়সূচি সম্প্রসারণ কর্মকর্তার সঙ্গে নিশ্চিত করুন"
+    ],
+    "chemical_control_ur": [
+      "نوجوان پتوں پر دھبے ظاہر ہوں تو مینکوزیب جیسی رجسٹرڈ حفاظتی فنگس کش چھڑکیں",
+      "لیبل کی مقدار سے تجاوز نہ کریں، کٹائی سے پہلے کا وقفہ برقرار رکھیں اور اوقات ایکسٹینشن افسر سے تصدیق کریں"
+    ],
+    "biological_control_en": [
+      "Spray Trichoderma or Bacillus based biocontrol agents on leaf litter and soil",
+      "Keep compost and mulch active to support microbes that compete with the fungus"
+    ],
+    "biological_control_bn": [
+      "পাতার আবর্জনা ও মাটিতে ট্রাইকোডার্মা বা ব্যাসিলাস ভিত্তিক জৈব নিয়ন্ত্রণ উপাদান স্প্রে করুন",
+      "কম্পোস্ট ও মালচ সক্রিয় রাখুন যাতে ছত্রাকের সঙ্গে প্রতিযোগিতা করা অণুজীব বাড়ে"
+    ],
+    "biological_control_ur": [
+      "پتوں کے کوڑے اور مٹی پر ٹرائیکوڈرما یا بیکیلس پر مبنی حیاتیاتی کنٹرول چھڑکیں",
+      "کمپوسٹ اور ملچ فعال رکھیں تاکہ فنگس سے مقابلہ کرنے والے جراثیم بڑھیں"
+    ],
+    "prevention_tips_en": [
+      "Use clean suckers and disinfect knives between plants",
+      "Maintain mulch, organic matter, and potassium to keep plants vigorous",
+      "Remove old leaves on schedule so the canopy dries quickly after rain"
+    ],
+    "prevention_tips_bn": [
+      "পরিচ্ছন্ন সাকার ব্যবহার করুন এবং প্রতিটি গাছের পর ছুরি জীবাণুমুক্ত করুন",
+      "গাছ সবল রাখতে মালচ, জৈব পদার্থ ও পটাশ বজায় রাখুন",
+      "নির্ধারিত সময়ে পুরোনো পাতা সরান যাতে বৃষ্টির পর ছায়া দ্রুত শুকায়"
+    ],
+    "prevention_tips_ur": [
+      "صاف سوکر استعمال کریں اور ہر پودے کے بعد چھری جراثیم سے پاک کریں",
+      "پودوں کو مضبوط رکھنے کے لیے ملچ، نامیاتی مادہ اور پوٹاش برقرار رکھیں",
+      "مقررہ وقت پر پرانے پتے ہٹائیں تاکہ بارش کے بعد سایہ جلد خشک ہو"
+    ]
+  },
+  {
+    "id": "banana_sigatoka",
+    "cultural_control_en": [
+      "Deleaf infected leaves every week and bury or compost them away from the block",
+      "Remove suckers and keep spacing wide so leaves dry quickly",
+      "Bag bunches early and keep the block free of weeds and standing water"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে আক্রান্ত পাতা কেটে ফেলুন এবং বাগান থেকে দূরে পুঁতে বা কম্পোস্ট করে ধ্বংস করুন",
+      "সাকার সরিয়ে ফেলুন এবং পর্যাপ্ত দূরত্ব রাখুন যাতে পাতা দ্রুত শুকায়",
+      "কাঁদি আগেভাগে ব্যাগ করুন এবং বাগান আগাছা ও জমা পানি মুক্ত রাখুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے متاثرہ پتے کاٹیں اور کاشت سے دور دفن یا کمپوسٹ کریں",
+      "سوکر ہٹائیں اور کافی فاصلہ رکھیں تاکہ پتے جلد خشک ہوں",
+      "گچھوں کو جلدی تھیلی میں ڈالیں اور کاشت کو جڑی بوٹیوں اور کھڑے پانی سے پاک رکھیں"
+    ],
+    "chemical_control_en": [
+      "In high-risk blocks apply a systemic fungicide such as propiconazole or difenoconazole in rotation",
+      "Alternate chemical groups, follow the product label strictly, and get a spray calendar from your local extension service"
+    ],
+    "chemical_control_bn": [
+      "উচ্চ ঝুঁকির বাগানে প্রোপিকোনাজল বা ডাইফেনোকোনাজল জাতীয় অন্তঃশোষক ছত্রাকনাশক পালাক্রমে প্রয়োগ করুন",
+      "রাসায়নিক গ্রুপ বদলান, পণ্যের লেবেল কঠোরভাবে মানুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তর থেকে স্প্রে সময়সূচি নিন"
+    ],
+    "chemical_control_ur": [
+      "زیادہ خطرے والی کاشت میں پروپیکونازول یا ڈائفینوکونازول جیسی اندر سے اثر کرنے والی فنگس کش باری باری لگائیں",
+      "کیمیائی گروپ بدلیں، مصنوعات کے لیبل کی سختی سے پابندی کریں اور مقامی زرعی ایکسٹینشن سے اسپرے کیلنڈر لیں"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis or Trichoderma products on new leaves to slow early infection",
+      "Support beneficial leaf microbes with compost tea and avoid broad-spectrum sprays"
+    ],
+    "biological_control_bn": [
+      "প্রাথমিক সংক্রমণ ধীর করতে নতুন পাতায় ব্যাসিলাস সাবটিলিস বা ট্রাইকোডার্মা জাতীয় পণ্য প্রয়োগ করুন",
+      "কম্পোস্ট চা দিয়ে উপকারী পাতার অণুজীব সহায়তা করুন এবং বিস্তৃত পরিসরের স্প্রে এড়িয়ে চলুন"
+    ],
+    "biological_control_ur": [
+      "ابتدائی حملہ سست کرنے کے لیے نئے پتوں پر بیکیلس سبٹیلس یا ٹرائیکوڈرما مصنوعات لگائیں",
+      "کمپوسٹ چائے سے فائدہ مند پتی کے جراثیم کی مدد کریں اور وسیع اثر والے اسپرے سے بچیں"
+    ],
+    "prevention_tips_en": [
+      "Plant resistant or tolerant varieties and use clean tissue-culture seedlings",
+      "Keep a wide between-row spacing and prune leaves before they overlap",
+      "Plan a break crop or fallow and consult your extension service before the next cycle"
+    ],
+    "prevention_tips_bn": [
+      "রোগ প্রতিরোধী বা সহনশীল জাত রোপণ করুন এবং পরিচ্ছন্ন টিস্যু কালচার চারা ব্যবহার করুন",
+      "সারির মাঝে পর্যাপ্ত দূরত্ব রাখুন এবং পাতা একটির ওপর আরেকটি পড়ার আগেই ছেঁটে দিন",
+      "পরবর্তী চক্রের আগে বিরতি ফসল বা পতিত জমির পরিকল্পনা করুন এবং সম্প্রসারণ অধিদপ্তরের পরামর্শ নিন"
+    ],
+    "prevention_tips_ur": [
+      "بیماری کے خلاف مزاحم یا برداشت کرنے والی اقسام لگائیں اور صاف ٹشو کلچر پودے استعمال کریں",
+      "قطاروں کے درمیان کافی فاصلہ رکھیں اور پتے اوپر چڑھنے سے پہلے کاٹیں",
+      "اگلے چکر سے پہلے وقفہ فصل یا پڑتی زمین کی منصوبہ بندی کریں اور ایکسٹینشن سے مشورہ لیں"
+    ]
+  },
+  {
+    "id": "banana_healthy",
+    "cultural_control_en": [
+      "Scout the block weekly for leaf spots, streaks, and suckers that look off-colour",
+      "Keep the mat weeded and deleaf old leaves on a regular schedule",
+      "Maintain steady irrigation and balanced fertilizer through bunch filling"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে বাগানে পাতার দাগ, রেখা এবং অস্বাভাবিক রঙের সাকারের জন্য নজর রাখুন",
+      "গোছা এলাকা আগাছামুক্ত রাখুন এবং নিয়মিত সময়সূচিতে পুরোনো পাতা ছেঁটে দিন",
+      "কাঁদি পুষ্ট হওয়ার সময় পর্যন্ত নিয়মিত সেচ ও সুষম সার বজায় রাখুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے کاشت میں پتوں کے دھبے، لکیریں اور بے رنگ سوکر تلاش کریں",
+      "جھرمٹ کو جڑی بوٹیوں سے پاک رکھیں اور مقررہ شیڈول پر پرانے پتے کاٹیں",
+      "گچھے کی بھرائی تک مسلسل آبپاشی اور متوازن کھاد برقرار رکھیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Plant certified, disease-free tissue-culture seedlings from a trusted nursery",
+      "Disinfect pruning tools between plants and keep visitors out of the block",
+      "Record weekly scouting notes and share them with your local extension service so any new spot is caught in its first days"
+    ],
+    "prevention_tips_bn": [
+      "বিশ্বস্ত নার্সারি থেকে প্রত্যয়িত, রোগমুক্ত টিস্যু কালচার চারা রোপণ করুন",
+      "প্রতিটি গাছের পর ছাঁটাই যন্ত্র জীবাণুমুক্ত করুন এবং বাইরের লোকের প্রবেশ নিয়ন্ত্রণ করুন",
+      "সাপ্তাহিক পর্যবেক্ষণের নোট রাখুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরকে জানান যাতে নতুন দাগ প্রথম দিনেই ধরা পড়ে"
+    ],
+    "prevention_tips_ur": [
+      "قابل اعتماد نرسری سے تصدیق شدہ، بیماری سے پاک ٹشو کلچر پودے لگائیں",
+      "ہر پودے کے بعد کٹائی کے اوزار جراثیم سے پاک کریں اور باہر کے لوگوں کا داخلہ روکیں",
+      "ہفتہ وار معائنے کے نوٹس رکھیں اور مقامی زرعی ایکسٹینشن کو بتائیں تاکہ کوئی نیا دھبہ پہلے دنوں میں پکڑا جائے"
+    ]
+  },
+  {
+    "id": "jackfruit_algal_leaf_spot",
+    "cultural_control_en": [
+      "Prune crowded lower branches to open the canopy and speed leaf drying",
+      "Space new jackfruit seedlings widely so air moves freely between trees",
+      "Remove badly affected leaves and fallen litter from around the tree"
+    ],
+    "cultural_control_bn": [
+      "নিচের ঘন ডাল ছেঁটে আচ্ছাদন খুলে দিন যাতে পাতা দ্রুত শুকায়",
+      "নতুন কাঁঠালের চারা যথেষ্ট ফাঁকা দূরত্বে লাগান যাতে গাছের মাঝে বাতাস চলাচল করে",
+      "খুব আক্রান্ত পাতা ও ঝরে পড়া আবর্জনা গাছের চারপাশ থেকে সরিয়ে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "نیچے کی گھنی شاخیں تراش کر شاخیں کھلیں تاکہ پتے جلدی سوکھیں",
+      "نئے کٹہل کے پودے مناسب فاصلے پر لگائیں تاکہ درختوں کے درمیان ہوا چلے",
+      "شدید متاثرہ پتے اور گرے ہوئے کوڑے کرکٹ درخت کے ارد گرد سے ہٹا دیں"
+    ],
+    "chemical_control_en": [
+      "For severe cases, spray a copper-based fungicide on both leaf surfaces",
+      "Follow the product label for dose and waiting period, and consult your local extension service"
+    ],
+    "chemical_control_bn": [
+      "তীব্র আক্রমণে কপারভিত্তিক ছত্রাকনাশক পাতার দুই পিঠে স্প্রে করুন",
+      "মাত্রা ও অপেক্ষাকালের জন্য পণ্যের লেবেল মানুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ নিন"
+    ],
+    "chemical_control_ur": [
+      "شدید حملے میں تانبے پر مبنی پھپھوندی کش پتے کی دونوں سطحوں پر چھڑکیں",
+      "مقدار اور انتظار کی مدت کے لیے مصنوعات کا لیبل مانیں اور مقامی زرعی ایکسٹینشن سے مشورہ کریں"
+    ],
+    "biological_control_en": [
+      "Encourage the blue-green algae-eating microfauna and generalist predators by avoiding broad-spectrum sprays",
+      "Keep organic mulch and a living ground cover to support beneficial soil and canopy organisms"
+    ],
+    "biological_control_bn": [
+      "বিস্তৃত পরিসরের ঔষধি স্প্রে এড়িয়ে শৈবাল খাওয়া প্রাণীকুল ও সাধারণ শিকারি পোকার বিস্তার বাড়ান",
+      "জৈব মালচ ও জীবন্ত মাটির আচ্ছাদন রাখুন যাতে উপকারী মাটির ও পাতার প্রাণী টিকে থাকে"
+    ],
+    "biological_control_ur": [
+      "وسیع اثر والے سپرے سے بچ کر الجی کھانے والے خرد جانداروں اور عام شکار کیڑوں کی افزائش کریں",
+      "نامیاتی ملچ اور زمین کی زندہ تہہ رکھیں تاکہ فائدہ مند مٹی و شاخوں کے جاندار زندہ رہیں"
+    ],
+    "prevention_tips_en": [
+      "Prune and thin trees every dry season to keep the canopy open",
+      "Irrigate at ground level in the morning instead of wetting the leaves late",
+      "Inspect older leaves on shaded branches every week during the rainy season"
+    ],
+    "prevention_tips_bn": [
+      "প্রতি শুষ্ক মৌসুমে গাছ ছেঁটে পাতলা করুন যাতে আচ্ছাদন খোলা থাকে",
+      "সন্ধ্যায় পাতা ভেজানোর বদলে সকালে মাটির উপরিভাগে সেচ দিন",
+      "বর্ষাকালে সপ্তাহে একবার ছায়াযুক্ত ডালের পুরোনো পাতা পরীক্ষা করুন"
+    ],
+    "prevention_tips_ur": [
+      "ہر خشک موسم میں درخت تراش کر شاخیں کھلی رکھیں",
+      "شام کو پتے گیلا کرنے کے بجائے صبح زمین کی سطح پر پانی دیں",
+      "بارش کے موسم میں ہر ہفتے سایہ دار شاخوں کے پرانے پتے معائنہ کریں"
+    ]
+  },
+  {
+    "id": "jackfruit_black_spot",
+    "cultural_control_en": [
+      "Collect and destroy fallen diseased leaves under the tree",
+      "Prune dense inner branches so the canopy dries quickly after rain",
+      "Avoid overhead irrigation in the evening during wet spells"
+    ],
+    "cultural_control_bn": [
+      "গাছের নিচে ঝরা আক্রান্ত পাতা কুড়িয়ে ধ্বংস করুন",
+      "ভেতরের ঘন ডাল ছেঁটে দিন যাতে বৃষ্টির পর আচ্ছাদন দ্রুত শুকায়",
+      "ভেজা আবহাওয়ায় সন্ধ্যায় ওপরে সেচ দেওয়া এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "درخت کے نیچے گرے متاثرہ پتے جمع کر کے تباہ کریں",
+      "اندر کی گھنی شاخیں تراشیں تاکہ بارش کے بعد شاخیں جلدی سوکھیں",
+      "گیلے موسم میں شام کو اوپر سے پانی دینے سے بچیں"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled protectant fungicide such as mancozeb at first sign of spotting",
+      "Repeat at the interval on the product label, and get dose advice from your local extension service"
+    ],
+    "chemical_control_bn": [
+      "দাগ দেখা দেওয়ার শুরুতে ম্যানকোজেব জাতীয় নির্ধারিত প্রতিরোধক ছত্রাকনাশক স্প্রে করুন",
+      "পণ্যের লেবেলে লেখা বিরতিতে পুনরায় স্প্রে করুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তর থেকে মাত্রার পরামর্শ নিন"
+    ],
+    "chemical_control_ur": [
+      "دھبے نظر آنے پر مینکوزیب جیسی منظور شدہ حفاظتی پھپھوندی کش چھڑکیں",
+      "مصوعات کے لیبل پر دیے وقفے پر دوبارہ چھڑکیں اور مقدار کا مشورہ مقامی زرعی ایکسٹینشن سے لیں"
+    ],
+    "biological_control_en": [
+      "Spray neem oil or a biofungicide such as Bacillus subtilis on nursery seedlings",
+      "Preserve leaf-litter predators and avoid broad-spectrum fungicide overuse that disrupts them"
+    ],
+    "biological_control_bn": [
+      "নার্সারির চারায় নিম তেল বা ব্যাসিলাস সাবটিলিস জাতীয় জৈব ছত্রাকনাশক স্প্রে করুন",
+      "পাতার আবর্জনায় থাকা শিকারি প্রাণী রক্ষা করুন এবং তাদের ক্ষতি করে এমন বিস্তৃত ছত্রাকনাশক বেশি ব্যবহার করবেন না"
+    ],
+    "biological_control_ur": [
+      "نرسری کے پودوں پر نیم کا تیل یا بیکیلس سبٹیلس جیسی حیاتیاتی پھپھوندی کش چھڑکیں",
+      "پتوں کے کوڑے میں رہنے والے شکار جانداروں کی حفاظت کریں اور وسیع اثر والی پھپھوندی کش زیادہ استعمال نہ کریں"
+    ],
+    "prevention_tips_en": [
+      "Use certified, disease-free seedlings from a trusted nursery",
+      "Plant jackfruit with enough spacing for the canopy to dry in the sun",
+      "Remove old infected leaves before the monsoon each year"
+    ],
+    "prevention_tips_bn": [
+      "বিশ্বস্ত নার্সারি থেকে প্রত্যয়িত, রোগমুক্ত চারা ব্যবহার করুন",
+      "কাঁঠাল যথেষ্ট দূরত্বে লাগান যাতে রোদে আচ্ছাদন শুকাতে পারে",
+      "প্রতি বছর বর্ষার আগে পুরোনো আক্রান্ত পাতা সরিয়ে ফেলুন"
+    ],
+    "prevention_tips_ur": [
+      "قابل اعتماد نرسری سے تصدیق شدہ، بیماری سے پاک پودے لیں",
+      "کٹہل مناسب فاصلے پر لگائیں تاکہ دھوپ میں شاخیں سوکھ سکیں",
+      "ہر سال مون سون سے پہلے پرانے متاثرہ پتے ہٹا دیں"
+    ]
+  },
+  {
+    "id": "jackfruit_healthy",
+    "cultural_control_en": [
+      "Scout the tree every week for leaf spots, wilting or pest damage",
+      "Keep the base clear of weeds and fallen fruit",
+      "Water and fertilize in a steady, balanced schedule"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে গাছে পাতার দাগ, শুকিয়ে যাওয়া বা পোকার ক্ষতি খুঁজুন",
+      "গাছের গোড়া আগাছা ও ঝরা ফল থেকে পরিষ্কার রাখুন",
+      "নিয়মিত ও সুষমভাবে সেচ ও সার দিন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے درخت پر پتوں کے دھبے، مرجھاؤ یا کیڑوں کا نقصان دیکھیں",
+      "درخت کی جڑ کے قریب جڑی بوٹیاں اور گرے پھل صاف رکھیں",
+      "پانی اور کھاد کا باقاعدہ اور متوازن شیڈول رکھیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Keep good orchard sanitation and prune only in dry weather",
+      "Support natural enemies by avoiding unnecessary pesticide sprays",
+      "Ask your local extension service about suitable jackfruit varieties for your area"
+    ],
+    "prevention_tips_bn": [
+      "বাগানের পরিচ্ছন্নতা বজায় রাখুন এবং শুধু শুকনো আবহাওয়ায় ছাঁটাই করুন",
+      "অপ্রয়োজনীয় কীটনাশক স্প্রে এড়িয়ে প্রাকৃতিক শত্রুদের সহায়তা করুন",
+      "আপনার এলাকার উপযোগী কাঁঠালের জাত সম্পর্কে স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ নিন"
+    ],
+    "prevention_tips_ur": [
+      "باغ کی صفائی برقرار رکھیں اور تراشائی صرف خشک موسم میں کریں",
+      "غیر ضروری کیڑے مار سپرے سے بچ کر قدرتی دشمنوں کی مدد کریں",
+      "اپنے علاقے کے لیے موزوں کٹہل کی اقسام کے بارے میں مقامی زرعی ایکسٹینشن سے مشورہ کریں"
+    ]
+  },
+  {
+    "id": "mango_anthracnose",
+    "cultural_control_en": [
+      "Prune dead twigs and mummified fruit during the dry season and burn them",
+      "Open the canopy so flowers and leaves dry quickly after rain",
+      "Collect and bury fallen infected fruit instead of leaving it under the tree"
+    ],
+    "cultural_control_bn": [
+      "শুষ্ক মৌসুমে মরা ডাল ও শুকিয়ে যাওয়া ফল ছেঁটে পুড়িয়ে ফেলুন",
+      "আচ্ছাদন খুলে দিন যাতে বৃষ্টির পর ফুল ও পাতা দ্রুত শুকায়",
+      "ঝরা আক্রান্ত ফল গাছের নিচে ফেলে না রেখে কুড়িয়ে মাটিতে পুঁতে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "خشک موسم میں مردہ شاخیں اور سوکھے پھل تراش کر جلا دیں",
+      "شاخیں کھلی رکھیں تاکہ بارش کے بعد پھول اور پتے جلدی سوکھیں",
+      "گرے متاثرہ پھل درخت کے نیچے چھوڑنے کے بجائے جمع کر کے دفن کریں"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled fungicide such as carbendazim or copper oxychloride at panicle emergence and again at pea-size fruit",
+      "Follow the product label for dose, interval and pre-harvest waiting period, and confirm with your local extension service"
+    ],
+    "chemical_control_bn": [
+      "মঞ্জরি বেরোনোর সময় এবং মটর দানার মতো ফল হওয়ার সময় কার্বেন্ডাজিম বা কপার অক্সিক্লোরাইড জাতীয় নির্ধারিত ছত্রাকনাশক স্প্রে করুন",
+      "মাত্রা, বিরতি ও ফসল তোলার আগের অপেক্ষাকালের জন্য পণ্যের লেবেল মানুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের সঙ্গে নিশ্চিত করুন"
+    ],
+    "chemical_control_ur": [
+      "پھولوں کے نکلنے اور مٹر کے دانے جیسے پھل کے وقت کاربینڈازم یا کاپر آکسی کلورائیڈ جیسی منظور شدہ پھپھوندی کش چھڑکیں",
+      "مقدار، وقفے اور کٹائی سے پہلے انتظار کی مدت کے لیے مصنوعات کا لیبل مانیں اور مقامی زرعی ایکسٹینشن سے تصدیق کریں"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis-based biofungicide during flowering as a softer option",
+      "Keep orchard floor vegetation to harbor predators and avoid needless broad-spectrum sprays"
+    ],
+    "biological_control_bn": [
+      "ফুলের সময় ব্যাসিলাস সাবটিলিস ভিত্তিক জৈব ছত্রাকনাশক একটি নরম বিকল্প হিসেবে প্রয়োগ করুন",
+      "বাগানের মাটিতে উদ্ভিদের আচ্ছাদন রাখুন যাতে শিকারি প্রাণী থাকে এবং অপ্রয়োজনীয় বিস্তৃত স্প্রে এড়ান"
+    ],
+    "biological_control_ur": [
+      "پھولوں کے وقت بیکیلس سبٹیلس پر مبنی حیاتیاتی پھپھوندی کش ہلکے متبادل کے طور پر لگائیں",
+      "باغ کی زمین پر پودوں کی تہہ رکھیں تاکہ شکار جاندار رہیں اور غیر ضروری وسیع سپرے سے بچیں"
+    ],
+    "prevention_tips_en": [
+      "Choose anthracnose-tolerant varieties for humid areas",
+      "Harvest fruit in dry weather and cool it quickly after picking",
+      "Hot-water treat fruit for storage as advised by your extension service"
+    ],
+    "prevention_tips_bn": [
+      "আর্দ্র এলাকার জন্য অ্যানথ্রাকনোজ সহনশীল জাত বেছে নিন",
+      "শুকনো আবহাওয়ায় ফল সংগ্রহ করুন এবং তোলার পর দ্রুত ঠান্ডা করুন",
+      "সংরক্ষণের জন্য কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ অনুযায়ী গরম পানিতে ফল শোধন করুন"
+    ],
+    "prevention_tips_ur": [
+      "مرطوب علاقوں کے لیے اینتھراکنوز برداشت کرنے والی اقسام منتخب کریں",
+      "خشک موسم میں پھل توڑیں اور توڑنے کے بعد جلدی ٹھنڈا کریں",
+      "ذخیرے کے لیے زرعی ایکسٹینشن کے مشورے کے مطابق گرم پانی سے پھل کا علاج کریں"
+    ]
+  },
+  {
+    "id": "mango_bacterial_canker",
+    "cultural_control_en": [
+      "Prune and burn cankered twigs in dry weather, cutting well below the lesion",
+      "Disinfect pruning blades between trees with alcohol or bleach solution",
+      "Avoid working in the orchard when foliage is wet from rain or dew"
+    ],
+    "cultural_control_bn": [
+      "শুকনো আবহাওয়ায় ক্যানকারযুক্ত ডাল ক্ষতের অনেক নিচ থেকে কেটে পুড়িয়ে ফেলুন",
+      "প্রতিটি গাছের পর ছাঁটাইয়ের ব্লেড অ্যালকোহল বা ব্লিচ দ্রবণে জীবাণুমুক্ত করুন",
+      "বৃষ্টি বা শিশিরে পাতা ভেজা থাকলে বাগানে কাজ করা এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "خشک موسم میں کینکر والی شاخیں زخم سے کافی نیچے کاٹ کر جلا دیں",
+      "ہر درخت کے بعد تراشنے کے بلیڈ کو الکحل یا بلیچ محلول سے جراثیم سے پاک کریں",
+      "بارش یا شبنم سے پتے گیلے ہوں تو باغ میں کام کرنے سے بچیں"
+    ],
+    "chemical_control_en": [
+      "Spray copper hydroxide or copper oxychloride as labeled before and after the rainy season",
+      "Use only doses and intervals stated on the product label, and check with your local extension service"
+    ],
+    "chemical_control_bn": [
+      "বর্ষার আগে ও পরে লেবেল অনুযায়ী কপার হাইড্রোক্সাইড বা কপার অক্সিক্লোরাইড স্প্রে করুন",
+      "শুধু পণ্যের লেবেলে লেখা মাত্রা ও বিরতি ব্যবহার করুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের সঙ্গে যাচাই করুন"
+    ],
+    "chemical_control_ur": [
+      "بارش کے موسم سے پہلے اور بعد لیبل کے مطابق کاپر ہائیڈروکسائیڈ یا کاپر آکسی کلورائیڈ چھڑکیں",
+      "صرف مصنوعات کے لیبل پر لکھی مقدار اور وقفہ استعمال کریں اور مقامی زرعی ایکسٹینشن سے تصدیق کریں"
+    ],
+    "biological_control_en": [
+      "Spray a copper-tolerant Bacillus subtilis product to reduce bacterial load on leaves",
+      "Encourage generalist predators and avoid sprays that disrupt beneficial insects"
+    ],
+    "biological_control_bn": [
+      "পাতায় ব্যাকটেরিয়ার পরিমাণ কমাতে কপার সহনশীল ব্যাসিলাস সাবটিলিস পণ্য স্প্রে করুন",
+      "সাধারণ শিকারি পোকার বিস্তার বাড়ান এবং উপকারী পোকা ক্ষতিগ্রস্ত করে এমন স্প্রে এড়ান"
+    ],
+    "biological_control_ur": [
+      "پتوں پر بیکٹیریا کی مقدار کم کرنے کے لیے تانبے کو برداشت کرنے والی بیکیلس سبٹیلس مصنوعات چھڑکیں",
+      "عام شکار کیڑوں کی افزائش کریں اور فائدہ مند کیڑوں کو متاثر کرنے والے سپرے سے بچیں"
+    ],
+    "prevention_tips_en": [
+      "Plant windbreaks to cut storm-driven rain injury",
+      "Use healthy, certified planting material from a reliable nursery",
+      "Skip high-nitrogen fertilizer during wet spells and follow your extension service guidance"
+    ],
+    "prevention_tips_bn": [
+      "ঝড়ের সঙ্গে আসা বৃষ্টির আঘাত কমাতে বায়ুপ্রতিরোধক গাছের সারি লাগান",
+      "বিশ্বস্ত নার্সারির সুস্থ, প্রত্যয়িত রোপণ উপকরণ ব্যবহার করুন",
+      "ভেজা আবহাওয়ায় অতিরিক্ত নাইট্রোজেন সার বাদ দিন এবং কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ মানুন"
+    ],
+    "prevention_tips_ur": [
+      "طوفانی بارش کے نقصان کو کم کرنے کے لیے ہوا روکنے والی قطاریں لگائیں",
+      "قابل اعتماد نرسری سے صحت مند، تصدیق شدہ کاشت کا مواد استعمال کریں",
+      "گیلے موسم میں زیادہ نائٹروجن کھاد نہ دیں اور زرعی ایکسٹینشن کی ہدایت مانیں"
+    ]
+  },
+  {
+    "id": "mango_cutting_weevil",
+    "cultural_control_en": [
+      "Collect and destroy cut leaf pieces and fallen larvae under young trees",
+      "Shake nursery seedlings gently and catch the adult weevils on a sheet",
+      "Remove volunteer mango seedlings that carry weevils into the orchard"
+    ],
+    "cultural_control_bn": [
+      "কচি গাছের নিচে কাটা পাতার টুকরো ও ঝরা লার্ভা কুড়িয়ে ধ্বংস করুন",
+      "নার্সারির চারা আলতো করে নাড়িয়ে চাদরের ওপর পূর্ণাঙ্গ পোকা ধরে ফেলুন",
+      "বাগানে পোকা বহন করে আনে এমন স্বেচ্ছাবীজী আমের চারা সরিয়ে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "نوجوان درختوں کے نیچے کٹے پتوں کے ٹکڑے اور گرے لاروے جمع کر کے تباہ کریں",
+      "نرسری کے پودوں کو آہستہ ہلا کر چادر پر بالغ ویول پکڑیں",
+      "باغ میں ویول لانے والے خود رو آم کے پودے ہٹا دیں"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled contact insecticide such as carbaryl only when new flush is heavily cut",
+      "Respect the product label rate, interval and pre-harvest period, and ask your extension service first"
+    ],
+    "chemical_control_bn": [
+      "শুধু নতুন কুশি বেশি কাটা পড়লে কার্বারিল জাতীয় নির্ধারিত সংস্পর্শ কীটনাশক স্প্রে করুন",
+      "পণ্যের লেবেলের মাত্রা, বিরতি ও ফসল তোলার আগের সময় মানুন এবং আগে কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ নিন"
+    ],
+    "chemical_control_ur": [
+      "صرف نئی ٹہنی زیادہ کٹنے پر کاربیرل جیسی منظور شدہ رابطہ کیڑے مار دوا چھڑکیں",
+      "مصنوعات کے لیبل کی مقدار، وقفہ اور کٹائی سے پہلے کی مدت کا خیال رکھیں اور پہلے زرعی ایکسٹینشن سے پوچھیں"
+    ],
+    "biological_control_en": [
+      "Conserve predatory ants, spiders and birds that feed on weevil adults",
+      "Apply neem kernel extract on nursery flush as a feeding deterrent"
+    ],
+    "biological_control_bn": [
+      "পূর্ণাঙ্গ পোকার খাদক শিকারি পিঁপড়া, মাকড়সা ও পাখি সংরক্ষণ করুন",
+      "নার্সারির নতুন কুশিতে খাওয়া কমাতে নিম বীজের নির্যাস প্রয়োগ করুন"
+    ],
+    "biological_control_ur": [
+      "بالغ ویول کھانے والی شکاری چیونٹیوں، مکڑیوں اور پرندوں کی حفاظت کریں",
+      "نرسری کی نئی ٹہنیوں پر کھانا کم کرنے کے لیے نیم کے بیج کا عرق لگائیں"
+    ],
+    "prevention_tips_en": [
+      "Inspect new nursery stock before moving it into the orchard",
+      "Prune and fertilize so flushes emerge together, limiting continuous tender food",
+      "Use light traps near nurseries during flush emergence, as advised by your extension service"
+    ],
+    "prevention_tips_bn": [
+      "বাগানে আনার আগে নতুন নার্সারির চারা পরীক্ষা করুন",
+      "ছাঁটাই ও সার এমনভাবে দিন যাতে কুশি একসঙ্গে আসে, একটানা কচি পাতার খাদ্য কমে",
+      "কুশি বেরোনোর সময় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ অনুযায়ী নার্সারির কাছে আলোক ফাঁদ ব্যবহার করুন"
+    ],
+    "prevention_tips_ur": [
+      "باغ میں لانے سے پہلے نرسری کے نئے پودوں کا معائنہ کریں",
+      "تراشائی اور کھاد سے ٹہنیاں ایک ساتھ نکلیں تاکہ مسلسل نرم خوراک کم ہو",
+      "ٹہنیوں کے نکلنے پر زرعی ایکسٹینشن کے مشورے سے نرسری کے قریب روشنی کے جال لگائیں"
+    ]
+  },
+  {
+    "id": "mango_die_back",
+    "cultural_control_en": [
+      "Prune dead branches 10-15 cm below visible damage and burn the cuttings",
+      "Seal large pruning cuts with a wound dressing or copper paste",
+      "Irrigate during dry spells to prevent drought stress that invites infection"
+    ],
+    "cultural_control_bn": [
+      "দৃশ্যমান ক্ষতির ১০-১৫ সেন্টিমিটার নিচ থেকে মরা ডাল কেটে কাটা অংশ পুড়িয়ে ফেলুন",
+      "বড় ছাঁটাইয়ের ক্ষত ক্ষত-লেপ বা কপার পেস্ট দিয়ে ঢেকে দিন",
+      "খরার সময় সেচ দিন যাতে সংক্রমণ ডেকে আনে এমন খরা-চাপ না হয়"
+    ],
+    "cultural_control_ur": [
+      "نظر آنے والے نقصان سے 10-15 سینٹی میٹر نیچے سے مردہ شاخیں کاٹ کر جلا دیں",
+      "بڑے تراشے زخموں پر زخم کی لپیٹ یا تانبے کا پیسٹ لگائیں",
+      "خشک موسم میں پانی دیں تاکہ خشکی کا دباؤ نہ ہو جو بیماری کو دعوت دیتا ہے"
+    ],
+    "chemical_control_en": [
+      "Paint pruning cuts with a labeled copper fungicide paste right after cutting",
+      "Follow the product label and local extension service advice for dose and timing"
+    ],
+    "chemical_control_bn": [
+      "কাটার সঙ্গে সঙ্গে ছাঁটাইয়ের ক্ষতে নির্ধারিত কপার ছত্রাকনাশকের পেস্ট লাগান",
+      "মাত্রা ও সময়ের জন্য পণ্যের লেবেল এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ মানুন"
+    ],
+    "chemical_control_ur": [
+      "کاٹنے کے فوراً بعد تراشے زخموں پر منظور شدہ تانبے کی پھپھوندی کش پیسٹ لگائیں",
+      "مقدار اور وقت کے لیے مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن کا مشورہ مانیں"
+    ],
+    "biological_control_en": [
+      "Apply Trichoderma-based biocontrol to soil and pruned surfaces to outcompete the fungus",
+      "Keep tree vigour high with organic matter so wounds heal quickly"
+    ],
+    "biological_control_bn": [
+      "ছত্রাককে প্রতিযোগিতায় হারাতে মাটি ও ছাঁটা অংশে ট্রাইকোডার্মা ভিত্তিক জৈব নিয়ন্ত্রণ প্রয়োগ করুন",
+      "জৈব পদার্থ দিয়ে গাছের সতেজতা বজায় রাখুন যাতে ক্ষত দ্রুত সারায়"
+    ],
+    "biological_control_ur": [
+      "قارچ کو مقابلے میں ہرانے کے لیے مٹی اور تراشیدہ سطحوں پر ٹرائیکوڈرما پر مبنی حیاتیاتی علاج لگائیں",
+      "نامیاتی مادے سے درخت کی طاقت برقرار رکھیں تاکہ زخم جلدی بھریں"
+    ],
+    "prevention_tips_en": [
+      "Prune only in dry weather and never leave jagged stubs",
+      "Keep trees well watered and fed, especially in the first dry season after planting",
+      "Remove and burn dead wood from the orchard every year"
+    ],
+    "prevention_tips_bn": [
+      "শুধু শুকনো আবহাওয়ায় ছাঁটাই করুন এবং কখনো খসখসে ডালের গোড়া রাখবেন না",
+      "বিশেষ করে লাগানোর পর প্রথম শুষ্ক মৌসুমে গাছে পর্যাপ্ত পানি ও সার দিন",
+      "প্রতি বছর বাগান থেকে মরা কাঠ সরিয়ে পুড়িয়ে ফেলুন"
+    ],
+    "prevention_tips_ur": [
+      "صرف خشک موسم میں تراشائی کریں اور کبھی کھردرے ڈنٹھل نہ چھوڑیں",
+      "خاص طور پر لگانے کے بعد پہلے خشک موسم میں درخت کو پانی اور کھاد دیں",
+      "ہر سال باغ سے مردہ لکڑی ہٹا کر جلا دیں"
+    ]
+  },
+  {
+    "id": "mango_gall_midge",
+    "cultural_control_en": [
+      "Remove and burn heavily galled leaves and shoots from nursery plants",
+      "Prune to open the canopy and reduce the damp shade midges prefer",
+      "Avoid forcing continuous new flush with heavy nitrogen"
+    ],
+    "cultural_control_bn": [
+      "নার্সারির গাছে বেশি গলযুক্ত পাতা ও কুশি সরিয়ে পুড়িয়ে ফেলুন",
+      "আচ্ছাদন খুলতে ছাঁটাই করুন এবং মাছির পছন্দের ভেজা ছায়া কমিয়ে দিন",
+      "অতিরিক্ত নাইট্রোজেন দিয়ে একটানা নতুন কুশি বের করা এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "نرسری کے پودوں سے زیادہ گال والے پتے اور ٹہنیاں ہٹا کر جلا دیں",
+      "شاخیں کھلی کرنے کے لیے تراشائی کریں اور وہ گیلا سایہ کم کریں جو مکھی کو پسند ہے",
+      "زیادہ نائٹروجن سے مسلسل نئی ٹہنیاں نکلوانے سے بچیں"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled systemic insecticide such as imidacloprid when new flush shows first galls",
+      "Use only the label dose and interval, and confirm the choice with your local extension service"
+    ],
+    "chemical_control_bn": [
+      "নতুন কুশিতে প্রথম গল দেখা গেলে ইমিডাক্লোপ্রিড জাতীয় নির্ধারিত অন্তঃশোষী কীটনাশক স্প্রে করুন",
+      "শুধু লেবেলের মাত্রা ও বিরতি ব্যবহার করুন এবং স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের সঙ্গে পছন্দ নিশ্চিত করুন"
+    ],
+    "chemical_control_ur": [
+      "نئی ٹہنی پر پہلے گال نظر آنے پر امیڈاکلوپرڈ جیسی منظور شدہ اندر جذب ہونے والی کیڑے مار دوا چھڑکیں",
+      "صرف لیبل کی مقدار اور وقفہ استعمال کریں اور انتخاب کی تصدیق مقامی زرعی ایکسٹینشن سے کریں"
+    ],
+    "biological_control_en": [
+      "Conserve parasitoid wasps and predatory mites that attack midge larvae",
+      "Spray neem oil on new flush to deter egg laying"
+    ],
+    "biological_control_bn": [
+      "মাছির লার্ভা আক্রমণ করে এমন পরজীবী ওয়েস্প ও শিকারি মাইট সংরক্ষণ করুন",
+      "ডিম পাড়া কমাতে নতুন কুশিতে নিম তেল স্প্রে করুন"
+    ],
+    "biological_control_ur": [
+      "مکھی کے لاروے پر حملہ کرنے والے پیراسائٹائیڈ تتیے اور شکاری مائٹ کی حفاظت کریں",
+      "انڈے دینے سے روکنے کے لیے نئی ٹہنیوں پر نیم کا تیل چھڑکیں"
+    ],
+    "prevention_tips_en": [
+      "Inspect nursery flush every week and destroy galled leaves early",
+      "Keep good spacing and weed control so humidity does not build up",
+      "Time pruning so new flush avoids peak midge season, on extension service advice"
+    ],
+    "prevention_tips_bn": [
+      "প্রতি সপ্তাহে নার্সারির নতুন কুশি পরীক্ষা করুন এবং গলযুক্ত পাতা আগেই ধ্বংস করুন",
+      "যথেষ্ট দূরত্ব ও আগাছা নিয়ন্ত্রণ রাখুন যাতে আর্দ্রতা জমে না থাকে",
+      "কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শে এমন সময়ে ছাঁটাই করুন যাতে নতুন কুশি মাছির মৌসুম এড়ায়"
+    ],
+    "prevention_tips_ur": [
+      "ہر ہفتے نرسری کی نئی ٹہنیوں کا معائنہ کریں اور گال والے پتے جلدی تباہ کریں",
+      "مناسب فاصلہ اور جڑی بوٹیوں کا کنٹرول رکھیں تاکہ نمی جمع نہ ہو",
+      "زرعی ایکسٹینشن کے مشورے سے تراشائی ایسے وقت کریں کہ نئی ٹہنیاں مکھی کے موسم سے بچیں"
+    ]
+  },
+  {
+    "id": "mango_powdery_mildew",
+    "cultural_control_en": [
+      "Prune the canopy before flowering so sunlight reaches flower panicles",
+      "Keep the orchard floor free of weeds that hold humidity",
+      "Avoid evening overhead irrigation while panicles are out"
+    ],
+    "cultural_control_bn": [
+      "ফুল আসার আগে আচ্ছাদন ছেঁটে দিন যাতে সূর্যের আলো মঞ্জরিতে পৌঁছায়",
+      "আর্দ্রতা ধরে রাখে এমন আগাছা থেকে বাগানের মাটি মুক্ত রাখুন",
+      "মঞ্জরি থাকা অবস্থায় সন্ধ্যায় ওপরে সেচ দেওয়া এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "پھول آنے سے پہلے شاخیں تراشیں تاکہ دھوپ پھولوں کے گچھوں تک پہنچے",
+      "جو نمی روکتی ہیں ایسی جڑی بوٹیوں سے باغ کی زمین صاف رکھیں",
+      "پھولوں کے گچھے موجود ہوں تو شام کو اوپر سے پانی دینے سے بچیں"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled sulfur or triadimefon fungicide at first sign of white powder on panicles",
+      "Respect the product label for dose, number of sprays and the pre-harvest interval, and confirm with your extension service"
+    ],
+    "chemical_control_bn": [
+      "মঞ্জরিতে সাদা গুঁড়ো দেখার শুরুতে সালফার বা ট্রায়াডিমেফন জাতীয় নির্ধারিত ছত্রাকনাশক স্প্রে করুন",
+      "মাত্রা, স্প্রের সংখ্যা ও ফসল তোলার আগের বিরতির জন্য পণ্যের লেবেল মানুন এবং কৃষি সম্প্রসারণ অধিদপ্তরের সঙ্গে নিশ্চিত করুন"
+    ],
+    "chemical_control_ur": [
+      "پھولوں کے گچھوں پر سفید پاؤڈر نظر آنے پر سلفر یا ٹرائی ڈائم فون جیسی منظور شدہ پھپھوندی کش چھڑکیں",
+      "مقدار، سپرے کی تعداد اور کٹائی سے پہلے کے وقفے کے لیے مصنوعات کا لیبل مانیں اور زرعی ایکسٹینشن سے تصدیق کریں"
+    ],
+    "biological_control_en": [
+      "Use sulfur-free neem or potassium bicarbonate sprays early in flowering",
+      "Apply Bacillus subtilis biofungicide in rotation to slow resistance"
+    ],
+    "biological_control_bn": [
+      "ফুলের শুরুতে সালফারমুক্ত নিম বা পটাশিয়াম বাইকার্বোনেট স্প্রে ব্যবহার করুন",
+      "প্রতিরোধ ক্ষমতা ধীর করতে পালাক্রমে ব্যাসিলাস সাবটিলিস জৈব ছত্রাকনাশক প্রয়োগ করুন"
+    ],
+    "biological_control_ur": [
+      "پھولوں کے شروع میں سلفر کے بغیر نیم یا پوٹاشیم بائی کاربونیٹ سپرے استعمال کریں",
+      "مزاحمت سست کرنے کے لیے باری باری بیکیلس سبٹیلس حیاتیاتی پھپھوندی کش لگائیں"
+    ],
+    "prevention_tips_en": [
+      "Plant tolerant varieties where powdery mildew is a yearly problem",
+      "Monitor panicles every 2-3 days as soon as flowering starts",
+      "Keep records of spray dates to follow a rotation advised by your extension service"
+    ],
+    "prevention_tips_bn": [
+      "যেখানে পাউডারি মিল্ডিউ প্রতি বছর সমস্যা, সেখানে সহনশীল জাত লাগান",
+      "ফুল শুরু হওয়ার সঙ্গে সঙ্গে প্রতি ২-৩ দিনে মঞ্জরি পর্যবেক্ষণ করুন",
+      "কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শে পালাক্রম মানতে স্প্রের তারিখের হিসাব রাখুন"
+    ],
+    "prevention_tips_ur": [
+      "جہاں پاؤڈری ملڈیو ہر سال مسئلہ ہو وہاں برداشت کرنے والی اقسام لگائیں",
+      "پھول شروع ہوتے ہی ہر 2-3 دن میں پھولوں کے گچھوں کا معائنہ کریں",
+      "زرعی ایکسٹینشن کے مشورے کی باری باری ترتیب ماننے کے لیے سپرے کی تاریخیں لکھیں"
+    ]
+  },
+  {
+    "id": "mango_sooty_mould",
+    "cultural_control_en": [
+      "Control the sap-sucking insects that produce honeydew, starting with leafhopper and scale management",
+      "Open the canopy by pruning and improve air movement through the orchard",
+      "Wash black coating off fruit before grading so it does not spoil the sale"
+    ],
+    "cultural_control_bn": [
+      "মিষ্টি রস তৈরি করে এমন রসচোষা পোকা নিয়ন্ত্রণ করুন, শুরু করুন হপার ও স্কেল পোকা দমন দিয়ে",
+      "ছাঁটাই করে আচ্ছাদন খুলে দিন এবং বাগানে বাতাস চলাচল বাড়ান",
+      "ফসল বাছাইয়ের আগে ফলের কালো আস্তরণ ধুয়ে ফেলুন যাতে বিক্রি নষ্ট না হয়"
+    ],
+    "cultural_control_ur": [
+      "میٹھا رس پیدا کرنے والے رس چوس کیڑوں کا کنٹرول کریں، شروع ہاپر اور اسکیل کیڑوں سے کریں",
+      "تراشائی سے شاخیں کھلیں اور باغ میں ہوا کی آمدورفت بڑھائیں",
+      "درجہ بندی سے پہلے پھل سے کالی تہہ دھو دیں تاکہ فروخت خراب نہ ہو"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled insecticide for the honeydew insects such as imidacloprid, not a fungicide, because the mould itself needs no spray",
+      "Check the product label and your local extension service before treating, especially near harvest"
+    ],
+    "chemical_control_bn": [
+      "মিষ্টি রসের পোকার জন্য ইমিডাক্লোপ্রিড জাতীয় নির্ধারিত কীটনাশক স্প্রে করুন, ছত্রাকনাশক নয়, কারণ ছাঁচে সরাসরি স্প্রের দরকার নেই",
+      "বিশেষত ফসল তোলার কাছে চিকিৎসার আগে পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণ অধিদপ্তরের পরামর্শ নিন"
+    ],
+    "chemical_control_ur": [
+      "میٹھے رس والے کیڑوں کے لیے امیڈاکلوپرڈ جیسی منظور شدہ کیڑے مار دوا چھڑکیں، پھپھوندی کش نہیں، کیونکہ مولڈ پر براہ راست سپرے ضروری نہیں",
+      "خاص طور پر کٹائی کے قریب علاج سے پہلے مصنوعات کا لیبل اور مقامی زرعی ایکسٹینشن سے مشورہ لیں"
+    ],
+    "biological_control_en": [
+      "Release or conserve ladybirds and lacewings that feed on hoppers and scales",
+      "Apply a mild soap or horticultural oil spray to dislodge the insects under the sooty layer"
+    ],
+    "biological_control_bn": [
+      "হপার ও স্কেল পোকার খাদক মুখি পোকা ও লেসউইং সংরক্ষণ বা ছেড়ে দিন",
+      "কালি আস্তরণের নিচের পোকা সরাতে হালকা সাবান বা উদ্যান তেলের স্প্রে প্রয়োগ করুন"
+    ],
+    "biological_control_ur": [
+      "ہاپر اور اسکیل کھانے والی لیڈی برڈز اور لیس ونگز کی حفاظت یا رہائی کریں",
+      "کالی تہہ کے نیچے موجود کیڑوں کو ہٹانے کے لیے ہلکے صابن یا باغی تیل کا سپرے لگائیں"
+    ],
+    "prevention_tips_en": [
+      "Monitor leaf undersides for hoppers and scales every two weeks",
+      "Avoid excess nitrogen that builds up sap-sucking insect populations",
+      "Wash and shade fruit after harvest so sooty film does not set on the skin"
+    ],
+    "prevention_tips_bn": [
+      "প্রতি দুই সপ্তাহে পাতার নিচে হপার ও স্কেল পোকার খোঁজ নিন",
+      "অতিরিক্ত নাইট্রোজেন এড়িয়ে চলুন, যা রসচোষা পোকার সংখ্যা বাড়ায়",
+      "ফসল তোলার পর ফল ধুয়ে ছায়ায় রাখুন যাতে কালো আস্তরণ খোসায় বসে না যায়"
+    ],
+    "prevention_tips_ur": [
+      "ہر دو ہفتے بعد پتوں کے نیچے ہاپر اور اسکیل کیڑے تلاش کریں",
+      "زائد نائٹروجن سے بچیں جو رس چوس کیڑوں کی تعداد بڑھاتا ہے",
+      "کٹائی کے بعد پھل دھو کر سایہ میں رکھیں تاکہ کالی تہہ چھال پر نہ جمے"
+    ]
+  },
+  {
+    "id": "mango_healthy",
+    "cultural_control_en": [
+      "Scout the orchard every week for spots, wilting or insect damage",
+      "Prune dead wood and keep the canopy open to light and air",
+      "Maintain steady irrigation and balanced fertilizer through the season"
+    ],
+    "cultural_control_bn": [
+      "প্রতি সপ্তাহে বাগানে দাগ, শুকিয়ে যাওয়া বা পোকার ক্ষতি খুঁজুন",
+      "মরা কাঠ ছেঁটে আচ্ছাদন আলো ও বাতাসের জন্য খোলা রাখুন",
+      "মৌসুমজুড়ে নিয়মিত সেচ ও সুষম সার বজায় রাখুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے باغ میں دھبے، مرجھاؤ یا کیڑوں کا نقصان دیکھیں",
+      "مردہ لکڑی تراش کر شاخیں روشنی اور ہوا کے لیے کھلی رکھیں",
+      "پورے موسم میں باقاعدہ پانی اور متوازن کھاد برقرار رکھیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Keep orchard sanitation and disinfect pruning tools between trees",
+      "Avoid unnecessary sprays so natural enemies and pollinators stay in the orchard",
+      "Follow your extension service recommendation for variety and spray schedule"
+    ],
+    "prevention_tips_bn": [
+      "বাগানের পরিচ্ছন্নতা বজায় রাখুন এবং গাছ থেকে গাছে ছাঁটাইয়ের যন্ত্র জীবাণুমুক্ত করুন",
+      "অপ্রয়োজনীয় স্প্রে এড়িয়ে চলুন যাতে প্রাকৃতিক শত্রু ও পরাগায়নকারী বাগানে থাকে",
+      "জাত ও স্প্রের সময়সূচির জন্য কৃষি সম্প্রসারণ অধিদপ্তরের সুপারিশ অনুসরণ করুন"
+    ],
+    "prevention_tips_ur": [
+      "باغ کی صفائی برقرار رکھیں اور ایک درخت سے دوسرے پر تراشنے کے اوزار جراثیم سے پاک کریں",
+      "غیر ضروری سپرے سے بچیں تاکہ قدرتی دشمن اور پھول گرانے والے کیڑے باغ میں رہیں",
+      "قسم اور سپرے کے شیڈول کے لیے زرعی ایکسٹینشن کی سفارش پر عمل کریں"
+    ]
+  },
+  {
+    "id": "pumpkin_bacterial_leaf_spot",
+    "cultural_control_en": [
+      "Plant on raised beds and space vines so foliage dries quickly",
+      "Use drip irrigation instead of overhead sprinklers",
+      "Remove and bury infected crop debris after harvest"
+    ],
+    "cultural_control_bn": [
+      "উঁচু বেডে রোপণ করুন ও লতার মাঝে ফাঁক রাখুন যাতে পাতা দ্রুত শুকায়",
+      "উপর থেকে স্প্রিংকলার সেচের বদলে ড্রিপ সেচ ব্যবহার করুন",
+      "ফসল কাটার পর আক্রান্ত অবশিষ্টাংশ সরিয়ে মাটিতে পুঁতে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "اونچی کیاریوں پر کاشت کریں اور بیلوں میں فاصلہ رکھیں تاکہ پتے جلدی خشک ہوں",
+      "اوپر سے چھڑکاؤ کی بجائے ڈرپ آبپاشی استعمال کریں",
+      "کٹائی کے بعد متاثرہ باقیات ہٹا کر مٹی میں دبا دیں"
+    ],
+    "chemical_control_en": [
+      "Apply a copper-based bactericide at the first leaf spots and follow the product label",
+      "Repeat on a 7 to 10 day interval in wet weather and check local extension advice"
+    ],
+    "chemical_control_bn": [
+      "প্রথম দাগ দেখা দেওয়াতেই তামাভিত্তিক ব্যাকটেরিয়ানাশক প্রয়োগ করুন এবং পণ্যের লেবেল মেনে চলুন",
+      "ভেজা আবহাওয়ায় ৭ থেকে ১০ দিন পর পর পুনরায় প্রয়োগ করুন এবং স্থানীয় কৃষি সম্প্রসারণের পরামর্শ নিন"
+    ],
+    "chemical_control_ur": [
+      "پہلے دھبے نظر آتے ہی تانبے والی بیکٹیریا کش دوا لگائیں اور مصنوعات کے لیبل کی پابندی کریں",
+      "تر موسم میں ۷ سے ۱۰ دن کے وقفے سے دہرائیں اور مقامی زرعی ایکسٹینشن کا مشورہ لیں"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis based biocontrol as a preventive",
+      "Build beneficial soil microbes with compost and mulch"
+    ],
+    "biological_control_bn": [
+      "প্রতিরোধ হিসেবে ব্যাসিলাস সাবটিলিস ভিত্তিক জৈব নিয়ন্ত্রণ স্প্রে করুন",
+      "কম্পোস্ট ও মালচ দিয়ে উপকারী মাটির অণুজীব বাড়ান"
+    ],
+    "biological_control_ur": [
+      "حفاظتی طور پر Bacillus subtilis پر مبنی حیاتیاتی کنٹرول چھڑکیں",
+      "کھاد اور ملچ سے مٹی کے فائدہ مند جراثیم بڑھائیں"
+    ],
+    "prevention_tips_en": [
+      "Use certified pathogen-free seed and rotate away from cucurbits for two years",
+      "Avoid working in the field while vines are wet",
+      "Clean tools and boots between blocks"
+    ],
+    "prevention_tips_bn": [
+      "প্রত্যয়িত রোগমুক্ত বীজ ব্যবহার করুন এবং দুই বছর কিউকারবিট এড়িয়ে ফসল পর্যায়াবৃত্তি করুন",
+      "লতা ভেজা থাকা অবস্থায় মাঠে কাজ এড়িয়ে চলুন",
+      "ব্লক পরিবর্তনের সময় যন্ত্রপাতি ও জুতা পরিষ্কার করুন"
+    ],
+    "prevention_tips_ur": [
+      "تصدیق شدہ بیماری سے پاک بیج استعمال کریں اور دو سال کدو خاندان سے پرہیز کرتے ہوئے فصل بدلیں",
+      "بیلیں تر ہوں تو کھیت میں کام کرنے سے بچیں",
+      "بلاک بدلتے وقت اوزار اور جوتے صاف کریں"
+    ]
+  },
+  {
+    "id": "pumpkin_downy_mildew",
+    "cultural_control_en": [
+      "Plant on raised beds with wide spacing so foliage dries quickly",
+      "Switch from overhead sprinklers to drip or furrow irrigation",
+      "Remove and bury heavily infected vines after harvest"
+    ],
+    "cultural_control_bn": [
+      "প্রশস্ত ফাঁকসহ উঁচু বেডে রোপণ করুন যাতে পাতা দ্রুত শুকায়",
+      "উপরের স্প্রিংকলারের বদলে ড্রিপ বা নালা সেচে যান",
+      "ফসল কাটার পর তীব্র আক্রান্ত লতা সরিয়ে পুঁতে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "کشادہ فاصلے کے ساتھ اونچی کیاریوں پر کاشت کریں تاکہ پتے جلدی خشک ہوں",
+      "اوپر کی چھڑکاؤ آبپاشی کی بجائے ڈرپ یا نالی آبپاشی اختیار کریں",
+      "کٹائی کے بعد شدید متاثرہ بیلیں ہٹا کر دبا دیں"
+    ],
+    "chemical_control_en": [
+      "At the first lesions apply a labeled fungicide such as chlorothalonil or metalaxyl on a 7 to 10 day schedule",
+      "Rotate active ingredients and follow the product label and local extension recommendations"
+    ],
+    "chemical_control_bn": [
+      "প্রথম ক্ষত দেখা দেওয়াতেই ক্লোরোথ্যালোনিল বা মেটালাক্সিল জাতীয় নির্ধারিত ছত্রাকনাশক ৭-১০ দিনের ব্যবধানে প্রয়োগ করুন",
+      "সক্রিয় উপাদান পাল্টান এবং পণ্যের লেবেল ও স্থানীয় কৃষি সম্প্রসারণের সুপারিশ অনুসরণ করুন"
+    ],
+    "chemical_control_ur": [
+      "پہلے زخم پر کلوروتھالونیل یا میٹالاکسیل جیسی منظور شدہ پھپھوندی کش دوا ۷ سے ۱۰ دن کے وقفے سے لگائیں",
+      "فعال اجزاء بدلیں اور مصنوعات کے لیبل اور مقامی زرعی ایکسٹینشن کی سفارشات پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Spray Bacillus subtilis or a copper biofungicide early as a preventive",
+      "Avoid broad-spectrum sprays that disrupt beneficial fungi and insects"
+    ],
+    "biological_control_bn": [
+      "প্রতিরোধ হিসেবে আগেভাগে ব্যাসিলাস সাবটিলিস বা তামাভিত্তিক জৈব ছত্রাকনাশক স্প্রে করুন",
+      "উপকারী ছত্রাক ও পোকা নষ্ট করে এমন বিস্তৃত পরিসরের স্প্রে এড়িয়ে চলুন"
+    ],
+    "biological_control_ur": [
+      "حفاظتی طور پر ابتدا ہی Bacillus subtilis یا تانبے والی حیاتیاتی دوا چھڑکیں",
+      "ایسی وسیع اثر والی ادویات سے بچیں جو فائدہ مند پھپھوندی اور کیڑے مار دیں"
+    ],
+    "prevention_tips_en": [
+      "Choose downy mildew tolerant pumpkin varieties where available",
+      "Rotate away from cucurbits for at least two years",
+      "Water early in the day so leaves dry before nightfall"
+    ],
+    "prevention_tips_bn": [
+      "যেখানে পাওয়া যায় সেখানে ডাউনি মিলডিউ সহনশীল কুমড়ার জাত বাছুন",
+      "কমপক্ষে দুই বছর কিউকারবিট এড়িয়ে ফসল পর্যায়াবৃত্তি করুন",
+      "দিনের প্রথম ভাগে সেচ দিন যাতে সন্ধ্যার আগে পাতা শুকায়"
+    ],
+    "prevention_tips_ur": [
+      "جہاں دستیاب ہوں ڈاؤنی میلڈیو برداشت کرنے والی کدو کی اقسام چنیں",
+      "کم از کم دو سال کدو خاندان سے پرہیز کرتے ہوئے فصل بدلیں",
+      "دن کے شروع میں پانی دیں تاکہ رات ہونے سے پہلے پتے خشک ہوں"
+    ]
+  },
+  {
+    "id": "pumpkin_mosaic",
+    "cultural_control_en": [
+      "Rogue out and destroy plants showing mosaic symptoms at once",
+      "Remove volunteer cucurbits and weedy hosts around the field",
+      "Use straw or plastic mulch to reduce aphid landing"
+    ],
+    "cultural_control_bn": [
+      "মোজাইক লক্ষণ দেখা গেলেই গাছ তুলে ধ্বংস করুন",
+      "মাঠের চারপাশের স্বেচ্ছাবীজী কিউকারবিট ও আগাছা পোষক সরান",
+      "জাবপোকা কম নামে সে জন্য খড় বা প্লাস্টিক মালচ ব্যবহার করুন"
+    ],
+    "cultural_control_ur": [
+      "موزیک کی علامات دکھنے والے پودے فوراً اکھاڑ کر تباہ کریں",
+      "کھیت کے ارد گرد خود رو کدو خاندان کے پودے اور جڑی بوٹیاں ہٹائیں",
+      "جوئیں کم اتریں اس لیے بھوسا یا پلاسٹک ملچ استعمال کریں"
+    ],
+    "chemical_control_en": [
+      "Mosaic virus cannot be cured by spraying; use a labeled insecticide for aphid vectors only when pressure is high",
+      "Follow the product label and extension advice so pollinators and natural enemies survive"
+    ],
+    "chemical_control_bn": [
+      "মোজাইক ভাইরাস স্প্রে করে সারানো যায় না; কেবল জাবপোকার আক্রমণ তীব্র হলে নির্ধারিত কীটনাশক ব্যবহার করুন",
+      "পণ্যের লেবেল ও সম্প্রসারণ পরামর্শ মেনে চলুন যাতে পরাগযোগকারী ও প্রাকৃতিক শত্রু টিকে থাকে"
+    ],
+    "chemical_control_ur": [
+      "موزیک وائرس چھڑکاؤ سے ختم نہیں ہوتا؛ صرف جوؤں کا دباؤ زیادہ ہونے پر منظور شدہ کیڑے مار دوا استعمال کریں",
+      "مصنوعات کے لیبل اور ایکسٹینشن کے مشورے پر عمل کریں تاکہ شہد کی مکھیاں اور قدرتی دشمن بچیں"
+    ],
+    "biological_control_en": [
+      "Conserve ladybirds, lacewings and parasitoid wasps that prey on aphids",
+      "Apply neem oil or insecticidal soap for light aphid infestations"
+    ],
+    "biological_control_bn": [
+      "জাবপোকা খায় এমন মুখি পোকা, লেসউইং ও পরজীবী ভিমরুল সংরক্ষণ করুন",
+      "হালকা জাবপোকার আক্রমণে নিম তেল বা কীটনাশক সাবান প্রয়োগ করুন"
+    ],
+    "biological_control_ur": [
+      "جوؤں کا شکار کرنے والی لیڈی بیٹلز، لیس ونگز اور پیراسائٹائیڈ تتییاں محفوظ رکھیں",
+      "ہلکے حملے پر نیم کا تیل یا کیڑے مار صابن لگائیں"
+    ],
+    "prevention_tips_en": [
+      "Plant mosaic resistant or tolerant pumpkin varieties",
+      "Avoid overlapping cucurbit plantings that let the virus carry over",
+      "Use reflective mulch and row covers early in the season"
+    ],
+    "prevention_tips_bn": [
+      "মোজাইক প্রতিরোধী বা সহনশীল কুমড়ার জাত রোপণ করুন",
+      "কিউকারবিটের ওভারল্যাপিং রোপণ এড়িয়ে চলুন যাতে ভাইরাস টিকে না থাকে",
+      "মৌসুমের শুরুতে প্রতিফলক মালচ ও সারি ঢাকনা ব্যবহার করুন"
+    ],
+    "prevention_tips_ur": [
+      "موزیک کے خلاف مزاحم یا برداشت کرنے والی کدو کی اقسام لگائیں",
+      "کدو خاندان کی ایسی کاشت سے بچیں جو دوسری کاشت سے مل جائے اور وائرس زندہ رہے",
+      "موسم کے شروع میں چمکدار ملچ اور قطار ڈھانکنے والی چادریں استعمال کریں"
+    ]
+  },
+  {
+    "id": "pumpkin_powdery_mildew",
+    "cultural_control_en": [
+      "Space plants and prune to open the canopy for airflow",
+      "Avoid excess nitrogen and keep irrigation water at the base",
+      "Remove infected leaves and crop residue after harvest"
+    ],
+    "cultural_control_bn": [
+      "গাছের মাঝে ফাঁক রাখুন ও 가지 ছেঁটে বাতাস চলাচলের পথ খুলুন",
+      "অতিরিক্ত নাইট্রোজেন এড়িয়ে সেচের পানি গোড়ায় দিন",
+      "ফসল কাটার পর আক্রান্ত পাতা ও অবশিষ্টাংশ সরিয়ে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "پودوں میں فاصلہ رکھیں اور چھانٹ کر ہوا کی آمدورفت کے لیے چھتری کھولیں",
+      "زائد نائٹروجن سے بچیں اور پانی جڑ کے قریب دیں",
+      "کٹائی کے بعد متاثرہ پتے اور باقیات ہٹا دیں"
+    ],
+    "chemical_control_en": [
+      "At the first white patches spray a labeled fungicide such as sulphur, potassium bicarbonate or a triazole",
+      "Rotate modes of action and follow the product label and extension guidance"
+    ],
+    "chemical_control_bn": [
+      "প্রথম সাদা দাগেই গন্ধক, পটাশিয়াম বাইকার্বোনেট বা ট্রায়াজল জাতীয় নির্ধারিত ছত্রাকনাশক স্প্রে করুন",
+      "কার্যপদ্ধতি পাল্টান এবং পণ্যের লেবেল ও সম্প্রসারণ নির্দেশনা মানুন"
+    ],
+    "chemical_control_ur": [
+      "پہلے سفید دھبوں پر گندھک، پوٹاشیم بائی کاربونیٹ یا ٹرائیازول جیسی منظور شدہ دوا چھڑکیں",
+      "طریقۂ کار بدلیں اور مصنوعات کے لیبل اور ایکسٹینشن کی ہدایات پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Apply Bacillus subtilis or Ampelomyces quisqualis biofungicide preventively",
+      "Spray dilute milk or potassium bicarbonate on light infections"
+    ],
+    "biological_control_bn": [
+      "প্রতিরোধমূলকভাবে ব্যাসিলাস সাবটিলিস বা অ্যাম্পেলোমাইসেস কুইসকুয়ালিস জৈব ছত্রাকনাশক দিন",
+      "হালকা সংক্রমণে পাতলা দুধ বা পটাশিয়াম বাইকার্বোনেট স্প্রে করুন"
+    ],
+    "biological_control_ur": [
+      "حفاظتی طور پر Bacillus subtilis یا Ampelomyces quisqualis حیاتیاتی دوا لگائیں",
+      "ہلکے حملے پر پتلا دودھ یا پوٹاشیم بائی کاربونیٹ چھڑکیں"
+    ],
+    "prevention_tips_en": [
+      "Plant powdery mildew tolerant varieties",
+      "Grow in full sun with wide rows and drip irrigation",
+      "Rotate away from cucurbits for two seasons"
+    ],
+    "prevention_tips_bn": [
+      "পাউডারি মিলডিউ সহনশীল জাত রোপণ করুন",
+      "প্রচুর রোদ, প্রশস্ত সারি ও ড্রিপ সেচে চাষ করুন",
+      "দুই মৌসুম কিউকারবিট এড়িয়ে ফসল পর্যায়াবৃত্তি করুন"
+    ],
+    "prevention_tips_ur": [
+      "پاؤڈری میلڈیو برداشت کرنے والی اقسام لگائیں",
+      "پوری دھوپ، کشادہ قطاروں اور ڈرپ آبپاشی کے ساتھ کاشت کریں",
+      "دو موسم کدو خاندان سے پرہیز کرتے ہوئے فصل بدلیں"
+    ]
+  },
+  {
+    "id": "pumpkin_healthy",
+    "cultural_control_en": [
+      "Scout the vines twice a week for leaf spots, mildew or wilting",
+      "Keep rows weeded and water at the base to keep leaves dry",
+      "Remove volunteer cucurbits and crop debris around the field"
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে দুইবার লতায় দাগ, ছত্রাক বা শুকিয়ে যাওয়ার লক্ষণ খুঁজুন",
+      "সারি আগাছামুক্ত রাখুন এবং গোড়ায় পানি দিন যাতে পাতা শুকনো থাকে",
+      "মাঠের চারপাশের স্বেচ্ছাবীজী কিউকারবিট ও ফসলের অবশিষ্টাংশ সরান"
+    ],
+    "cultural_control_ur": [
+      "ہفتے میں دو بار بیلوں پر دھبے، پھپھوندی یا مرجھانے کی جانچ کریں",
+      "قطاریں جڑی بوٹیوں سے پاک رکھیں اور پانی جڑ پر دیں تاکہ پتے خشک رہیں",
+      "کھیت کے ارد گرد خود رو کدو خاندان کے پودے اور باقیات ہٹائیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Rotate pumpkin with a non-cucurbit crop for at least two seasons",
+      "Use certified seed and disease-free transplants",
+      "Ask the local extension service about resistant varieties and plant spacing"
+    ],
+    "prevention_tips_bn": [
+      "কমপক্ষে দুই মৌসুম কুমড়ার সঙ্গে অ-কিউকারবিট ফসলের পর্যায়াবৃত্তি করুন",
+      "প্রত্যয়িত বীজ ও রোগমুক্ত চারা ব্যবহার করুন",
+      "প্রতিরোধী জাত ও রোপণ দূরত্ব সম্পর্কে স্থানীয় কৃষি সম্প্রসারণের পরামর্শ নিন"
+    ],
+    "prevention_tips_ur": [
+      "کم از کم دو موسم کدو کو غیر کدو خاندان کی فصل کے ساتھ بدلیں",
+      "تصدیق شدہ بیج اور بیماری سے پاک پودے استعمال کریں",
+      "مزاحم اقسام اور کاشت کے فاصلے کے بارے میں مقامی زرعی ایکسٹینشن سے پوچھیں"
+    ]
+  },
+  {
+    "id": "sugarcane_bacterial_blights",
+    "cultural_control_en": [
+      "Plant disease-free seed cane from an approved nursery or hot-water treated setts",
+      "Disinfect cutting knives between stools with a labeled sanitizer",
+      "Rogue out and burn affected stools as soon as streaks appear"
+    ],
+    "cultural_control_bn": [
+      "অনুমোদিত নার্সারির রোগমুক্ত বীজ-আখ বা গরম পানিতে শোধন করা সেট রোপণ করুন",
+      "প্রতিটি আখের গোছা কাটার পর ছুরি নির্ধারিত জীবাণুনাশক দিয়ে পরিষ্কার করুন",
+      "রেখা দেখা গেলেই আক্রান্ত গোছা তুলে পুড়িয়ে ফেলুন"
+    ],
+    "cultural_control_ur": [
+      "منظور شدہ نرسری کا بیماری سے پاک سیٹ یا گرم پانی سے علاج شدہ سیٹ لگائیں",
+      "ہر جھنڈ کاٹنے کے بعد چھری کو منظور شدہ جراثیم کش سے صاف کریں",
+      "لکیریں نظر آتے ہی متاثرہ جھنڈ اکھاڑ کر جلا دیں"
+    ],
+    "chemical_control_en": [
+      "No chemical cure exists; a copper-based bactericide gives only partial protection as a labeled protectant",
+      "Consult the local extension service before spraying, because antibiotic use on cane is restricted"
+    ],
+    "chemical_control_bn": [
+      "কোনো রাসায়নিক প্রতিকার নেই; তামাভিত্তিক ব্যাকটেরিয়ানাশক নির্ধারিত প্রতিরক্ষক হিসেবে আংশিক সুরক্ষা দেয়",
+      "আখে অ্যান্টিবায়োটিক ব্যবহার নিয়ন্ত্রিত, তাই স্প্রে করার আগে স্থানীয় কৃষি সম্প্রসারণের পরামর্শ নিন"
+    ],
+    "chemical_control_ur": [
+      "کوئی کیمیائی علاج نہیں؛ تانبے والی بیکٹیریا کش دوا منظور شدہ حفاظتی طور پر صرف جزوی تحفظ دیتی ہے",
+      "گنے پر اینٹی بائیوٹک کا استعمال محدود ہے، اس لیے چھڑکاؤ سے پہلے مقامی زرعی ایکسٹینشن سے مشورہ کریں"
+    ],
+    "biological_control_en": [
+      "Apply compost and Trichoderma enriched amendments to improve soil health",
+      "Encourage antagonistic soil microbes around the stool base"
+    ],
+    "biological_control_bn": [
+      "মাটির স্বাস্থ্য উন্নত করতে কম্পোস্ট ও ট্রাইকোডার্মা সমৃদ্ধ উপাদান দিন",
+      "আখের গোছার গোড়ায় প্রতিদ্বন্দ্বী মাটির অণুজীব বাড়ান"
+    ],
+    "biological_control_ur": [
+      "مٹی کی صحت بہتر کرنے کے لیے کھاد اور Trichoderma سے بھرپور اضافے دیں",
+      "گنے کے جھنڈ کی جڑ کے گرد مخالف مٹی جراثیم بڑھائیں"
+    ],
+    "prevention_tips_en": [
+      "Use resistant sugarcane varieties recommended for your district",
+      "Rotate cane with a legume or rice for one season",
+      "Avoid moving machinery between infected and clean blocks"
+    ],
+    "prevention_tips_bn": [
+      "আপনার জেলার জন্য সুপারিশকৃত রোগ প্রতিরোধী আখের জাত ব্যবহার করুন",
+      "এক মৌসুম আখের সঙ্গে ডাল বা ধানের পর্যায়াবৃত্তি করুন",
+      "আক্রান্ত ও পরিষ্কার ব্লকের মধ্যে যন্ত্রপাতি চলাচল এড়িয়ে চলুন"
+    ],
+    "prevention_tips_ur": [
+      "اپنے ضلع کے لیے تجویز کردہ مزاحم گنے کی اقسام استعمال کریں",
+      "ایک موسم گنے کو دالوں یا دھان کے ساتھ بدلیں",
+      "متاثرہ اور صاف بلاک کے درمیان مشینری کی آمدورفت سے بچیں"
+    ]
+  },
+  {
+    "id": "sugarcane_mosaic",
+    "cultural_control_en": [
+      "Plant only virus-free setts from a certified seed nursery",
+      "Rogue out and destroy mosaic infected stools early",
+      "Keep fields free of volunteer cane and grassy weeds"
+    ],
+    "cultural_control_bn": [
+      "প্রত্যয়িত বীজ নার্সারির কেবল ভাইরাসমুক্ত সেট রোপণ করুন",
+      "শুরুতেই মোজাইক আক্রান্ত গোছা তুলে ধ্বংস করুন",
+      "মাঠ স্বেচ্ছাবীজী আখ ও ঘাসজাতীয় আগাছামুক্ত রাখুন"
+    ],
+    "cultural_control_ur": [
+      "صرف تصدیق شدہ بیج نرسری کے وائرس سے پاک سیٹ لگائیں",
+      "شروع ہی میں موزیک سے متاثرہ جھنڈ اکھاڑ کر تباہ کریں",
+      "کھیت کو خود رو گنے اور گھاس جیسی جڑی بوٹیوں سے پاک رکھیں"
+    ],
+    "chemical_control_en": [
+      "Mosaic cannot be cured by spraying; manage aphid vectors with a labeled systemic insecticide only when the threshold is crossed",
+      "Follow the product label and extension guidance to avoid resistance and harm to natural enemies"
+    ],
+    "chemical_control_bn": [
+      "মোজাইক স্প্রে করে সারানো যায় না; আক্রমণের মাত্রা সীমা ছাড়ালে কেবল নির্ধারিত পদ্ধতিগত কীটনাশক দিয়ে জাবপোকা নিয়ন্ত্রণ করুন",
+      "প্রতিরোধ ও প্রাকৃতিক শত্রুর ক্ষতি এড়াতে পণ্যের লেবেল ও সম্প্রসারণ নির্দেশনা মানুন"
+    ],
+    "chemical_control_ur": [
+      "موزیک چھڑکاؤ سے ختم نہیں ہوتا؛ حد بڑھنے پر صرف منظور شدہ اندرونی اثر والی دوا سے جوؤں کو قابو کریں",
+      "مزاحمت اور قدرتی دشمنوں کے نقصان سے بچنے کے لیے مصنوعات کا لیبل اور ایکسٹینشن ہدایات مانیں"
+    ],
+    "biological_control_en": [
+      "Conserve ladybirds, syrphid flies and parasitoid wasps that control aphids",
+      "Use neem-based botanical sprays that spare natural enemies"
+    ],
+    "biological_control_bn": [
+      "জাবপোকা নিয়ন্ত্রণ করে এমন মুখি পোকা, সিরফিড মাছি ও পরজীবী ভিমরুল সংরক্ষণ করুন",
+      "প্রাকৃতিক শত্রু বাঁচিয়ে রাখে এমন নিমভিত্তিক উদ্ভিদ-নাশক স্প্রে ব্যবহার করুন"
+    ],
+    "biological_control_ur": [
+      "جوؤں کو قابو کرنے والی لیڈی بیٹلز، سرفڈ مکھیاں اور پیراسائٹائیڈ تتییاں محفوظ رکھیں",
+      "نیم پر مبنی ایسی نباتاتی ادویات استعمال کریں جو قدرتی دشمنوں کو نہ ماریں"
+    ],
+    "prevention_tips_en": [
+      "Grow mosaic resistant varieties and renew seed cane every three years",
+      "Avoid planting next to an infected cane block",
+      "Heat-treat setts before planting where the facility exists"
+    ],
+    "prevention_tips_bn": [
+      "মোজাইক প্রতিরোধী জাত চাষ করুন এবং প্রতি তিন বছরে বীজ-আখ নতুন করে নিন",
+      "আক্রান্ত আখের ব্লকের পাশে রোপণ এড়িয়ে চলুন",
+      "সুবিধা থাকলে রোপণের আগে সেট গরম পানিতে শোধন করুন"
+    ],
+    "prevention_tips_ur": [
+      "موزیک کے خلاف مزاحم اقسام اگائیں اور ہر تین سال بعد بیج سیٹ کی تجدید کریں",
+      "متاثرہ گنے کے بلاک کے ساتھ کاشت سے بچیں",
+      "سہولت ہو تو کاشت سے پہلے سیٹ کو گرم پانی سے علاج دیں"
+    ]
+  },
+  {
+    "id": "sugarcane_red_rot",
+    "cultural_control_en": [
+      "Use healthy three-bud setts from an irrigated disease-free seed crop",
+      "Remove and destroy infected stools and stubble instead of leaving them in the field",
+      "Improve drainage and avoid waterlogging on heavy soils"
+    ],
+    "cultural_control_bn": [
+      "সেচযুক্ত রোগমুক্ত বীজ ফসল থেকে সুস্থ তিন-কুঁড়ির সেট ব্যবহার করুন",
+      "আক্রান্ত গোছা ও আখের ঠোঁট জমিতে ফেলে না রেখে তুলে ধ্বংস করুন",
+      "নিকাশ উন্নত করুন এবং ভারী মাটিতে জলাবদ্ধতা এড়িয়ে চলুন"
+    ],
+    "cultural_control_ur": [
+      "آبپاشی والی بیماری سے پاک بیج فصل سے صحت مند تین کونپل والے سیٹ لیں",
+      "متاثرہ جھنڈ اور ٹھوٹھا کھیت میں چھوڑنے کے بجائے ہٹا کر تباہ کریں",
+      "نکاس بہتر کریں اور بھاری مٹی میں کھڑا پانی نہ رہنے دیں"
+    ],
+    "chemical_control_en": [
+      "Treat setts with a labeled fungicide such as carbendazim before planting",
+      "Follow the product label; soil drenches give only limited control once the cane is infected"
+    ],
+    "chemical_control_bn": [
+      "রোপণের আগে কার্বেন্ডাজিম জাতীয় নির্ধারিত ছত্রাকনাশক দিয়ে সেট শোধন করুন",
+      "পণ্যের লেবেল মেনে চলুন; আখ আক্রান্ত হয়ে গেলে মাটিতে ওষুধ দেওয়া সীমিত কাজ করে"
+    ],
+    "chemical_control_ur": [
+      "کاشت سے پہلے کاربینڈازیم جیسی منظور شدہ پھپھوندی کش دوا سے سیٹ کا علاج کریں",
+      "مصنوعات کے لیبل کی پابندی کریں؛ گنا متاثر ہونے کے بعد مٹی میں دوا صرف محدود فائدہ دیتی ہے"
+    ],
+    "biological_control_en": [
+      "Treat setts and soil with Trichoderma harzianum or Bacillus formulations",
+      "Add well-rotted organic matter to support antagonistic soil microbes"
+    ],
+    "biological_control_bn": [
+      "ট্রাইকোডার্মা হারজিয়ানাম বা ব্যাসিলাস ফর্মুলেশন দিয়ে সেট ও মাটি শোধন করুন",
+      "ভালোভাবে পচা জৈব পদার্থ দিয়ে প্রতিদ্বন্দ্বী মাটির অণুজীব বাড়ান"
+    ],
+    "biological_control_ur": [
+      "Trichoderma harzianum یا Bacillus کی تیاریوں سے سیٹ اور مٹی کا علاج کریں",
+      "اچھی طرح گلائی ہوئی نامیاتی کھاد ڈال کر مخالف مٹی جراثیم بڑھائیں"
+    ],
+    "prevention_tips_en": [
+      "Rotate sugarcane with rice, pulses or vegetables for at least one season",
+      "Plant red rot resistant varieties and avoid repeated ratooning",
+      "Keep irrigation water from flowing through infected blocks"
+    ],
+    "prevention_tips_bn": [
+      "কমপক্ষে এক মৌসুম আখের সঙ্গে ধান, ডাল বা সবজির পর্যায়াবৃত্তি করুন",
+      "রেড রট প্রতিরোধী জাত রোপণ করুন এবং বারবার রেটুন চাষ এড়িয়ে চলুন",
+      "আক্রান্ত ব্লক হয়ে সেচের পানি প্রবাহিত হতে দেবেন না"
+    ],
+    "prevention_tips_ur": [
+      "کم از کم ایک موسم گنے کو دھان، دالوں یا سبزیوں کے ساتھ بدلیں",
+      "سرخ سڑن کے خلاف مزاحم اقسام لگائیں اور بار بار رتون سے بچیں",
+      "متاثرہ بلاک سے ہو کر آبپاشی کا پانی نہ گزاریں"
+    ]
+  },
+  {
+    "id": "sugarcane_rust",
+    "cultural_control_en": [
+      "Remove and burn badly rusted leaves and trash after harvest",
+      "Avoid excess nitrogen that produces soft susceptible leaves",
+      "Plant within the recommended window to escape peak rust weather"
+    ],
+    "cultural_control_bn": [
+      "ফসল কাটার পর তীব্র মরিচাযুক্ত পাতা ও আবর্জনা সরিয়ে পুড়িয়ে ফেলুন",
+      "নরম ও সংবেদনশীল পাতা তৈরি করে এমন অতিরিক্ত নাইট্রোজেন এড়িয়ে চলুন",
+      "মরিচার প্রাদুর্ভাবের সময় এড়াতে সুপারিশকৃত সময়ে রোপণ করুন"
+    ],
+    "cultural_control_ur": [
+      "کٹائی کے بعد شدید زنگ زدہ پتے اور کوڑا ہٹا کر جلا دیں",
+      "نرم اور حساس پتے پیدا کرنے والی زائد نائٹروجن سے بچیں",
+      "زنگ کے عروج کے موسم سے بچنے کے لیے تجویز کردہ وقت پر کاشت کریں"
+    ],
+    "chemical_control_en": [
+      "Spray a labeled triazole fungicide when pustules appear on young leaves",
+      "Rotate fungicide groups and follow the product label and extension advice"
+    ],
+    "chemical_control_bn": [
+      "অল্প বয়সী পাতায় ফোস্কা দেখা দিলে নির্ধারিত ট্রায়াজল ছত্রাকনাশক স্প্রে করুন",
+      "ছত্রাকনাশকের গ্রুপ পাল্টান এবং পণ্যের লেবেল ও সম্প্রসারণ পরামর্শ মানুন"
+    ],
+    "chemical_control_ur": [
+      "نوجوان پتوں پر دانے نمودار ہوں تو منظور شدہ ٹرائیازول پھپھوندی کش چھڑکیں",
+      "پھپھوندی کش گروپ بدلیں اور مصنوعات کے لیبل اور ایکسٹینشن مشورے پر عمل کریں"
+    ],
+    "biological_control_en": [
+      "Apply silicon and potassium amendments to strengthen leaf tissue",
+      "Avoid calendar spraying so beneficial fungi and insects survive"
+    ],
+    "biological_control_bn": [
+      "পাতার টিস্যু শক্ত করতে সিলিকন ও পটাশিয়াম সমৃদ্ধ উপাদান দিন",
+      "সময়সূচি মেনে অন্ধভাবে স্প্রে করা এড়িয়ে চলুন যাতে উপকারী ছত্রাক ও পোকা টিকে থাকে"
+    ],
+    "biological_control_ur": [
+      "پتے کے نسیج کو مضبوط کرنے کے لیے سلیکان اور پوٹاشیم والے اضافے دیں",
+      "بلا سوچے سمجھے شیڈول کے مطابق چھڑکاؤ سے بچیں تاکہ فائدہ مند پھپھوندی اور کیڑے بچیں"
+    ],
+    "prevention_tips_en": [
+      "Plant rust resistant varieties where available",
+      "Monitor lower leaves weekly during humid weather",
+      "Maintain balanced potassium and phosphorus nutrition"
+    ],
+    "prevention_tips_bn": [
+      "যেখানে পাওয়া যায় মরিচা প্রতিরোধী জাত রোপণ করুন",
+      "আর্দ্র আবহাওয়ায় সপ্তাহে একবার নিচের পাতা পর্যবেক্ষণ করুন",
+      "সুষম পটাশিয়াম ও ফসফরাস পুষ্টি বজায় রাখুন"
+    ],
+    "prevention_tips_ur": [
+      "جہاں دستیاب ہوں زنگ کے خلاف مزاحم اقسام لگائیں",
+      "مرطوب موسم میں ہر ہفتے نچلے پتوں کی نگرانی کریں",
+      "متوازن پوٹاشیم اور فاسفورس کی غذائیت برقرار رکھیں"
+    ]
+  },
+  {
+    "id": "sugarcane_yellowing",
+    "cultural_control_en": [
+      "Plant yellow leaf virus-free setts from a certified nursery",
+      "Rogue out and destroy infected stools during the first three months",
+      "Replant instead of ratooning an infected crop"
+    ],
+    "cultural_control_bn": [
+      "প্রত্যয়িত নার্সারির হলুদ পাতা ভাইরাসমুক্ত সেট রোপণ করুন",
+      "প্রথম তিন মাসে আক্রান্ত গোছা তুলে ধ্বংস করুন",
+      "আক্রান্ত ফসল রেটুন না করে নতুন করে রোপণ করুন"
+    ],
+    "cultural_control_ur": [
+      "تصدیق شدہ نرسری سے زرد پتہ وائرس سے پاک سیٹ لگائیں",
+      "پہلے تین مہینوں میں متاثرہ جھنڈ اکھاڑ کر تباہ کریں",
+      "متاثرہ فصل کو رتون کرنے کے بجائے نئی کاشت کریں"
+    ],
+    "chemical_control_en": [
+      "No chemical controls the virus; target the aphid vector with a labeled insecticide only when colonies are heavy",
+      "Follow the product label and local extension recommendations to protect beneficials"
+    ],
+    "chemical_control_bn": [
+      "কোনো রাসায়নিক ভাইরাস নিয়ন্ত্রণ করে না; জাবপোকার উপনিবেশ তীব্র হলে কেবল নির্ধারিত কীটনাশক দিয়ে বাহক নিয়ন্ত্রণ করুন",
+      "উপকারী পোকা রক্ষায় পণ্যের লেবেল ও স্থানীয় সম্প্রসারণের সুপারিশ মানুন"
+    ],
+    "chemical_control_ur": [
+      "کوئی کیمیائی دوا وائرس پر قابو نہیں پاتی؛ جوؤں کی بستی زیادہ ہونے پر صرف منظور شدہ دوا سے ناقل کو نشانہ بنائیں",
+      "فائدہ مند کیڑوں کے تحفظ کے لیے مصنوعات کا لیبل اور مقامی ایکسٹینشن سفارشات مانیں"
+    ],
+    "biological_control_en": [
+      "Release or conserve parasitoids and predators of sugarcane aphid",
+      "Spray neem oil on aphid colonies early in the season"
+    ],
+    "biological_control_bn": [
+      "আখের জাবপোকার পরজীবী ও শিকারীর সংরক্ষণ বা অবমুক্তি করুন",
+      "মৌসুমের শুরুতে জাবপোকার উপনিবেশে নিম তেল স্প্রে করুন"
+    ],
+    "biological_control_ur": [
+      "گنے کی جوؤں کے پیراسائٹائیڈز اور شکاریوں کو چھوڑیں یا محفوظ رکھیں",
+      "موسم کے شروع میں جوؤں کی بستیوں پر نیم کا تیل چھڑکیں"
+    ],
+    "prevention_tips_en": [
+      "Choose yellow leaf resistant or tolerant cane varieties",
+      "Heat-treat setts at 50 C for two hours before planting",
+      "Keep a clean seed nursery away from commercial cane"
+    ],
+    "prevention_tips_bn": [
+      "হলুদ পাতা রোগ প্রতিরোধী বা সহনশীল আখের জাত বাছুন",
+      "রোপণের আগে ৫০ ডিগ্রি সেলসিয়াসে দুই ঘণ্টা সেট শোধন করুন",
+      "বাণিজ্যিক আখ থেকে দূরে পরিষ্কার বীজ নার্সারি রাখুন"
+    ],
+    "prevention_tips_ur": [
+      "زرد پتہ برداشت کرنے والی یا مزاحم گنے کی اقسام چنیں",
+      "کاشت سے پہلے سیٹ کو ۵۰ ڈگری سینٹی گریڈ پر دو گھنٹے رکھیں",
+      "تجارتی گنے سے الگ صاف بیج نرسری رکھیں"
+    ]
+  },
+  {
+    "id": "sugarcane_healthy",
+    "cultural_control_en": [
+      "Scout cane blocks weekly for streak, mosaic or rust symptoms",
+      "Keep field borders and irrigation channels free of volunteer cane",
+      "Maintain balanced nutrition and timely irrigation"
+    ],
+    "cultural_control_bn": [
+      "সপ্তাহে একবার আখের ব্লকে রেখা, মোজাইক বা মরিচার লক্ষণ খুঁজুন",
+      "মাঠের সীমানা ও সেচের নালা স্বেচ্ছাবীজী আখমুক্ত রাখুন",
+      "সুষম পুষ্টি ও সময়মতো সেচ বজায় রাখুন"
+    ],
+    "cultural_control_ur": [
+      "ہر ہفتے گنے کے بلاک میں لکیر، موزیک یا زنگ کی علامات دیکھیں",
+      "کھیت کی حدود اور آبپاشی کی نالیاں خود رو گنے سے پاک رکھیں",
+      "متوازن غذائیت اور بروقت آبپاشی برقرار رکھیں"
+    ],
+    "chemical_control_en": [],
+    "chemical_control_bn": [],
+    "chemical_control_ur": [],
+    "biological_control_en": [],
+    "biological_control_bn": [],
+    "biological_control_ur": [],
+    "prevention_tips_en": [
+      "Plant certified disease-free setts each season",
+      "Rotate cane with a non-host crop and incorporate trash",
+      "Ask the local extension service about the best variety for your soil"
+    ],
+    "prevention_tips_bn": [
+      "প্রতি মৌসুমে প্রত্যয়িত রোগমুক্ত সেট রোপণ করুন",
+      "আখের সঙ্গে অ-পোষক ফসলের পর্যায়াবৃত্তি করুন এবং আবর্জনা মাটিতে মিশিয়ে দিন",
+      "আপনার মাটির জন্য সেরা জাত সম্পর্কে স্থানীয় কৃষি সম্প্রসারণের পরামর্শ নিন"
+    ],
+    "prevention_tips_ur": [
+      "ہر موسم میں تصدیق شدہ بیماری سے پاک سیٹ لگائیں",
+      "گنے کو غیر میزبان فصل کے ساتھ بدلیں اور کوڑا مٹی میں ملائیں",
+      "اپنی مٹی کے لیے بہترین قسم کے بارے میں مقامی زرعی ایکسٹینشن سے پوچھیں"
+    ]
+  }
+]
